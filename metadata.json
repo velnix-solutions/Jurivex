@@ -1,0 +1,6 @@
+{
+  "name": "Jurivex AI",
+  "description": "AI-powered legal document analysis and contract intelligence platform by Velnix Solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
