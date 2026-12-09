@@ -1,0 +1,976 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workspace Settings — Corporate Legal — Jurivex AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#132238',
+        'brand-brass': '#9E7438',
+        'brand-brass-soft': '#B5894A',
+        'success': '#1B5E42',
+        'success-container': '#E2F2EB',
+        'on-success-container': '#0F3D29',
+        'warning': '#7D571E',
+        'warning-container': '#FFEEDD',
+        'on-warning-container': '#452B00',
+        'light-primary': '#000B1F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#132238',
+        'light-on-primary-container': '#D5E3FF',
+        'light-secondary': '#7D571E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDD',
+        'light-on-secondary-container': '#452B00',
+        'light-tertiary': '#130900',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#301E01',
+        'light-on-tertiary-container': '#FFEEDB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9FB',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FBF9FB',
+        'light-surface-dim': '#DBD9DB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F5',
+        'light-surface-container': '#EFEDEF',
+        'light-surface-container-high': '#EAE7EA',
+        'light-surface-container-highest': '#E4E2E4',
+        'light-on-surface': '#1B1B1D',
+        'light-surface-variant': '#E1E2EA',
+        'light-on-surface-variant': '#44474D',
+        'light-outline': '#75777E',
+        'light-outline-variant': '#C5C6CD',
+        'light-inverse-surface': '#132238',
+        'light-inverse-on-surface': '#F2F0F2',
+        'light-inverse-primary': '#B8C7E4',
+        'dark-primary': '#B8C7E4',
+        'dark-on-primary': '#0C1C32',
+        'dark-primary-container': '#132238',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#F0BE7A',
+        'dark-on-secondary': '#452B00',
+        'dark-secondary-container': '#644208',
+        'dark-on-secondary-container': '#FFEEDD',
+        'dark-tertiary': '#E3C194',
+        'dark-on-tertiary': '#412D0B',
+        'dark-tertiary-container': '#301E01',
+        'dark-on-tertiary-container': '#FFEEDB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0C1421',
+        'dark-on-background': '#E4E2E4',
+        'dark-surface': '#0C1421',
+        'dark-surface-dim': '#090F1A',
+        'dark-surface-bright': '#1D293B',
+        'dark-surface-container-lowest': '#080E17',
+        'dark-surface-container-low': '#132238',
+        'dark-surface-container': '#182840',
+        'dark-surface-container-high': '#223148',
+        'dark-surface-container-highest': '#2C3D57',
+        'dark-on-surface': '#E4E2E4',
+        'dark-surface-variant': '#44474D',
+        'dark-on-surface-variant': '#C5C6CD',
+        'dark-outline': '#8F9097',
+        'dark-outline-variant': '#39475F',
+        'dark-inverse-surface': '#FBF9FB',
+        'dark-inverse-on-surface': '#1B1B1D',
+        'dark-inverse-primary': '#000B1F',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Recursive"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Recursive"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.8px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&amp;family=Recursive:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .panel-shadow {
+      box-shadow: 0 10px 28px -14px rgba(19, 34, 56, 0.08), 0 1px 4px -1px rgba(19, 34, 56, 0.04);
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-[1024px] flex bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Left Sidebar -->
+    <aside id="app-sidebar" aria-label="Workspace navigation" class="hidden lg:flex lg:w-64 shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant flex-col justify-between transition-all duration-surface-enter">
+      <div class="flex flex-col">
+        <div class="h-16 px-gutter-md border-b border-light-outline-variant flex items-center justify-between gap-2">
+          <a href="../landing/JurivexAILanding.html" class="inline-flex items-center gap-gutter-sm min-w-0 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
+              <rect width="28" height="28" rx="4" fill="#132238"></rect>
+              <path d="M8.5 7.5H19.5V9.5H15.2V17.2C15.2 19.3 13.8 20.8 11.6 20.8C10.3 20.8 9.2 20.3 8.5 19.6L9.8 18.0C10.3 18.5 10.9 18.8 11.5 18.8C12.5 18.8 13.1 18.1 13.1 17.0V9.5H8.5V7.5Z" fill="#FFFFFF"></path>
+              <rect x="17" y="16.5" width="3.5" height="3.5" rx="0.5" fill="#9E7438"></rect>
+            </svg>
+            <span data-sidebar-label class="flex items-baseline gap-1.5">
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary tracking-tight">Jurivex</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">AI</span>
+            </span>
+          </a>
+          <button type="button" onclick="toggleSidebarCollapse()" aria-label="Collapse sidebar" class="w-8 h-8 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dock_to_right</span>
+          </button>
+        </div>
+
+        <nav class="p-gutter-sm flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-0.5">
+            <span data-sidebar-label data-design-text-token="label-sm" class="px-2.5 py-1 font-label text-label-sm text-light-on-surface-variant uppercase">Workspace</span>
+            <a href="../dashboard/JurivexAIDashboard.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">dashboard</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Dashboard</span>
+            </a>
+            <a href="../document-library/JurivexAIDocumentLibrary.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">folder_open</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Document Library</span>
+            </a>
+            <a href="../upload-document/JurivexAIUploadDocument.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">upload_file</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Upload Document</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-0.5">
+            <span data-sidebar-label data-design-text-token="label-sm" class="px-2.5 py-1 font-label text-label-sm text-light-on-surface-variant uppercase">AI Intelligence</span>
+            <a href="../ai-analysis/JurivexAIAnalysisResults.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">analytics</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">AI Analysis</span>
+            </a>
+            <a href="../ask-jurivex/JurivexAIAssistant.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">forum</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Ask Jurivex</span>
+            </a>
+            <a href="../document-comparison/JurivexAIComparisonResults.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">compare_arrows</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Document Comparison</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-0.5">
+            <span data-sidebar-label data-design-text-token="label-sm" class="px-2.5 py-1 font-label text-label-sm text-light-on-surface-variant uppercase">Management</span>
+            <a href="../version-history/JurivexAIVersionHistory.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">history</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Version History</span>
+            </a>
+            <a href="../team-members/JurivexAIWorkspaceMembers.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">group</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Team Members</span>
+            </a>
+            <a href="#reports" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">summarize</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Reports</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-0.5">
+            <span data-sidebar-label data-design-text-token="label-sm" class="px-2.5 py-1 font-label text-label-sm text-light-on-surface-variant uppercase">Settings</span>
+            <a href="#workspace-settings" aria-current="page" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm bg-light-surface-container text-light-primary border border-light-outline-variant">
+              <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0" aria-hidden="true">tune</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Workspace Settings</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md border-t border-light-outline-variant flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded-sm bg-light-primary text-light-on-primary inline-flex items-center justify-center shrink-0">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">AR</span>
+        </span>
+        <div data-sidebar-label class="min-w-0">
+          <span data-design-text-token="label-md" class="block font-label text-label-md text-light-primary truncate">Alex Rivera</span>
+          <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant truncate">Corporate Legal</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Top Navigation Bar -->
+      <header class="sticky top-0 z-30 h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md md:px-gutter-xl flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <button type="button" onclick="toggleMobileDrawer()" aria-label="Open navigation menu" class="lg:hidden w-9 h-9 rounded-sm border border-light-outline-variant text-light-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+
+          <button type="button" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">corporate_fare</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary whitespace-nowrap">Corporate Legal</span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+          </button>
+
+          <span class="hidden md:inline-block w-px h-4 bg-light-outline-variant" aria-hidden="true"></span>
+          <span data-design-text-token="mono-sm" class="hidden md:inline font-mono text-mono-sm text-light-on-surface-variant truncate">Workspace / Settings</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <div class="relative hidden sm:block w-48 md:w-56">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" placeholder="Search documents, contracts..." aria-label="Global workspace search" class="w-full pl-9 pr-3 py-1.5 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface">
+          </div>
+          <button type="button" aria-label="Notifications" class="relative w-9 h-9 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+            <span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+          </button>
+          <button type="button" aria-label="Help and documentation" class="hidden sm:inline-flex w-9 h-9 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">help_outline</span>
+          </button>
+          <a href="../workspace-selection/JurivexAIWorkspaceSelection.html" aria-label="User profile" class="w-9 h-9 rounded-sm bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">AR</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Scrollable Main Content -->
+      <main id="workspace-settings" class="flex-1 p-gutter-lg md:p-gutter-xl max-w-[1280px] w-full mx-auto flex flex-col gap-gutter-lg">
+
+        <!-- Save / Feedback Banner -->
+        <div id="settings-banner" role="status" class="hidden rounded-md border border-success bg-success-container text-on-success-container px-gutter-md py-2.5 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span id="settings-banner-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+            <span id="settings-banner-text" data-design-text-token="body-sm" class="font-body text-body-sm"></span>
+          </div>
+          <button type="button" onclick="this.parentElement.classList.add(&#39;hidden&#39;)" aria-label="Dismiss" class="hover:opacity-75">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- 1. Page Header -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <h1 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-primary">Workspace Settings</h1>
+              <span id="unsaved-pill" class="hidden px-2.5 py-0.5 rounded-sm bg-warning-container text-on-warning-container border border-warning font-label text-label-sm">Unsaved changes</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Configure workspace details, document preferences, AI behavior, and access policies.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+            <select aria-label="Select workspace" class="px-3 py-2.5 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-primary">
+              <option value="corporate-legal">Corporate Legal</option>
+              <option value="commercial-contracts">Commercial Contracts</option>
+            </select>
+            <button type="button" onclick="openResetModal()" class="px-3 py-2.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low font-label text-label-md whitespace-nowrap">Reset Changes</button>
+            <button type="button" id="save-changes-btn" onclick="saveSettings()" class="inline-flex items-center gap-2 px-gutter-lg py-2.5 rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg whitespace-nowrap">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">save</span>
+              <span id="save-changes-label">Save Changes</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Settings Layout: Left Category Nav + Main Settings Panel -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- 2. Settings Navigation -->
+          <aside aria-label="Settings categories" class="lg:col-span-3 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-sm flex lg:flex-col gap-1 overflow-x-auto">
+            <button type="button" data-cat-btn="general" onclick="selectCategory(&#39;general&#39;)" class="settings-nav-btn flex items-center gap-2.5 px-3 py-2 rounded-sm bg-light-surface-container text-light-primary border border-light-outline-variant font-label text-label-md whitespace-nowrap text-left">
+              <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0" aria-hidden="true">settings</span>
+              <span>General</span>
+            </button>
+            <button type="button" data-cat-btn="profile" onclick="selectCategory(&#39;profile&#39;)" class="settings-nav-btn flex items-center gap-2.5 px-3 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low font-label text-label-md whitespace-nowrap text-left">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">badge</span>
+              <span>Workspace Profile</span>
+            </button>
+            <button type="button" data-cat-btn="documents" onclick="selectCategory(&#39;documents&#39;)" class="settings-nav-btn flex items-center gap-2.5 px-3 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low font-label text-label-md whitespace-nowrap text-left">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">description</span>
+              <span>Document Preferences</span>
+            </button>
+            <button type="button" data-cat-btn="ai" onclick="selectCategory(&#39;ai&#39;)" class="settings-nav-btn flex items-center gap-2.5 px-3 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low font-label text-label-md whitespace-nowrap text-left">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">auto_awesome</span>
+              <span>AI Analysis Preferences</span>
+            </button>
+            <button type="button" data-cat-btn="notifications" onclick="selectCategory(&#39;notifications&#39;)" class="settings-nav-btn flex items-center gap-2.5 px-3 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low font-label text-label-md whitespace-nowrap text-left">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">notifications</span>
+              <span>Notifications</span>
+            </button>
+            <button type="button" data-cat-btn="privacy" onclick="selectCategory(&#39;privacy&#39;)" class="settings-nav-btn flex items-center gap-2.5 px-3 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low font-label text-label-md whitespace-nowrap text-left">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">shield</span>
+              <span>Privacy &amp; Data</span>
+            </button>
+            <button type="button" data-cat-btn="access" onclick="selectCategory(&#39;access&#39;)" class="settings-nav-btn flex items-center gap-2.5 px-3 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low font-label text-label-md whitespace-nowrap text-left">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">admin_panel_settings</span>
+              <span>Access &amp; Permissions</span>
+            </button>
+            <button type="button" data-cat-btn="danger" onclick="selectCategory(&#39;danger&#39;)" class="settings-nav-btn flex items-center gap-2.5 px-3 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low font-label text-label-md whitespace-nowrap text-left">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">warning</span>
+              <span>Danger Zone</span>
+            </button>
+          </aside>
+
+          <!-- Main Settings Panel -->
+          <div class="lg:col-span-9 flex flex-col gap-gutter-lg">
+
+            <!-- 3. General Settings -->
+            <section id="panel-general" class="settings-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="pb-3 border-b border-light-outline-variant">
+                <h2 class="font-headline text-headline-md text-light-primary">General Settings</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Core workspace identity, regional defaults, and formatting preferences.</p>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <div>
+                  <label for="gen-ws-name" class="block font-label text-label-md text-light-primary mb-1">Workspace Name</label>
+                  <input id="gen-ws-name" type="text" value="Corporate Legal" oninput="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                </div>
+                <div>
+                  <label for="gen-org-name" class="block font-label text-label-md text-light-primary mb-1">Organization Name</label>
+                  <input id="gen-org-name" type="text" value="Example Corporation" oninput="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                </div>
+                <div class="md:col-span-2">
+                  <label for="gen-desc" class="block font-label text-label-md text-light-primary mb-1">Workspace Description</label>
+                  <textarea id="gen-desc" rows="2" oninput="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">Centralized contract review, clause comparison, and legal operations workspace for Example Corporation.</textarea>
+                </div>
+                <div>
+                  <label for="gen-industry" class="block font-label text-label-md text-light-primary mb-1">Industry</label>
+                  <select id="gen-industry" onchange="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                    <option value="Professional Services" selected>Professional Services</option>
+                    <option value="Technology &amp; Software">Technology &amp; Software</option>
+                    <option value="Financial Services">Financial Services</option>
+                    <option value="Healthcare">Healthcare</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="gen-tz" class="block font-label text-label-md text-light-primary mb-1">Workspace Timezone</label>
+                  <select id="gen-tz" onchange="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                    <option value="America/Los_Angeles" selected>America/Los_Angeles (UTC-08:00)</option>
+                    <option value="America/New_York">America/New_York (UTC-05:00)</option>
+                    <option value="Europe/London">Europe/London (UTC+00:00)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="gen-lang" class="block font-label text-label-md text-light-primary mb-1">Default Language</label>
+                  <select id="gen-lang" onchange="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                    <option value="English" selected>English</option>
+                    <option value="English (UK)">English (UK)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="gen-date" class="block font-label text-label-md text-light-primary mb-1">Date Format</label>
+                  <select id="gen-date" onchange="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                    <option value="DD/MM/YYYY" selected>DD/MM/YYYY</option>
+                    <option value="MM/DD/YYYY">MM/DD/YYYY</option>
+                    <option value="YYYY-MM-DD">YYYY-MM-DD</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="pt-3 border-t border-light-outline-variant flex items-center justify-end gap-2">
+                <button type="button" onclick="saveSettings()" class="px-gutter-md py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md">Save Changes</button>
+              </div>
+            </section>
+
+            <!-- 4. Workspace Profile -->
+            <section id="panel-profile" class="settings-panel hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="pb-3 border-b border-light-outline-variant">
+                <h2 class="font-headline text-headline-md text-light-primary">Workspace Profile</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Organization branding and contact details displayed within the workspace.</p>
+              </div>
+
+              <!-- Neutral Logo Placeholder + Upload/Replace/Remove -->
+              <div class="p-gutter-md rounded-sm bg-light-surface-container-low border border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-3">
+                  <div id="logo-preview-box" class="w-14 h-14 rounded-sm bg-light-surface-container border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant">
+                    <span id="logo-placeholder-icon" class="material-symbols-outlined text-headline-md" aria-hidden="true">apartment</span>
+                  </div>
+                  <div>
+                    <span class="block font-title text-title-md text-light-primary">Workspace Logo</span>
+                    <span id="logo-status-text" class="block font-body text-body-sm text-light-on-surface-variant">No logo uploaded. Neutral placeholder shown.</span>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2">
+                  <button type="button" onclick="simulateLogoUpload()" class="px-3 py-1.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md text-light-primary">Upload / Replace</button>
+                  <button type="button" id="remove-logo-btn" onclick="removeLogo()" class="hidden px-3 py-1.5 rounded-sm border border-light-error bg-light-error-container text-light-on-error-container font-label text-label-md">Remove</button>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <div>
+                  <label for="prof-ws-name" class="block font-label text-label-md text-light-primary mb-1">Workspace Name</label>
+                  <input id="prof-ws-name" type="text" value="Corporate Legal" oninput="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                </div>
+                <div>
+                  <label for="prof-org" class="block font-label text-label-md text-light-primary mb-1">Organization Name</label>
+                  <input id="prof-org" type="text" value="Example Corporation" oninput="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                </div>
+                <div class="md:col-span-2">
+                  <label for="prof-desc" class="block font-label text-label-md text-light-primary mb-1">Workspace Description</label>
+                  <textarea id="prof-desc" rows="2" oninput="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">Legal department workspace for commercial contracts and vendor agreements.</textarea>
+                </div>
+                <div>
+                  <label for="prof-url" class="block font-label text-label-md text-light-primary mb-1">Website URL (optional)</label>
+                  <input id="prof-url" type="url" placeholder="https://example.com" oninput="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                </div>
+                <div>
+                  <label for="prof-email" class="block font-label text-label-md text-light-primary mb-1">Contact Email (optional)</label>
+                  <input id="prof-email" type="email" value="legal-ops@example.com" oninput="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                </div>
+              </div>
+            </section>
+
+            <!-- 5. Document Preferences -->
+            <section id="panel-documents" class="settings-panel hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="pb-3 border-b border-light-outline-variant">
+                <h2 class="font-headline text-headline-md text-light-primary">Document Preferences</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Proposed workspace defaults for document uploads, naming, and retention.</p>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <div>
+                  <label for="doc-cat" class="block font-label text-label-md text-light-primary mb-1">Default Document Category</label>
+                  <select id="doc-cat" onchange="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                    <option value="Contract" selected>Contract</option>
+                    <option value="NDA">Non-Disclosure Agreement</option>
+                    <option value="DPA">Data Processing Addendum</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="doc-folder" class="block font-label text-label-md text-light-primary mb-1">Default Document Folder</label>
+                  <input id="doc-folder" type="text" value="Incoming Review" oninput="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                </div>
+                <div>
+                  <label for="doc-formats" class="block font-label text-label-md text-light-primary mb-1">Supported Formats (Proposed)</label>
+                  <input id="doc-formats" type="text" value="PDF, DOCX, TXT" readonly class="w-full px-3 py-2 rounded-sm bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">
+                  <span class="font-body text-body-sm text-light-on-surface-variant">Proposed configuration; format support depends on workspace rollout.</span>
+                </div>
+                <div>
+                  <label for="doc-size" class="block font-label text-label-md text-light-primary mb-1">Maximum Upload Size</label>
+                  <select id="doc-size" onchange="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                    <option value="25">25 MB</option>
+                    <option value="50" selected>50 MB</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="doc-naming" class="block font-label text-label-md text-light-primary mb-1">Default Naming Convention</label>
+                  <input id="doc-naming" type="text" value="[DocumentType]_[Counterparty]_[YYYY-MM]" oninput="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-mono text-mono-sm">
+                </div>
+                <div>
+                  <label for="doc-lang" class="block font-label text-label-md text-light-primary mb-1">Default Document Language</label>
+                  <select id="doc-lang" onchange="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                    <option value="English" selected>English</option>
+                    <option value="Multilingual">Multilingual</option>
+                  </select>
+                </div>
+                <div class="md:col-span-2">
+                  <label for="doc-retention" class="block font-label text-label-md text-light-primary mb-1">Document Retention Preference</label>
+                  <select id="doc-retention" onchange="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                    <option value="indefinite" selected>Retain until manually archived or removed</option>
+                    <option value="365">Prompt for archive review after 12 months</option>
+                  </select>
+                </div>
+              </div>
+            </section>
+
+            <!-- 6. AI Analysis Preferences -->
+            <section id="panel-ai" class="settings-panel hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="pb-3 border-b border-light-outline-variant">
+                <h2 class="font-headline text-headline-md text-light-primary">AI Analysis Preferences</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Configure default analysis behavior for contracts reviewed in this workspace.</p>
+              </div>
+
+              <div class="p-3 rounded-sm bg-warning-container border border-warning text-on-warning-container font-body text-body-sm">
+                AI-generated analysis is intended to support document review. It may miss relevant context or produce inaccurate interpretations. Important findings should be verified by a qualified professional.
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <div>
+                  <label for="ai-mode" class="block font-label text-label-md text-light-primary mb-1">Default Analysis Mode</label>
+                  <select id="ai-mode" onchange="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                    <option value="comprehensive" selected>Comprehensive Clause &amp; Risk Review</option>
+                    <option value="summary">Executive Summary Only</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="ai-summary-fmt" class="block font-label text-label-md text-light-primary mb-1">Analysis Summary Format</label>
+                  <select id="ai-summary-fmt" onchange="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                    <option value="structured" selected>Structured Sections with Clause Links</option>
+                    <option value="bullets">Concise Bullet Points</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="divide-y divide-light-outline-variant border-t border-light-outline-variant">
+                <label class="py-3 flex items-center justify-between gap-3 cursor-pointer">
+                  <div>
+                    <span class="block font-label text-label-md text-light-primary">Clause Extraction</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant">Identify standard commercial and legal clauses during review.</span>
+                  </div>
+                  <input type="checkbox" checked onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary">
+                </label>
+                <label class="py-3 flex items-center justify-between gap-3 cursor-pointer">
+                  <div>
+                    <span class="block font-label text-label-md text-light-primary">Risk Identification</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant">Highlight potential risk areas for human reviewer inspection.</span>
+                  </div>
+                  <input type="checkbox" checked onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary">
+                </label>
+                <label class="py-3 flex items-center justify-between gap-3 cursor-pointer">
+                  <div>
+                    <span class="block font-label text-label-md text-light-primary">Obligation Detection</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant">Surface recurring deadlines, deliverables, and notice windows.</span>
+                  </div>
+                  <input type="checkbox" checked onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary">
+                </label>
+                <label class="py-3 flex items-center justify-between gap-3 cursor-pointer">
+                  <div>
+                    <span class="block font-label text-label-md text-light-primary">Confidentiality Review</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant">Flag NDA and data-handling language for closer review.</span>
+                  </div>
+                  <input type="checkbox" checked onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary">
+                </label>
+                <label class="py-3 flex items-center justify-between gap-3 cursor-pointer">
+                  <div>
+                    <span class="block font-label text-label-md text-light-primary">Display Source Citations</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant">Show supporting clause excerpts alongside AI explanations.</span>
+                  </div>
+                  <input type="checkbox" checked onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary">
+                </label>
+                <label class="py-3 flex items-center justify-between gap-3 cursor-pointer">
+                  <div>
+                    <span class="block font-label text-label-md text-light-primary">Human Review Reminder</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant">Display verification reminder on all AI-assisted analysis screens.</span>
+                  </div>
+                  <input type="checkbox" checked onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary">
+                </label>
+              </div>
+            </section>
+
+            <!-- 7. Notifications -->
+            <section id="panel-notifications" class="settings-panel hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="pb-3 border-b border-light-outline-variant">
+                <h2 class="font-headline text-headline-md text-light-primary">Notifications</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Proposed in-app and email notification channel preferences.</p>
+              </div>
+
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr class="border-b border-light-outline-variant">
+                      <th class="py-2 font-label text-label-sm text-light-on-surface-variant uppercase">Event</th>
+                      <th class="py-2 font-label text-label-sm text-light-on-surface-variant uppercase text-center">In-App</th>
+                      <th class="py-2 font-label text-label-sm text-light-on-surface-variant uppercase text-center">Email</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-light-outline-variant">
+                    <tr><td class="py-2.5 font-body text-body-sm">Document analysis completed</td><td class="py-2.5 text-center"><input type="checkbox" checked onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary"></td><td class="py-2.5 text-center"><input type="checkbox" checked onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary"></td></tr>
+                    <tr><td class="py-2.5 font-body text-body-sm">High-priority findings detected</td><td class="py-2.5 text-center"><input type="checkbox" checked onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary"></td><td class="py-2.5 text-center"><input type="checkbox" checked onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary"></td></tr>
+                    <tr><td class="py-2.5 font-body text-body-sm">Document review reminders</td><td class="py-2.5 text-center"><input type="checkbox" checked onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary"></td><td class="py-2.5 text-center"><input type="checkbox" onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary"></td></tr>
+                    <tr><td class="py-2.5 font-body text-body-sm">New workspace invitations</td><td class="py-2.5 text-center"><input type="checkbox" checked onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary"></td><td class="py-2.5 text-center"><input type="checkbox" checked onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary"></td></tr>
+                    <tr><td class="py-2.5 font-body text-body-sm">Member activity</td><td class="py-2.5 text-center"><input type="checkbox" onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary"></td><td class="py-2.5 text-center"><input type="checkbox" onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary"></td></tr>
+                    <tr><td class="py-2.5 font-body text-body-sm">Document comments and mentions</td><td class="py-2.5 text-center"><input type="checkbox" checked onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary"></td><td class="py-2.5 text-center"><input type="checkbox" checked onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary"></td></tr>
+                    <tr><td class="py-2.5 font-body text-body-sm">Weekly workspace summary</td><td class="py-2.5 text-center"><input type="checkbox" onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary"></td><td class="py-2.5 text-center"><input type="checkbox" checked onchange="markDirty()" class="rounded-sm border-light-outline-variant text-light-primary"></td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="pt-3 border-t border-light-outline-variant flex justify-end">
+                <button type="button" onclick="saveSettings(&#39;Notification preferences saved (illustrative preview).&#39;)" class="px-gutter-md py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md">Save Notification Preferences</button>
+              </div>
+            </section>
+
+            <!-- 8. Privacy & Data -->
+            <section id="panel-privacy" class="settings-panel hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="pb-3 border-b border-light-outline-variant">
+                <h2 class="font-headline text-headline-md text-light-primary">Privacy &amp; Data</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Workspace data handling overview and administrative data requests.</p>
+              </div>
+
+              <div class="p-3 rounded-sm bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-on-surface">
+                Notice: Workspace documents may contain confidential legal information. Review internal confidentiality policies before uploading sensitive agreements.
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <div>
+                  <label for="priv-vis" class="block font-label text-label-md text-light-primary mb-1">Document Access Visibility</label>
+                  <select id="priv-vis" onchange="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                    <option value="workspace" selected>Restricted to invited Corporate Legal members</option>
+                    <option value="assigned">Restricted to explicitly assigned reviewers</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="priv-ai" class="block font-label text-label-md text-light-primary mb-1">AI Processing Preference</label>
+                  <select id="priv-ai" onchange="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                    <option value="workspace-only" selected>Process documents only on explicit user request</option>
+                    <option value="auto">Analyze newly uploaded documents automatically</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="p-gutter-md rounded-sm bg-light-surface-container-low border border-light-outline-variant flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <span class="block font-title text-title-md text-light-primary">Workspace Data Requests</span>
+                  <span class="block font-body text-body-sm text-light-on-surface-variant">Submit an administrative export or deletion request for review.</span>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <button type="button" onclick="showBanner(&#39;Data export request submitted for workspace review (illustrative preview).&#39;)" class="px-3 py-1.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md text-light-primary">Request Data Export</button>
+                  <button type="button" onclick="showBanner(&#39;Data deletion request submitted for administrative review (illustrative preview).&#39;)" class="px-3 py-1.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md text-light-primary">Request Data Deletion</button>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-2 text-light-on-surface-variant pt-2 border-t border-light-outline-variant">
+                <span class="font-body text-body-sm">Data retention: Retained per workspace policy until removed by an authorized owner.</span>
+                <a href="#privacy-policy" class="font-label text-label-md text-light-primary underline">Privacy Policy (Placeholder)</a>
+              </div>
+            </section>
+
+            <!-- 9. Access & Permissions -->
+            <section id="panel-access" class="settings-panel hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="pb-3 border-b border-light-outline-variant">
+                <h2 class="font-headline text-headline-md text-light-primary">Access &amp; Permissions</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Workspace-level defaults. Individual document permissions are managed per document.</p>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <div>
+                  <label for="acc-role" class="block font-label text-label-md text-light-primary mb-1">Default Role for Invited Members</label>
+                  <select id="acc-role" onchange="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                    <option value="Member" selected>Member</option>
+                    <option value="Legal Reviewer">Legal Reviewer</option>
+                    <option value="Viewer">Viewer</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="acc-invite-pol" class="block font-label text-label-md text-light-primary mb-1">Invitation Policy</label>
+                  <select id="acc-invite-pol" onchange="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                    <option value="admins" selected>Only Owner and Admins can invite members</option>
+                    <option value="owner">Only Workspace Owner can invite members</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="acc-vis" class="block font-label text-label-md text-light-primary mb-1">Workspace Visibility</label>
+                  <select id="acc-vis" onchange="markDirty()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+                    <option value="private" selected>Private — Invite-only</option>
+                    <option value="org">Discoverable within Example Corporation</option>
+                  </select>
+                </div>
+                <div class="flex flex-col justify-end">
+                  <a href="../team-members/JurivexAIWorkspaceMembers.html" class="inline-flex items-center justify-center gap-2 px-3 py-2 rounded-sm border border-light-outline-variant bg-light-surface-container-low font-label text-label-md text-light-primary hover:bg-light-surface-container">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">group</span>
+                    <span>Manage Workspace Members &amp; Roles</span>
+                  </a>
+                </div>
+              </div>
+            </section>
+
+            <!-- 10. Danger Zone -->
+            <section id="panel-danger" class="settings-panel bg-light-surface-container-lowest border border-warning rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="pb-3 border-b border-light-outline-variant">
+                <h2 class="font-headline text-headline-md text-light-primary">Danger Zone</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">High-impact administrative actions. Both actions require explicit confirmation.</p>
+              </div>
+
+              <div class="flex flex-col gap-3">
+                <div class="p-gutter-md rounded-sm bg-light-surface-container-low border border-light-outline-variant flex flex-wrap items-center justify-between gap-3">
+                  <div class="max-w-lg">
+                    <span class="block font-title text-title-md text-light-primary">Transfer Ownership</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant">Transfer primary ownership of Corporate Legal to an existing Admin. Your role will step down to Admin.</span>
+                  </div>
+                  <button type="button" onclick="openDangerModal(&#39;transfer&#39;)" class="px-3 py-2 rounded-sm border border-warning bg-warning-container text-on-warning-container font-label text-label-md whitespace-nowrap">Transfer Ownership</button>
+                </div>
+
+                <div class="p-gutter-md rounded-sm bg-light-surface-container-low border border-light-outline-variant flex flex-wrap items-center justify-between gap-3">
+                  <div class="max-w-lg">
+                    <span class="block font-title text-title-md text-light-primary">Delete Workspace</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant">Permanently remove this workspace and revoke member access. Export any required documents beforehand.</span>
+                  </div>
+                  <button type="button" onclick="openDangerModal(&#39;delete&#39;)" class="px-3 py-2 rounded-sm border border-light-error bg-light-error-container text-light-on-error-container font-label text-label-md whitespace-nowrap">Delete Workspace</button>
+                </div>
+              </div>
+            </section>
+
+          </div>
+        </div>
+
+        <!-- Footer Disclaimer & Preview State Switcher -->
+        <footer class="pt-gutter-md border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm text-light-on-surface-variant">
+          <span class="font-body text-body-sm">
+            Demonstration workspace — configuration options are proposed UI capabilities and do not persist live changes.
+          </span>
+          <div class="flex items-center gap-2">
+            <label for="preview-state-select" class="font-label text-label-sm">Preview state:</label>
+            <select id="preview-state-select" onchange="triggerPreviewState(this.value)" class="px-2.5 py-1 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm text-light-on-surface">
+              <option value="default">Default Settings</option>
+              <option value="unsaved">Unsaved Changes</option>
+              <option value="save-success">Save Successful</option>
+              <option value="save-failed">Save Failed</option>
+            </select>
+          </div>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <!-- Reset Confirmation Modal -->
+  <div id="reset-modal" role="dialog" aria-modal="true" aria-labelledby="reset-modal-title" class="hidden fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-light-primary/40">
+    <div class="w-full max-w-md bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-lg flex flex-col gap-gutter-md">
+      <h2 id="reset-modal-title" class="font-headline text-headline-md text-light-primary">Reset Unsaved Changes?</h2>
+      <p class="font-body text-body-md text-light-on-surface-variant">Revert all modified fields back to the last saved workspace configuration?</p>
+      <div class="flex items-center justify-end gap-2 pt-2 border-t border-light-outline-variant">
+        <button type="button" onclick="closeResetModal()" class="px-4 py-2 rounded-sm border border-light-outline-variant font-label text-label-md text-light-primary">Cancel</button>
+        <button type="button" onclick="confirmReset()" class="px-4 py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md">Reset Changes</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Danger Action Confirmation Modal -->
+  <div id="danger-modal" role="dialog" aria-modal="true" aria-labelledby="danger-modal-title" class="hidden fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-light-primary/40">
+    <div class="w-full max-w-md bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-lg flex flex-col gap-gutter-md">
+      <h2 id="danger-modal-title" class="font-headline text-headline-md text-light-primary">Confirm Action</h2>
+      <p id="danger-modal-desc" class="font-body text-body-sm text-light-on-surface-variant"></p>
+      <div>
+        <label for="danger-confirm-input" class="block font-label text-label-sm text-light-primary mb-1">Type <span class="font-mono">Corporate Legal</span> to confirm</label>
+        <input id="danger-confirm-input" type="text" oninput="validateDangerInput()" placeholder="Corporate Legal" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+      </div>
+      <div class="flex items-center justify-end gap-2 pt-2 border-t border-light-outline-variant">
+        <button type="button" onclick="closeDangerModal()" class="px-4 py-2 rounded-sm border border-light-outline-variant font-label text-label-md text-light-primary">Cancel</button>
+        <button type="button" id="danger-confirm-btn" disabled onclick="executeDangerAction()" class="px-4 py-2 rounded-sm bg-light-surface-container-high text-light-on-surface-variant border border-light-outline-variant font-label text-label-md cursor-not-allowed">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="hidden fixed inset-0 z-50 lg:hidden">
+    <div class="fixed inset-0 bg-light-primary/40" onclick="toggleMobileDrawer()"></div>
+    <aside class="relative w-64 max-w-[80vw] min-h-[1024px] bg-light-surface-container-lowest border-r border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex items-center justify-between pb-3 border-b border-light-outline-variant">
+        <span class="font-title text-title-lg text-light-primary">Jurivex <span class="font-mono text-mono-sm text-light-secondary">AI</span></span>
+        <button type="button" onclick="toggleMobileDrawer()" aria-label="Close navigation menu" class="w-8 h-8 rounded-sm border border-light-outline-variant inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <nav class="flex flex-col gap-1">
+        <a href="../dashboard/JurivexAIDashboard.html" class="px-3 py-2 rounded-sm font-label text-label-md text-light-on-surface-variant">Dashboard</a>
+        <a href="../document-library/JurivexAIDocumentLibrary.html" class="px-3 py-2 rounded-sm font-label text-label-md text-light-on-surface-variant">Document Library</a>
+        <a href="../team-members/JurivexAIWorkspaceMembers.html" class="px-3 py-2 rounded-sm font-label text-label-md text-light-on-surface-variant">Team Members</a>
+        <a href="#workspace-settings" class="px-3 py-2 rounded-sm bg-light-surface-container font-label text-label-md text-light-primary">Workspace Settings</a>
+      </nav>
+    </aside>
+  </div>
+
+  <script>
+    let dangerMode = null;
+
+    function selectCategory(cat) {
+      document.querySelectorAll('.settings-panel').forEach((p) => {
+        if (cat === 'general' && p.id === 'panel-danger') {
+          p.classList.remove('hidden');
+        } else if (p.id === `panel-${cat}`) {
+          p.classList.remove('hidden');
+        } else {
+          p.classList.add('hidden');
+        }
+      });
+
+      document.querySelectorAll('.settings-nav-btn').forEach((btn) => {
+        const active = btn.getAttribute('data-cat-btn') === cat;
+        btn.className = active
+          ? 'settings-nav-btn flex items-center gap-2.5 px-3 py-2 rounded-sm bg-light-surface-container text-light-primary border border-light-outline-variant font-label text-label-md whitespace-nowrap text-left'
+          : 'settings-nav-btn flex items-center gap-2.5 px-3 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low font-label text-label-md whitespace-nowrap text-left';
+        const icon = btn.querySelector('.material-symbols-outlined');
+        if (icon) {
+          icon.classList.toggle('text-light-secondary', active);
+        }
+      });
+    }
+
+    function markDirty() {
+      document.getElementById('unsaved-pill').classList.remove('hidden');
+    }
+
+    function saveSettings(customMsg) {
+      const btn = document.getElementById('save-changes-btn');
+      const label = document.getElementById('save-changes-label');
+      btn.disabled = true;
+      label.textContent = 'Saving...';
+      setTimeout(() => {
+        btn.disabled = false;
+        label.textContent = 'Save Changes';
+        document.getElementById('unsaved-pill').classList.add('hidden');
+        showBanner(customMsg || 'Workspace settings saved (illustrative preview).', 'success');
+      }, 600);
+    }
+
+    function showBanner(msg, tone = 'success') {
+      const b = document.getElementById('settings-banner');
+      const icon = document.getElementById('settings-banner-icon');
+      document.getElementById('settings-banner-text').textContent = msg;
+      if (tone === 'error') {
+        b.className = 'rounded-md border border-light-error bg-light-error-container text-light-on-error-container px-gutter-md py-2.5 flex items-center justify-between gap-2';
+        icon.textContent = 'error';
+      } else {
+        b.className = 'rounded-md border border-success bg-success-container text-on-success-container px-gutter-md py-2.5 flex items-center justify-between gap-2';
+        icon.textContent = 'check_circle';
+      }
+      b.classList.remove('hidden');
+    }
+
+    function simulateLogoUpload() {
+      document.getElementById('logo-placeholder-icon').textContent = 'verified';
+      document.getElementById('logo-status-text').textContent = 'Custom workspace mark uploaded (preview).';
+      document.getElementById('remove-logo-btn').classList.remove('hidden');
+      markDirty();
+    }
+
+    function removeLogo() {
+      document.getElementById('logo-placeholder-icon').textContent = 'apartment';
+      document.getElementById('logo-status-text').textContent = 'No logo uploaded. Neutral placeholder shown.';
+      document.getElementById('remove-logo-btn').classList.add('hidden');
+      markDirty();
+    }
+
+    function openResetModal() {
+      document.getElementById('reset-modal').classList.remove('hidden');
+    }
+
+    function closeResetModal() {
+      document.getElementById('reset-modal').classList.add('hidden');
+    }
+
+    function confirmReset() {
+      closeResetModal();
+      document.getElementById('unsaved-pill').classList.add('hidden');
+      showBanner('Workspace settings reset to last saved values.', 'success');
+    }
+
+    function openDangerModal(mode) {
+      dangerMode = mode;
+      document.getElementById('danger-confirm-input').value = '';
+      validateDangerInput();
+      document.getElementById('danger-modal-title').textContent = mode === 'delete' ? 'Delete Workspace' : 'Transfer Workspace Ownership';
+      document.getElementById('danger-modal-desc').textContent = mode === 'delete'
+        ? 'Deleting Corporate Legal will revoke access for all members. This preview does not delete live data.'
+        : 'Transferring ownership assigns primary control to an Admin. This preview does not alter live permissions.';
+      document.getElementById('danger-modal').classList.remove('hidden');
+    }
+
+    function closeDangerModal() {
+      document.getElementById('danger-modal').classList.add('hidden');
+    }
+
+    function validateDangerInput() {
+      const val = document.getElementById('danger-confirm-input').value.trim();
+      const btn = document.getElementById('danger-confirm-btn');
+      const ok = val === 'Corporate Legal';
+      btn.disabled = !ok;
+      btn.className = ok
+        ? 'px-4 py-2 rounded-sm bg-light-error text-light-on-error font-label text-label-md'
+        : 'px-4 py-2 rounded-sm bg-light-surface-container-high text-light-on-surface-variant border border-light-outline-variant font-label text-label-md cursor-not-allowed';
+    }
+
+    function executeDangerAction() {
+      closeDangerModal();
+      showBanner(dangerMode === 'delete' ? 'Workspace deletion request recorded (illustrative preview).' : 'Ownership transfer request recorded (illustrative preview).', 'success');
+    }
+
+    function triggerPreviewState(val) {
+      if (val === 'unsaved') {
+        markDirty();
+        document.getElementById('settings-banner').classList.add('hidden');
+      } else if (val === 'save-success') {
+        document.getElementById('unsaved-pill').classList.add('hidden');
+        showBanner('Workspace settings saved successfully (illustrative preview).', 'success');
+      } else if (val === 'save-failed') {
+        showBanner('Unable to save workspace settings. Please check your connection and try again.', 'error');
+      } else {
+        document.getElementById('unsaved-pill').classList.add('hidden');
+        document.getElementById('settings-banner').classList.add('hidden');
+      }
+    }
+
+    function toggleSidebarCollapse() {
+      const sidebar = document.getElementById('app-sidebar');
+      sidebar.classList.toggle('lg:w-64');
+      sidebar.classList.toggle('lg:w-20');
+      sidebar.querySelectorAll('[data-sidebar-label]').forEach((el) => el.classList.toggle('hidden'));
+    }
+
+    function toggleMobileDrawer() {
+      document.getElementById('mobile-drawer').classList.toggle('hidden');
+    }
+  </script>
+
+
+</body></html>
