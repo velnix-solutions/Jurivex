@@ -1,0 +1,805 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finding Details — FND-0042 — Jurivex AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#132238',
+        'brand-brass': '#9E7438',
+        'brand-brass-soft': '#B5894A',
+        'success': '#1B5E42',
+        'success-container': '#E2F2EB',
+        'on-success-container': '#0F3D29',
+        'warning': '#7D571E',
+        'warning-container': '#FFEEDD',
+        'on-warning-container': '#452B00',
+        'light-primary': '#000B1F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#132238',
+        'light-on-primary-container': '#D5E3FF',
+        'light-secondary': '#7D571E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDD',
+        'light-on-secondary-container': '#452B00',
+        'light-tertiary': '#130900',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#301E01',
+        'light-on-tertiary-container': '#FFEEDB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9FB',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FBF9FB',
+        'light-surface-dim': '#DBD9DB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F5',
+        'light-surface-container': '#EFEDEF',
+        'light-surface-container-high': '#EAE7EA',
+        'light-surface-container-highest': '#E4E2E4',
+        'light-on-surface': '#1B1B1D',
+        'light-surface-variant': '#E1E2EA',
+        'light-on-surface-variant': '#44474D',
+        'light-outline': '#75777E',
+        'light-outline-variant': '#C5C6CD',
+        'light-inverse-surface': '#132238',
+        'light-inverse-on-surface': '#F2F0F2',
+        'light-inverse-primary': '#B8C7E4',
+        'dark-primary': '#B8C7E4',
+        'dark-on-primary': '#0C1C32',
+        'dark-primary-container': '#132238',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#F0BE7A',
+        'dark-on-secondary': '#452B00',
+        'dark-secondary-container': '#644208',
+        'dark-on-secondary-container': '#FFEEDD',
+        'dark-tertiary': '#E3C194',
+        'dark-on-tertiary': '#412D0B',
+        'dark-tertiary-container': '#301E01',
+        'dark-on-tertiary-container': '#FFEEDB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0C1421',
+        'dark-on-background': '#E4E2E4',
+        'dark-surface': '#0C1421',
+        'dark-surface-dim': '#090F1A',
+        'dark-surface-bright': '#1D293B',
+        'dark-surface-container-lowest': '#080E17',
+        'dark-surface-container-low': '#132238',
+        'dark-surface-container': '#182840',
+        'dark-surface-container-high': '#223148',
+        'dark-surface-container-highest': '#2C3D57',
+        'dark-on-surface': '#E4E2E4',
+        'dark-surface-variant': '#44474D',
+        'dark-on-surface-variant': '#C5C6CD',
+        'dark-outline': '#8F9097',
+        'dark-outline-variant': '#39475F',
+        'dark-inverse-surface': '#FBF9FB',
+        'dark-inverse-on-surface': '#1B1B1D',
+        'dark-inverse-primary': '#000B1F',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Recursive"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Recursive"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.8px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&amp;family=Recursive:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .panel-shadow {
+      box-shadow: 0 10px 28px -14px rgba(19, 34, 56, 0.08), 0 1px 4px -1px rgba(19, 34, 56, 0.04);
+    }
+    .page-shadow {
+      box-shadow: 0 12px 32px -12px rgba(19, 34, 56, 0.14), 0 2px 6px -1px rgba(19, 34, 56, 0.06);
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-[1024px] flex bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Left Sidebar -->
+    <aside id="app-sidebar" aria-label="Workspace navigation" class="hidden lg:flex lg:w-64 shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant flex-col justify-between transition-all duration-surface-enter">
+      <div class="flex flex-col">
+        <div class="h-16 px-gutter-md border-b border-light-outline-variant flex items-center justify-between gap-2">
+          <a href="../landing/JurivexAILanding.html" class="inline-flex items-center gap-gutter-sm min-w-0 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
+              <rect width="28" height="28" rx="4" fill="#132238"></rect>
+              <path d="M8.5 7.5H19.5V9.5H15.2V17.2C15.2 19.3 13.8 20.8 11.6 20.8C10.3 20.8 9.2 20.3 8.5 19.6L9.8 18.0C10.3 18.5 10.9 18.8 11.5 18.8C12.5 18.8 13.1 18.1 13.1 17.0V9.5H8.5V7.5Z" fill="#FFFFFF"></path>
+              <rect x="17" y="16.5" width="3.5" height="3.5" rx="0.5" fill="#9E7438"></rect>
+            </svg>
+            <span data-sidebar-label class="flex items-baseline gap-1.5">
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary tracking-tight">Jurivex</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">AI</span>
+            </span>
+          </a>
+          <button type="button" onclick="toggleSidebarCollapse()" aria-label="Collapse sidebar" class="w-8 h-8 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dock_to_right</span>
+          </button>
+        </div>
+
+        <nav class="p-gutter-sm flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-0.5">
+            <span data-sidebar-label data-design-text-token="label-sm" class="px-2.5 py-1 font-label text-label-sm text-light-on-surface-variant uppercase">Workspace</span>
+            <a href="../dashboard/JurivexAIDashboard.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">dashboard</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Dashboard</span>
+            </a>
+            <a href="../document-library/JurivexAIDocumentLibrary.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">folder_open</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Document Library</span>
+            </a>
+            <a href="../upload-document/JurivexAIUploadDocument.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">upload_file</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Upload Document</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-0.5">
+            <span data-sidebar-label data-design-text-token="label-sm" class="px-2.5 py-1 font-label text-label-sm text-light-on-surface-variant uppercase">AI Intelligence</span>
+            <a href="../ai-analysis/JurivexAIAnalysisResults.html" aria-current="page" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm bg-light-surface-container text-light-primary border border-light-outline-variant">
+              <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0" aria-hidden="true">analytics</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">AI Analysis</span>
+            </a>
+            <a href="#assistant" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">forum</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Ask Jurivex</span>
+            </a>
+            <a href="#compare" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">compare_arrows</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Document Comparison</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-0.5">
+            <span data-sidebar-label data-design-text-token="label-sm" class="px-2.5 py-1 font-label text-label-sm text-light-on-surface-variant uppercase">Management</span>
+            <a href="#history" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">history</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Version History</span>
+            </a>
+            <a href="#team" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">group</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Team Members</span>
+            </a>
+            <a href="#reports" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">summarize</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Reports</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-0.5">
+            <span data-sidebar-label data-design-text-token="label-sm" class="px-2.5 py-1 font-label text-label-sm text-light-on-surface-variant uppercase">Settings</span>
+            <a href="#workspace-settings" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">tune</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Workspace Settings</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md border-t border-light-outline-variant flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded-sm bg-light-primary text-light-on-primary inline-flex items-center justify-center shrink-0">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">AR</span>
+        </span>
+        <div data-sidebar-label class="min-w-0">
+          <span data-design-text-token="label-md" class="block font-label text-label-md text-light-primary truncate">Alex Rivera</span>
+          <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant truncate">Corporate Legal</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Top Navigation Bar -->
+      <header class="sticky top-0 z-30 h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md md:px-gutter-xl flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <button type="button" onclick="toggleMobileDrawer()" aria-label="Open navigation menu" class="lg:hidden w-9 h-9 rounded-sm border border-light-outline-variant text-light-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+
+          <button type="button" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">corporate_fare</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary whitespace-nowrap">Corporate Legal</span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+          </button>
+
+          <span class="hidden md:inline-block w-px h-4 bg-light-outline-variant" aria-hidden="true"></span>
+          <span data-design-text-token="mono-sm" class="hidden md:inline font-mono text-mono-sm text-light-on-surface-variant truncate">Document Library / Master Service Agreement / AI Analysis / Finding Details</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <div class="relative hidden sm:block w-48 md:w-56">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" placeholder="Search documents, contracts..." aria-label="Global workspace search" class="w-full pl-9 pr-3 py-1.5 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface">
+          </div>
+          <button type="button" aria-label="Notifications" class="relative w-9 h-9 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+            <span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+          </button>
+          <button type="button" aria-label="Help and documentation" class="hidden sm:inline-flex w-9 h-9 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">help_outline</span>
+          </button>
+          <a href="../workspace-selection/JurivexAIWorkspaceSelection.html" aria-label="User profile" class="w-9 h-9 rounded-sm bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">AR</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Scrollable Main Content -->
+      <main id="finding-details" class="flex-1 p-gutter-lg md:p-gutter-xl max-w-[1280px] w-full mx-auto flex flex-col gap-gutter-lg">
+
+        <!-- Feedback Banner -->
+        <div id="finding-banner" role="status" class="hidden rounded-md border border-light-outline-variant bg-success-container text-on-success-container px-gutter-md py-2.5 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+            <span id="finding-banner-text" data-design-text-token="body-sm" class="font-body text-body-sm"></span>
+          </div>
+          <button type="button" onclick="this.parentElement.classList.add(&#39;hidden&#39;)" aria-label="Dismiss" class="hover:opacity-75">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Finding Header -->
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <a href="../ai-analysis/JurivexAIAnalysisResults.html" class="inline-flex items-center gap-1.5 font-label text-label-md text-light-on-surface-variant hover:text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span>Back to Analysis Results</span>
+            </a>
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-primary">FND-0042</span>
+              <span id="header-review-badge" class="px-2.5 py-0.5 rounded-sm bg-warning-container text-on-warning-container font-label text-label-sm">Needs Review</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Master Service Agreement.pdf</span>
+            <div class="flex flex-wrap items-center gap-3">
+              <h1 id="finding-title-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary">
+                Broad Limitation of Liability
+              </h1>
+              <span id="finding-risk-badge" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-sm bg-light-error-container text-light-on-error-container font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">error</span>
+                <span>Risk Level: High</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Finding Metadata Row -->
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-light-on-surface-variant">
+            <span id="meta-clause-num" data-design-text-token="mono-sm" class="font-mono text-mono-sm">Clause: 4.2</span>
+            <span aria-hidden="true">•</span>
+            <span id="meta-category" data-design-text-token="mono-sm" class="font-mono text-mono-sm">Category: Liability</span>
+            <span aria-hidden="true">•</span>
+            <span id="meta-source-page" data-design-text-token="mono-sm" class="font-mono text-mono-sm">Source Page: 7</span>
+            <span aria-hidden="true">•</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">Analysis Date: December 08, 2026</span>
+          </div>
+
+          <!-- Header Actions -->
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" onclick="toggleMarkForReview(this)" class="inline-flex items-center justify-center gap-1.5 px-gutter-md py-2 rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark_add</span>
+              <span>Mark for Review</span>
+            </button>
+
+            <div class="relative">
+              <button type="button" onclick="toggleMoreMenu()" aria-haspopup="true" class="inline-flex items-center justify-center gap-1 px-3 py-2 rounded-sm bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-md">
+                <span>More Actions</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">more_vert</span>
+              </button>
+              <div id="finding-more-menu" class="hidden absolute left-0 sm:right-0 sm:left-auto mt-2 w-52 bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow py-1 z-40">
+                <button type="button" onclick="showFindingBanner(&#39;Copied finding reference FND-0042.&#39;)" class="w-full text-left px-3 py-2 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low">Copy Finding Reference</button>
+                <button type="button" onclick="showFindingBanner(&#39;Preparing Finding Details export...&#39;)" class="w-full text-left px-3 py-2 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low">Export Finding Details</button>
+                <a href="../ai-analysis/JurivexAIAnalysisResults.html" class="block px-3 py-2 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low">View Document Analysis</a>
+                <button type="button" onclick="showFindingBanner(&#39;Issue report dialog opened.&#39;)" class="w-full text-left px-3 py-2 font-body text-body-sm text-light-error hover:bg-light-error-container">Report an Issue</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Two-Column Investigation Layout -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- Left Column (6 cols): Finding Analysis, Why It Matters, Related Clauses, Review & Collaboration -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg min-w-0">
+
+            <!-- AI Finding Summary Card -->
+            <section aria-label="AI Finding Summary" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-light-outline-variant">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">AI Finding Summary</h2>
+                <span class="px-2 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                  AI-generated interpretation — requires professional review.
+                </span>
+              </div>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary">
+                The limitation of liability clause may restrict available remedies and create an imbalance in contractual exposure.
+              </p>
+
+              <dl class="grid grid-cols-2 gap-3 pt-2 border-t border-light-outline-variant">
+                <div>
+                  <dt data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Risk Level</dt>
+                  <dd class="mt-0.5 inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-light-error-container text-light-on-error-container font-label text-label-sm">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">error</span>
+                    <span>High</span>
+                  </dd>
+                </div>
+                <div>
+                  <dt data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Clause Reference</dt>
+                  <dd data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary mt-0.5">Section 4.2</dd>
+                </div>
+                <div>
+                  <dt data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Source Page</dt>
+                  <dd data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary mt-0.5">Page 7</dd>
+                </div>
+                <div>
+                  <dt data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Finding Category</dt>
+                  <dd data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary mt-0.5">Liability</dd>
+                </div>
+              </dl>
+            </section>
+
+            <!-- Why This Finding Matters -->
+            <section aria-label="Why This Finding Matters" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-lg flex flex-col gap-gutter-md">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-primary pb-2 border-b border-light-outline-variant">Why This Finding Matters</h2>
+
+              <div class="flex flex-col gap-1">
+                <h3 data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Potential Concern</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">
+                  The clause appears to establish limitations on the types or amount of liability that may be recovered.
+                </p>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <h3 data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Business Impact</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">
+                  Depending on its scope and exclusions, this provision could affect the remedies available if contractual obligations are not fulfilled.
+                </p>
+              </div>
+
+              <div class="p-3 rounded-sm bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-1.5">
+                <h3 data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase">Review Considerations</h3>
+                <ul class="list-disc pl-5 flex flex-col gap-1 font-body text-body-sm text-light-primary">
+                  <li>Review the scope of the liability limitation.</li>
+                  <li>Examine exclusions and exceptions.</li>
+                  <li>Compare the provision with related indemnity obligations.</li>
+                  <li>Assess whether the allocation of risk aligns with organizational requirements.</li>
+                </ul>
+              </div>
+            </section>
+
+            <!-- Related Contract Clauses -->
+            <section aria-label="Related Contract Clauses" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-lg flex flex-col gap-3">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-primary pb-2 border-b border-light-outline-variant">Related Contract Clauses</h2>
+
+              <div class="divide-y divide-light-outline-variant">
+                <div class="py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                  <div>
+                    <span data-design-text-token="label-md" class="block font-label text-label-md text-light-primary">Clause 4.3 — Exceptions to Liability</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Category: Liability</span>
+                  </div>
+                  <div class="flex items-center gap-3 shrink-0">
+                    <span class="px-2 py-0.5 rounded-sm bg-warning-container text-on-warning-container font-label text-label-sm">Medium</span>
+                    <button type="button" onclick="selectRelatedClause(&#39;4.3&#39;, &#39;Exceptions to Liability&#39;, &#39;Liability&#39;, &#39;Medium&#39;)" class="font-label text-label-md text-light-primary hover:text-light-secondary underline underline-offset-4">View Finding</button>
+                  </div>
+                </div>
+
+                <div class="py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                  <div>
+                    <span data-design-text-token="label-md" class="block font-label text-label-md text-light-primary">Clause 6.1 — Indemnification</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Category: Indemnity</span>
+                  </div>
+                  <div class="flex items-center gap-3 shrink-0">
+                    <span class="px-2 py-0.5 rounded-sm bg-warning-container text-on-warning-container font-label text-label-sm">Medium</span>
+                    <button type="button" onclick="selectRelatedClause(&#39;6.1&#39;, &#39;Indemnification&#39;, &#39;Indemnity&#39;, &#39;Medium&#39;)" class="font-label text-label-md text-light-primary hover:text-light-secondary underline underline-offset-4">View Finding</button>
+                  </div>
+                </div>
+
+                <div class="py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                  <div>
+                    <span data-design-text-token="label-md" class="block font-label text-label-md text-light-primary">Clause 9.1 — Termination Rights</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Category: Termination</span>
+                  </div>
+                  <div class="flex items-center gap-3 shrink-0">
+                    <span class="px-2 py-0.5 rounded-sm bg-light-error-container text-light-on-error-container font-label text-label-sm">High</span>
+                    <button type="button" onclick="selectRelatedClause(&#39;9.1&#39;, &#39;Termination Rights&#39;, &#39;Termination&#39;, &#39;High&#39;)" class="font-label text-label-md text-light-primary hover:text-light-secondary underline underline-offset-4">View Finding</button>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Review and Collaboration Panel -->
+            <section aria-label="Review and Collaboration" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-lg flex flex-col gap-gutter-md">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-primary pb-2 border-b border-light-outline-variant">Review &amp; Collaboration</h2>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-1">
+                  <label for="review-status-select" class="font-label text-label-md text-light-primary">Review Status</label>
+                  <select id="review-status-select" onchange="updateReviewStatus(this.value)" class="px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface">
+                    <option value="Needs Review" selected>Needs Review</option>
+                    <option value="Under Review">Under Review</option>
+                    <option value="Reviewed">Reviewed</option>
+                    <option value="Escalated">Escalated</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-col gap-1">
+                  <label for="assigned-reviewer-select" class="font-label text-label-md text-light-primary">Assigned Reviewer</label>
+                  <select id="assigned-reviewer-select" class="px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface">
+                    <option value="Alex Rivera" selected>Alex Rivera</option>
+                    <option value="Elena Morales">Elena Morales</option>
+                    <option value="Sarah Wilson">Sarah Wilson</option>
+                    <option value="James Carter">James Carter</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <label for="reviewer-notes" class="font-label text-label-md text-light-primary">Reviewer Notes</label>
+                <textarea id="reviewer-notes" rows="3" placeholder="Add observations or review notes..." class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface"></textarea>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <button type="button" onclick="saveReviewerNotes()" class="px-gutter-md py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">Save Notes</button>
+                <button type="button" onclick="updateReviewStatus(&#39;Reviewed&#39;)" class="px-gutter-md py-2 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-md hover:bg-light-surface-container-low">Mark as Reviewed</button>
+                <button type="button" onclick="updateReviewStatus(&#39;Escalated&#39;)" class="px-gutter-md py-2 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-error font-label text-label-md hover:bg-light-error-container">Escalate Finding</button>
+              </div>
+
+              <!-- Activity History -->
+              <div class="pt-3 border-t border-light-outline-variant flex flex-col gap-2">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Activity History</span>
+                <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-surface-variant">
+                  <li class="flex items-center justify-between gap-2"><span>Finding identified by AI analysis</span><span class="font-mono text-mono-sm">Dec 08, 2026</span></li>
+                  <li class="flex items-center justify-between gap-2"><span>Finding opened for review</span><span class="font-mono text-mono-sm">Dec 08, 2026</span></li>
+                  <li class="flex items-center justify-between gap-2"><span>Reviewer note added</span><span class="font-mono text-mono-sm">Dec 08, 2026</span></li>
+                </ul>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-1">
+                  Changing a finding status to Reviewed records internal review progress and does not constitute formal legal approval.
+                </p>
+              </div>
+            </section>
+
+          </div>
+
+          <!-- Right Column (6 cols): Source Document Evidence & Traceability -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg min-w-0">
+
+            <!-- Source Evidence Panel -->
+            <section aria-label="Source Document Evidence" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow overflow-hidden flex flex-col">
+              <!-- Panel Header -->
+              <div class="px-gutter-md py-3 bg-light-surface-container-low border-b border-light-outline-variant flex flex-col gap-2">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Original Document Evidence</span>
+                    <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Master Service Agreement.pdf</h2>
+                  </div>
+                  <span id="evidence-page-badge" data-design-text-token="mono-sm" class="px-2 py-0.5 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-sm text-light-primary tabular-nums">Page 7 of 18</span>
+                </div>
+
+                <!-- Viewer Toolbar -->
+                <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">Clause: 4.2 — Limitation of Liability</span>
+                  <div class="flex items-center gap-1.5">
+                    <button type="button" onclick="changeEvidencePage(-1)" aria-label="Previous page" class="w-7 h-7 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-primary inline-flex items-center justify-center">
+                      <span class="material-symbols-outlined text-body-md" aria-hidden="true">chevron_left</span>
+                    </button>
+                    <button type="button" onclick="changeEvidencePage(1)" aria-label="Next page" class="w-7 h-7 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-primary inline-flex items-center justify-center">
+                      <span class="material-symbols-outlined text-body-md" aria-hidden="true">chevron_right</span>
+                    </button>
+                    <button type="button" onclick="changeEvidenceZoom(-10)" aria-label="Zoom out" class="w-7 h-7 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-primary inline-flex items-center justify-center">
+                      <span class="material-symbols-outlined text-body-md" aria-hidden="true">remove</span>
+                    </button>
+                    <span id="evidence-zoom-label" class="font-mono text-mono-sm text-light-primary tabular-nums px-1">100%</span>
+                    <button type="button" onclick="changeEvidenceZoom(10)" aria-label="Zoom in" class="w-7 h-7 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-primary inline-flex items-center justify-center">
+                      <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+                    </button>
+                    <button type="button" aria-label="Full-screen preview" class="w-7 h-7 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-primary inline-flex items-center justify-center">
+                      <span class="material-symbols-outlined text-body-md" aria-hidden="true">fullscreen</span>
+                    </button>
+                    <button type="button" onclick="showFindingBanner(&#39;Downloading Master Service Agreement.pdf...&#39;)" aria-label="Download document" class="w-7 h-7 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-primary inline-flex items-center justify-center">
+                      <span class="material-symbols-outlined text-body-md" aria-hidden="true">download</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Document Preview Area (Default Highlighted Source Passage) -->
+              <div id="evidence-viewer-page" class="bg-light-surface-container p-gutter-md md:p-gutter-lg">
+                <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm page-shadow p-gutter-lg flex flex-col gap-3">
+                  <div class="flex items-center justify-between pb-2 border-b border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">
+                    <span>MASTER SERVICE AGREEMENT · SAMPLE TEXT</span>
+                    <span>PAGE 7</span>
+                  </div>
+
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">
+                    <strong>4.1 Mutual Indemnification.</strong> Each party shall defend and indemnify the other against third-party claims arising from gross negligence or willful misconduct as specified in Section 6.
+                  </p>
+
+                  <div class="p-3 rounded-sm bg-light-secondary-container/50 border-l-2 border-brand-brass flex flex-col gap-1">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase">Highlighted Source Passage · Clause 4.2</span>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary leading-relaxed">
+                      &#34;Except as expressly provided in this Agreement, neither party shall be liable for indirect, incidental, special, or consequential damages arising out of the performance of this Agreement, subject to the limitations and exceptions set forth herein.&#34;
+                    </p>
+                  </div>
+
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">
+                    <strong>4.3 Exceptions to Liability.</strong> Nothing in Section 4.2 shall limit either party&#39;s liability for breaches of confidentiality obligations under Section 7 or unauthorized use of intellectual property.
+                  </p>
+                </article>
+              </div>
+
+              <!-- Source Evidence Loading State (Hidden by default) -->
+              <div id="evidence-loading-state" class="hidden bg-light-surface-container p-gutter-lg">
+                <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-3">
+                  <div class="h-5 w-1/2 bg-light-surface-container rounded-sm animate-pulse"></div>
+                  <div class="h-4 w-full bg-light-surface-container-low rounded-sm animate-pulse"></div>
+                  <div class="h-20 w-full bg-light-surface-container-low rounded-sm animate-pulse"></div>
+                  <div class="h-4 w-4/5 bg-light-surface-container-low rounded-sm animate-pulse"></div>
+                </div>
+              </div>
+
+              <!-- Source Evidence Unavailable State (Hidden by default) -->
+              <div id="evidence-unavailable-state" class="hidden bg-light-surface-container p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-lg text-light-on-surface-variant" aria-hidden="true">find_in_page</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Source Evidence Unavailable</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant max-w-md">
+                  The original source passage could not be displayed. Review the document directly to verify the context of this finding.
+                </p>
+                <a href="../document-details/JurivexAIDocumentDetails.html" class="mt-2 inline-flex items-center gap-2 px-gutter-md py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+                  <span>Open Document</span>
+                </a>
+              </div>
+            </section>
+
+            <!-- Evidence Traceability Card -->
+            <section aria-label="Evidence Traceability" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-lg flex flex-col gap-3">
+              <div class="flex items-center justify-between pb-2 border-b border-light-outline-variant">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Evidence Traceability</h2>
+                <a href="../document-details/JurivexAIDocumentDetails.html" class="inline-flex items-center gap-1 font-label text-label-md text-light-secondary hover:text-light-primary underline underline-offset-4">
+                  <span>Open in Document Preview</span>
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+                </a>
+              </div>
+
+              <dl class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <dt data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Source Document Name</dt>
+                  <dd data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">Master Service Agreement.pdf</dd>
+                </div>
+                <div>
+                  <dt data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Page Number</dt>
+                  <dd data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">Page 7 of 18</dd>
+                </div>
+                <div>
+                  <dt data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Clause Number</dt>
+                  <dd data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">4.2</dd>
+                </div>
+                <div>
+                  <dt data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Finding Reference</dt>
+                  <dd data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">FND-0042</dd>
+                </div>
+                <div>
+                  <dt data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Analysis Version</dt>
+                  <dd data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">1.0</dd>
+                </div>
+                <div class="sm:col-span-2 pt-2 border-t border-light-outline-variant">
+                  <dt data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Extracted Passage</dt>
+                  <dd data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface mt-0.5">
+                    &#34;Except as expressly provided in this Agreement, neither party shall be liable for indirect, incidental, special, or consequential damages...&#34;
+                  </dd>
+                </div>
+              </dl>
+            </section>
+
+          </div>
+        </div>
+
+        <!-- Footer Accuracy Note & State Preview Selector -->
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 pt-2 border-t border-light-outline-variant">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            Demonstration workspace — AI findings and sample citations are decision support only and require qualified legal review.
+          </p>
+          <div class="flex items-center gap-2 shrink-0">
+            <label for="evidence-state-select" class="font-mono text-mono-sm text-light-on-surface-variant">Preview state:</label>
+            <select id="evidence-state-select" onchange="setEvidenceState(this.value)" class="px-2 py-1 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-sm text-light-on-surface">
+              <option value="loaded" selected>Evidence Highlighted</option>
+              <option value="loading">Source Evidence Loading</option>
+              <option value="unavailable">Source Evidence Unavailable</option>
+            </select>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="hidden fixed inset-0 z-50 lg:hidden">
+    <div class="fixed inset-0 bg-light-primary/40" onclick="toggleMobileDrawer()"></div>
+    <aside class="relative w-72 max-w-[85vw] min-h-[1024px] bg-light-surface-container-lowest border-r border-light-outline-variant flex flex-col justify-between z-10" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div>
+        <div class="h-16 px-gutter-md border-b border-light-outline-variant flex items-center justify-between">
+          <span class="flex items-baseline gap-1.5">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Jurivex</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">AI</span>
+          </span>
+          <button type="button" onclick="toggleMobileDrawer()" aria-label="Close navigation menu" class="w-8 h-8 rounded-sm text-light-on-surface-variant hover:text-light-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <nav class="p-gutter-sm flex flex-col gap-1">
+          <a href="../dashboard/JurivexAIDashboard.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant font-label text-label-md">Dashboard</a>
+          <a href="../document-library/JurivexAIDocumentLibrary.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant font-label text-label-md">Document Library</a>
+          <a href="../ai-analysis/JurivexAIAnalysisResults.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm bg-light-surface-container text-light-primary border border-light-outline-variant font-label text-label-md">AI Analysis</a>
+        </nav>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    let evidencePage = 7;
+    let evidenceZoom = 100;
+
+    function toggleSidebarCollapse() {
+      const sidebar = document.getElementById('app-sidebar');
+      const labels = sidebar.querySelectorAll('[data-sidebar-label]');
+      const isCollapsed = sidebar.classList.contains('lg:w-16');
+      if (isCollapsed) {
+        sidebar.classList.remove('lg:w-16');
+        sidebar.classList.add('lg:w-64');
+        labels.forEach(el => el.classList.remove('hidden'));
+      } else {
+        sidebar.classList.remove('lg:w-64');
+        sidebar.classList.add('lg:w-16');
+        labels.forEach(el => el.classList.add('hidden'));
+      }
+    }
+
+    function toggleMobileDrawer() {
+      document.getElementById('mobile-drawer').classList.toggle('hidden');
+    }
+
+    function toggleMoreMenu() {
+      document.getElementById('finding-more-menu').classList.toggle('hidden');
+    }
+
+    function showFindingBanner(text) {
+      document.getElementById('finding-more-menu').classList.add('hidden');
+      document.getElementById('finding-banner-text').textContent = text;
+      document.getElementById('finding-banner').classList.remove('hidden');
+    }
+
+    function toggleMarkForReview(btn) {
+      const marked = btn.dataset.marked === 'true';
+      btn.dataset.marked = String(!marked);
+      if (!marked) {
+        btn.innerHTML = '<span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark_added</span><span>Marked for Review</span>';
+        showFindingBanner('Finding FND-0042 marked for review.');
+      } else {
+        btn.innerHTML = '<span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark_add</span><span>Mark for Review</span>';
+      }
+    }
+
+    function updateReviewStatus(status) {
+      document.getElementById('review-status-select').value = status;
+      document.getElementById('header-review-badge').textContent = status;
+      showFindingBanner(`Review status updated to "${status}".`);
+    }
+
+    function saveReviewerNotes() {
+      showFindingBanner('Reviewer notes saved.');
+    }
+
+    function selectRelatedClause(clause, title, category, risk) {
+      document.getElementById('finding-title-heading').textContent = title;
+      document.getElementById('meta-clause-num').textContent = `Clause: ${clause}`;
+      document.getElementById('meta-category').textContent = `Category: ${category}`;
+      showFindingBanner(`Loaded related clause ${clause} — ${title}.`);
+    }
+
+    function changeEvidencePage(delta) {
+      evidencePage = Math.max(1, Math.min(18, evidencePage + delta));
+      document.getElementById('evidence-page-badge').textContent = `Page ${evidencePage} of 18`;
+    }
+
+    function changeEvidenceZoom(delta) {
+      evidenceZoom = Math.max(50, Math.min(150, evidenceZoom + delta));
+      document.getElementById('evidence-zoom-label').textContent = `${evidenceZoom}%`;
+    }
+
+    function setEvidenceState(state) {
+      const viewer = document.getElementById('evidence-viewer-page');
+      const loading = document.getElementById('evidence-loading-state');
+      const unavailable = document.getElementById('evidence-unavailable-state');
+      [viewer, loading, unavailable].forEach(el => el.classList.add('hidden'));
+      if (state === 'loaded') viewer.classList.remove('hidden');
+      if (state === 'loading') loading.classList.remove('hidden');
+      if (state === 'unavailable') unavailable.classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>
