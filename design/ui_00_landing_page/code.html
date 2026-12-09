@@ -1,0 +1,1050 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jurivex AI — Legal Documents. Understood with Intelligence.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#132238',
+        'brand-brass': '#9E7438',
+        'brand-brass-soft': '#B5894A',
+        'success': '#1B5E42',
+        'success-container': '#E2F2EB',
+        'on-success-container': '#0F3D29',
+        'warning': '#7D571E',
+        'warning-container': '#FFEEDD',
+        'on-warning-container': '#452B00',
+        'light-primary': '#000B1F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#132238',
+        'light-on-primary-container': '#D5E3FF',
+        'light-secondary': '#7D571E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDD',
+        'light-on-secondary-container': '#452B00',
+        'light-tertiary': '#130900',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#301E01',
+        'light-on-tertiary-container': '#FFEEDB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9FB',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FBF9FB',
+        'light-surface-dim': '#DBD9DB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F5',
+        'light-surface-container': '#EFEDEF',
+        'light-surface-container-high': '#EAE7EA',
+        'light-surface-container-highest': '#E4E2E4',
+        'light-on-surface': '#1B1B1D',
+        'light-surface-variant': '#E1E2EA',
+        'light-on-surface-variant': '#44474D',
+        'light-outline': '#75777E',
+        'light-outline-variant': '#C5C6CD',
+        'light-inverse-surface': '#132238',
+        'light-inverse-on-surface': '#F2F0F2',
+        'light-inverse-primary': '#B8C7E4',
+        'dark-primary': '#B8C7E4',
+        'dark-on-primary': '#0C1C32',
+        'dark-primary-container': '#132238',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#F0BE7A',
+        'dark-on-secondary': '#452B00',
+        'dark-secondary-container': '#644208',
+        'dark-on-secondary-container': '#FFEEDD',
+        'dark-tertiary': '#E3C194',
+        'dark-on-tertiary': '#412D0B',
+        'dark-tertiary-container': '#301E01',
+        'dark-on-tertiary-container': '#FFEEDB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0C1421',
+        'dark-on-background': '#E4E2E4',
+        'dark-surface': '#0C1421',
+        'dark-surface-dim': '#090F1A',
+        'dark-surface-bright': '#1D293B',
+        'dark-surface-container-lowest': '#080E17',
+        'dark-surface-container-low': '#132238',
+        'dark-surface-container': '#182840',
+        'dark-surface-container-high': '#223148',
+        'dark-surface-container-highest': '#2C3D57',
+        'dark-on-surface': '#E4E2E4',
+        'dark-surface-variant': '#44474D',
+        'dark-on-surface-variant': '#C5C6CD',
+        'dark-outline': '#8F9097',
+        'dark-outline-variant': '#39475F',
+        'dark-inverse-surface': '#FBF9FB',
+        'dark-inverse-on-surface': '#1B1B1D',
+        'dark-inverse-primary': '#000B1F',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Recursive"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Recursive"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.8px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&amp;family=Recursive:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .dashboard-shadow {
+      box-shadow: 0 18px 42px -16px rgba(19, 34, 56, 0.12), 0 2px 6px -1px rgba(19, 34, 56, 0.05);
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Slim Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-gutter-xl h-16 flex items-center justify-between gap-gutter-lg">
+        <!-- Brand Logo: Jurivex AI -->
+        <a href="#top" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass rounded-sm">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="28" height="28" rx="4" fill="#132238"></rect>
+            <path d="M8.5 7.5H19.5V9.5H15.2V17.2C15.2 19.3 13.8 20.8 11.6 20.8C10.3 20.8 9.2 20.3 8.5 19.6L9.8 18.0C10.3 18.5 10.9 18.8 11.5 18.8C12.5 18.8 13.1 18.1 13.1 17.0V9.5H8.5V7.5Z" fill="#FFFFFF"></path>
+            <rect x="17" y="16.5" width="3.5" height="3.5" rx="0.5" fill="#9E7438"></rect>
+          </svg>
+          <span class="flex items-baseline gap-1.5">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary tracking-tight">Jurivex</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">AI</span>
+          </span>
+        </a>
+
+        <!-- Primary Navigation Links -->
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#platform" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Platform</span>
+          </a>
+          <a href="#capabilities" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Capabilities</span>
+          </a>
+          <a href="#how-it-works" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">How It Works</span>
+          </a>
+          <a href="#security" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Security</span>
+          </a>
+          <a href="#about" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <!-- COMPONENT: button-tertiary -->
+          <a href="#demo" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center px-gutter-md py-2 rounded-sm text-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Sign In</span>
+          </a>
+          <!-- COMPONENT: button-primary-compact -->
+          <a href="#demo" data-component-id="button-primary-compact" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-md py-2 rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Request a Demo</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section with Prominent Enterprise Product Workspace -->
+      <section class="border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-[1280px] mx-auto px-gutter-xl pt-section pb-section-lg flex flex-col gap-gutter-xl">
+
+          <!-- Editorial Hero Header (12-Column Asymmetric Alignment) -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end pb-gutter-md">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary uppercase">· Contract Intelligence</span>
+              <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-primary text-balance">
+                Legal Documents.<br>Understood with <em class="italic font-normal text-light-secondary">Intelligence.</em>
+              </h1>
+            </div>
+
+            <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                Jurivex AI analyzes complex agreements, surfaces playbook deviations, and anchors every finding in exact clause citations—giving legal teams verifiable clarity in minutes.
+              </p>
+              <div class="flex flex-wrap items-center gap-gutter-md">
+                <!-- COMPONENT: button-primary -->
+                <a href="#demo" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-lg py-3 rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Request a Demo</span>
+                </a>
+                <!-- COMPONENT: button-secondary -->
+                <a href="#showcase" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-lg py-3 rounded-sm bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Platform</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Full-Width Enterprise Legal Document Analysis Workspace -->
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden dashboard-shadow">
+            <!-- Application Top Bar -->
+            <div class="px-gutter-lg py-3 bg-light-surface-container-low border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">description</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary">MSA_Northbridge_Logistics_v3.2.pdf</span>
+                </div>
+                <span class="hidden sm:inline-block w-px h-4 bg-light-outline-variant" aria-hidden="true"></span>
+                <span data-design-text-token="mono-sm" class="hidden sm:inline font-mono text-mono-sm text-light-on-surface-variant">38 Pages · Playbook: Enterprise SaaS v4</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm shrink-0">
+                <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-sm bg-light-error-container text-light-on-error-container">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">2 High Risk</span>
+                </span>
+                <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-sm bg-warning-container text-on-warning-container">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">4 Deviations</span>
+                </span>
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-sm bg-success-container text-on-success-container">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">18 Verified</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- 3-Pane Enterprise Workspace -->
+            <div class="grid grid-cols-1 lg:grid-cols-12">
+
+              <!-- Left Rail: Clause Outline Navigator (3 cols) -->
+              <aside aria-label="Document clause outline" class="lg:col-span-3 p-gutter-md border-b lg:border-b-0 lg:border-r border-light-outline-variant bg-light-surface flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between pb-2 border-b border-light-outline-variant">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Extracted Clauses</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">24</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <div class="px-2.5 py-2 rounded-sm text-light-on-surface-variant flex items-center justify-between gap-2">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">§4.3 Renewal Notice</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">p. 6</span>
+                  </div>
+                  <div class="px-2.5 py-2 rounded-sm text-light-on-surface-variant flex items-center justify-between gap-2">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">§9.1 Liability Cap</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">p. 11</span>
+                  </div>
+                  <div class="px-2.5 py-2 rounded-sm bg-light-surface-container text-light-primary border border-light-outline-variant flex items-center justify-between gap-2">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">§11.2 IP Indemnity</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-error">p. 14</span>
+                  </div>
+                  <div class="px-2.5 py-2 rounded-sm text-light-on-surface-variant flex items-center justify-between gap-2">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">§14.2 Termination</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">p. 19</span>
+                  </div>
+                  <div class="px-2.5 py-2 rounded-sm text-light-on-surface-variant flex items-center justify-between gap-2">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">§17.4 Governing Law</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">p. 23</span>
+                  </div>
+                  <div class="px-2.5 py-2 rounded-sm text-light-on-surface-variant flex items-center justify-between gap-2">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">Exhibit B · DPA</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">p. 29</span>
+                  </div>
+                </div>
+              </aside>
+
+              <!-- Center Pane: Document Viewer (5 cols) -->
+              <div class="lg:col-span-5 p-gutter-lg border-b lg:border-b-0 lg:border-r border-light-outline-variant bg-light-surface-container-lowest flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between pb-2 border-b border-light-outline-variant">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Document Viewer · Article XI</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">Page 14 of 38</span>
+                </div>
+
+                <div class="flex flex-col gap-gutter-md">
+                  <div class="flex items-baseline gap-gutter-sm">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant shrink-0">11.1</span>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                      <strong class="font-semibold text-light-primary">Limitation of Liability.</strong> Except for excluded claims, each party&#39;s aggregate liability shall not exceed fees paid in the preceding twelve (12) months.
+                    </p>
+                  </div>
+
+                  <!-- Highlighted Risk Passage -->
+                  <div class="p-gutter-md rounded-sm bg-light-error-container border border-light-outline-variant flex items-baseline gap-gutter-sm">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-error-container shrink-0">11.2</span>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-error-container">
+                      <strong class="font-semibold">Intellectual Property Indemnification.</strong> Provider shall defend and indemnify Customer without monetary cap against any third-party claim alleging infringement, including consequential damages and settlement costs.
+                    </p>
+                  </div>
+
+                  <div class="flex items-baseline gap-gutter-sm">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant shrink-0">11.3</span>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                      <strong class="font-semibold text-light-primary">Notice of Claim.</strong> Indemnified party shall provide prompt written notice within fifteen (15) business days of receiving formal service of process.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Key Terms Strip -->
+                <div class="mt-auto pt-gutter-md border-t border-light-outline-variant grid grid-cols-2 gap-gutter-sm">
+                  <div class="px-3 py-2 rounded-sm border border-light-outline-variant bg-light-surface flex items-center justify-between gap-2">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Governing Law</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">Delaware</span>
+                  </div>
+                  <div class="px-3 py-2 rounded-sm border border-light-outline-variant bg-light-surface flex items-center justify-between gap-2">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Renewal Notice</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">90 Days</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Pane: Analysis Findings & Source References (4 cols) -->
+              <div class="lg:col-span-4 p-gutter-md bg-light-surface-container-low flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between pb-2 border-b border-light-outline-variant">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Analysis Findings</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">6 findings</span>
+                </div>
+
+                <!-- Finding 1 -->
+                <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-3 flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Uncapped IP Indemnity</span>
+                    <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center px-2 py-0.5 rounded-sm bg-light-error-container text-light-on-error-container shrink-0">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">High Risk</span>
+                    </span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    Excludes §11.1 liability cap and adds consequential damages.
+                  </p>
+                  <div class="pt-1 flex items-center gap-1.5 text-light-secondary">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">link</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">Ref: §11.2 · Page 14, ¶2</span>
+                  </div>
+                </div>
+
+                <!-- Finding 2 -->
+                <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-3 flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Renewal Notice</span>
+                    <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-2 py-0.5 rounded-sm bg-warning-container text-on-warning-container shrink-0">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">Deviation</span>
+                    </span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    Requires 90-day non-renewal notice vs. 30-day playbook standard.
+                  </p>
+                  <div class="pt-1 flex items-center gap-1.5 text-light-secondary">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">link</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">Ref: §4.3 · Page 6, ¶1</span>
+                  </div>
+                </div>
+
+                <!-- Finding 3 -->
+                <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-3 flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">DPA Obligations</span>
+                    <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-2 py-0.5 rounded-sm bg-success-container text-on-success-container shrink-0">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">Verified</span>
+                    </span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    72-hour breach notification and sub-processor list aligned.
+                  </p>
+                  <div class="pt-1 flex items-center gap-1.5 text-light-on-surface-variant">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">link</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">Ref: Exhibit B · Page 29</span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Editorial Product Introduction -->
+      <section id="platform" class="border-b border-light-outline-variant bg-light-surface-container-lowest">
+        <div class="max-w-[1280px] mx-auto px-gutter-xl py-section-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary uppercase">The Platform</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary text-balance">
+                Precision contract intelligence built for legal accountability.
+              </h2>
+            </div>
+            <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">
+                Legal review breaks down when critical obligations are buried across multi-hundred-page agreements, schedules, and redlined amendments. Generic language models summarize without accountability—leaving counsel to verify every sentence manually.
+              </p>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                Developed by Velnix Solutions, Jurivex AI structures every contract into verifiable clauses, playbook deviations, and exact page-level citations. Counsel retains full judgment while reducing first-pass review from hours to minutes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Four Visually Distinct Capability Presentations -->
+      <section id="capabilities" class="border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-[1280px] mx-auto px-gutter-xl py-section-lg flex flex-col gap-section">
+
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary uppercase">Core Capabilities</span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-primary text-balance">
+              Four disciplines of document intelligence.
+            </h2>
+          </div>
+
+          <!-- Capability 1: AI Document Analysis -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center pt-gutter-xl border-t border-light-outline-variant">
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">01 · AI Document Analysis</span>
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">
+                Structured extraction across complex agreements
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Ingest multi-part MSAs, commercial leases, and vendor schedules. Jurivex AI parses definitions, obligations, payment terms, and renewal triggers into a clean, searchable register linked to the original text.
+              </p>
+            </div>
+            <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg">
+              <div class="flex items-center justify-between pb-3 mb-3 border-b border-light-outline-variant">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Extracted Obligation Register</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Commercial_Lease_HQ_2026.pdf</span>
+              </div>
+              <div class="divide-y divide-light-outline-variant">
+                <div class="py-3 grid grid-cols-12 gap-gutter-md items-center">
+                  <span data-design-text-token="label-md" class="col-span-4 font-label text-label-md text-light-primary">Term &amp; Expiration</span>
+                  <span data-design-text-token="body-sm" class="col-span-5 font-body text-body-sm text-light-on-surface">84 months from Commencement Date</span>
+                  <span data-design-text-token="mono-sm" class="col-span-3 font-mono text-mono-sm text-light-secondary text-right">§2.1 · p. 3</span>
+                </div>
+                <div class="py-3 grid grid-cols-12 gap-gutter-md items-center">
+                  <span data-design-text-token="label-md" class="col-span-4 font-label text-label-md text-light-primary">Base Rent Escalation</span>
+                  <span data-design-text-token="body-sm" class="col-span-5 font-body text-body-sm text-light-on-surface">3.25% annual compounded adjustment</span>
+                  <span data-design-text-token="mono-sm" class="col-span-3 font-mono text-mono-sm text-light-secondary text-right">§4.2 · p. 8</span>
+                </div>
+                <div class="py-3 grid grid-cols-12 gap-gutter-md items-center">
+                  <span data-design-text-token="label-md" class="col-span-4 font-label text-label-md text-light-primary">Assignment Consent</span>
+                  <span data-design-text-token="body-sm" class="col-span-5 font-body text-body-sm text-light-on-surface">Prior written consent; not unreasonably withheld</span>
+                  <span data-design-text-token="mono-sm" class="col-span-3 font-mono text-mono-sm text-light-secondary text-right">§12.4 · p. 22</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Capability 2: Contract Risk Review -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center pt-gutter-xl border-t border-light-outline-variant">
+            <div class="lg:col-span-7 order-2 lg:order-1 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg">
+              <div class="flex items-center justify-between pb-3 mb-3 border-b border-light-outline-variant">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Playbook Deviation Matrix</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Enterprise SaaS Standard v4</span>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="p-3 rounded-sm bg-light-surface border border-light-outline-variant grid grid-cols-12 gap-gutter-md items-center">
+                  <div class="col-span-5">
+                    <span data-design-text-token="label-md" class="block font-label text-label-md text-light-primary">Liability Cap</span>
+                    <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant">Standard: 12 mo fees</span>
+                  </div>
+                  <div class="col-span-4">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Draft: 36 mo fees</span>
+                  </div>
+                  <div class="col-span-3 text-right">
+                    <span class="inline-flex items-center px-2 py-0.5 rounded-sm bg-light-error-container text-light-on-error-container">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">High Risk</span>
+                    </span>
+                  </div>
+                </div>
+                <div class="p-3 rounded-sm bg-light-surface border border-light-outline-variant grid grid-cols-12 gap-gutter-md items-center">
+                  <div class="col-span-5">
+                    <span data-design-text-token="label-md" class="block font-label text-label-md text-light-primary">Payment Terms</span>
+                    <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant">Standard: Net 30</span>
+                  </div>
+                  <div class="col-span-4">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Draft: Net 60</span>
+                  </div>
+                  <div class="col-span-3 text-right">
+                    <span class="inline-flex items-center px-2 py-0.5 rounded-sm bg-warning-container text-on-warning-container">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">Deviation</span>
+                    </span>
+                  </div>
+                </div>
+                <div class="p-3 rounded-sm bg-light-surface border border-light-outline-variant grid grid-cols-12 gap-gutter-md items-center">
+                  <div class="col-span-5">
+                    <span data-design-text-token="label-md" class="block font-label text-label-md text-light-primary">Confidentiality</span>
+                    <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant">Standard: Mutual, 3 yrs</span>
+                  </div>
+                  <div class="col-span-4">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Draft: Mutual, 3 yrs</span>
+                  </div>
+                  <div class="col-span-3 text-right">
+                    <span class="inline-flex items-center px-2 py-0.5 rounded-sm bg-success-container text-on-success-container">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">Aligned</span>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="lg:col-span-5 order-1 lg:order-2 flex flex-col gap-gutter-md">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">02 · Contract Risk Review</span>
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">
+                Flag deviations against your internal playbook
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Evaluate counterparty paper against your organization&#39;s fallback positions. Jurivex AI highlights missing protections, asymmetric indemnities, and non-standard notice windows before negotiation begins.
+              </p>
+            </div>
+          </div>
+
+          <!-- Capability 3: Evidence-Grounded AI Assistant -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center pt-gutter-xl border-t border-light-outline-variant">
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">03 · Evidence-Grounded AI Assistant</span>
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">
+                Every answer anchored to verbatim source text
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Ask targeted legal and operational questions across a single contract or an entire matter folder. Responses include clickable inline citations so you can verify every conclusion in context.
+              </p>
+            </div>
+            <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="p-3 rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+                <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant uppercase mb-1">Counsel Inquiry</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary">
+                  Can Customer terminate for convenience prior to the initial three-year term, and what early termination fee applies?
+                </p>
+              </div>
+              <div class="p-gutter-md rounded-sm bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase">Jurivex Assistant · Grounded Response</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                  Yes, with sixty (60) days prior written notice after Month 12 <span class="font-mono text-mono-sm px-1.5 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container">[1] §14.2</span>. An early termination fee equal to 50% of remaining committed annual fees is due within 30 days <span class="font-mono text-mono-sm px-1.5 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container">[2] Schedule A, §3</span>.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Capability 4: Document Version Comparison -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center pt-gutter-xl border-t border-light-outline-variant">
+            <div class="lg:col-span-7 order-2 lg:order-1 bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <div class="px-gutter-md py-3 bg-light-surface-container-low border-b border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Redline Comparison · §9.1 Limitation of Liability</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">v2.1 → v3.2</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 divide-y sm:divide-y-0 sm:divide-x divide-light-outline-variant">
+                <div class="p-gutter-md flex flex-col gap-2">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Prior Draft (v2.1)</span>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    Neither party shall be liable for indirect or consequential damages, and aggregate liability shall not exceed <span class="bg-light-error-container text-light-on-error-container line-through px-1">the fees paid in the prior twelve (12) months</span>.
+                  </p>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-2 bg-light-surface">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">Counterparty Markup (v3.2)</span>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">
+                    Neither party shall be liable for indirect or consequential damages, and aggregate liability shall not exceed <span class="bg-success-container text-on-success-container underline px-1">three times (3x) total contract value</span>.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="lg:col-span-5 order-1 lg:order-2 flex flex-col gap-gutter-md">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">04 · Document Version Comparison</span>
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">
+                Track material risk shifts across every redline
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Compare consecutive contract drafts side by side. Jurivex AI separates cosmetic formatting edits from substantive changes to liability, scope, and termination rights.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Four-Step Workflow: Upload, Process, Analyze, Review -->
+      <section id="how-it-works" class="border-b border-light-outline-variant bg-light-surface-container-lowest">
+        <div class="max-w-[1280px] mx-auto px-gutter-xl py-section-lg">
+          <div class="max-w-2xl mb-section flex flex-col gap-gutter-sm">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary uppercase">Workflow</span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-primary">
+              From raw agreement to verified review.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border-t border-l border-light-outline-variant">
+            <!-- Step 1: Upload -->
+            <div class="p-gutter-lg border-r border-b border-light-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">Step 01</span>
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">upload_file</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Upload</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Import PDFs, Word documents, or scanned exhibits into a matter-scoped workspace with zero manual pre-tagging.
+              </p>
+            </div>
+
+            <!-- Step 2: Process -->
+            <div class="p-gutter-lg border-r border-b border-light-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">Step 02</span>
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">account_tree</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Process</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Jurivex AI segments sections, resolves cross-references, and indexes every paragraph with exact page coordinates.
+              </p>
+            </div>
+
+            <!-- Step 3: Analyze -->
+            <div class="p-gutter-lg border-r border-b border-light-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">Step 03</span>
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">policy</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Analyze</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Clauses are extracted, scored against your playbook, and compared against prior versions to surface hidden exposure.
+              </p>
+            </div>
+
+            <!-- Step 4: Review -->
+            <div class="p-gutter-lg border-r border-b border-light-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">Step 04</span>
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">fact_check</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Review</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Attorneys inspect source-linked findings, query the assistant for edge cases, and export structured review briefs.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Three Realistic Product Showcase Areas -->
+      <section id="showcase" class="border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-[1280px] mx-auto px-gutter-xl py-section-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="max-w-3xl flex flex-col gap-gutter-sm">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary uppercase">Product Showcase</span>
+              <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-primary">
+                Inside the Jurivex AI environment.
+              </h2>
+            </div>
+
+            <!-- Interactive Showcase Switcher (Tabs Component) -->
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="shrink-0">
+              <div role="tablist" aria-label="Product showcase areas" class="flex items-center gap-gutter-lg border-b border-light-outline-variant">
+                <button role="tab" id="showcase-tab-workspace" aria-selected="true" aria-controls="showcase-panel-workspace" tabindex="0" onclick="switchShowcaseTab(&#39;workspace&#39;)" class="showcase-tab pb-3 border-b-2 border-light-primary text-light-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Document Workspace</span>
+                </button>
+                <button role="tab" id="showcase-tab-analysis" aria-selected="false" aria-controls="showcase-panel-analysis" tabindex="-1" onclick="switchShowcaseTab(&#39;analysis&#39;)" class="showcase-tab pb-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">AI Analysis</span>
+                </button>
+                <button role="tab" id="showcase-tab-assistant" aria-selected="false" aria-controls="showcase-panel-assistant" tabindex="-1" onclick="switchShowcaseTab(&#39;assistant&#39;)" class="showcase-tab pb-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Jurivex Assistant</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 1: Document Workspace (Active by Default) -->
+          <div role="tabpanel" id="showcase-panel-workspace" aria-labelledby="showcase-tab-workspace" tabindex="0" class="showcase-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden dashboard-shadow">
+            <div class="px-gutter-lg py-3 bg-light-surface-container-low border-b border-light-outline-variant flex items-center justify-between">
+              <div class="flex items-center gap-gutter-md">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Matter: Series B Preferred Stock Purchase</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">14 Documents Indexed</span>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">Workspace View</span>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12">
+              <!-- Left Binder Tree -->
+              <div class="lg:col-span-3 p-gutter-md border-b lg:border-b-0 lg:border-r border-light-outline-variant bg-light-surface flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Matter Binder</span>
+                <div class="flex flex-col gap-1">
+                  <div class="px-3 py-2 rounded-sm bg-light-surface-container text-light-primary flex items-center justify-between">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">Stock_Purchase_Agmt.pdf</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">52p</span>
+                  </div>
+                  <div class="px-3 py-2 rounded-sm text-light-on-surface-variant flex items-center justify-between">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">Investors_Rights_Agmt.pdf</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">31p</span>
+                  </div>
+                  <div class="px-3 py-2 rounded-sm text-light-on-surface-variant flex items-center justify-between">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">Disclosure_Schedules.pdf</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">19p</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Center Document Reader -->
+              <div class="lg:col-span-6 p-gutter-lg border-b lg:border-b-0 lg:border-r border-light-outline-variant flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between border-b border-light-outline-variant pb-2">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Article IV — Representations and Warranties</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Page 18</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                  <strong class="font-semibold">4.8 Intellectual Property.</strong> Except as set forth in <span class="bg-light-secondary-container text-light-on-secondary-container px-1 rounded-sm">Section 4.8 of the Disclosure Schedule</span>, the Company owns or possesses sufficient legal rights to all Company Intellectual Property without any known conflict with, or infringement of, the rights of others.
+                </p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  <strong class="font-semibold text-light-primary">4.9 Material Contracts.</strong> Each Material Contract is valid, binding, and in full force and effect against the Company and, to the Company&#39;s knowledge, each other party thereto.
+                </p>
+              </div>
+              <!-- Right Cross-Reference Panel -->
+              <div class="lg:col-span-3 p-gutter-md bg-light-surface-container-low flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Cross-References</span>
+                <div class="p-3 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-1">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Disclosure Schedule §4.8</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Lists 2 open-source license exceptions in core SDK.</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary pt-1">Jump to p. 11 (Sched.)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 2: AI Analysis (Hidden by Default) -->
+          <div role="tabpanel" id="showcase-panel-analysis" aria-labelledby="showcase-tab-analysis" tabindex="0" hidden class="showcase-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden dashboard-shadow">
+            <div class="px-gutter-lg py-3 bg-light-surface-container-low border-b border-light-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Automated Risk &amp; Obligation Summary</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">AI Analysis View</span>
+            </div>
+            <div class="p-gutter-lg grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+              <div class="p-gutter-md border border-light-outline-variant rounded-sm bg-light-surface flex flex-col gap-2">
+                <span class="inline-flex self-start items-center px-2 py-0.5 rounded-sm bg-light-error-container text-light-on-error-container">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">High Risk</span>
+                </span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Unilateral Amendment Right</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Vendor may update SLA terms with 15 days notice via URL posting (§16.4, p. 21).</p>
+              </div>
+              <div class="p-gutter-md border border-light-outline-variant rounded-sm bg-light-surface flex flex-col gap-2">
+                <span class="inline-flex self-start items-center px-2 py-0.5 rounded-sm bg-warning-container text-on-warning-container">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Deviation</span>
+                </span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Audit Frequency Limit</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Restricts security audits to once every 24 months unless regulatory order applies (§8.3, p. 12).</p>
+              </div>
+              <div class="p-gutter-md border border-light-outline-variant rounded-sm bg-light-surface flex flex-col gap-2">
+                <span class="inline-flex self-start items-center px-2 py-0.5 rounded-sm bg-success-container text-on-success-container">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Verified</span>
+                </span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Escrow Release Triggers</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Insolvency and uncured material breach triggers match corporate policy (§13.1, p. 17).</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 3: Jurivex Assistant (Hidden by Default) -->
+          <div role="tabpanel" id="showcase-panel-assistant" aria-labelledby="showcase-tab-assistant" tabindex="0" hidden class="showcase-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden dashboard-shadow">
+            <div class="px-gutter-lg py-3 bg-light-surface-container-low border-b border-light-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Evidence-Grounded Legal Q&amp;A</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">Jurivex Assistant</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="p-gutter-md rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+                <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant uppercase mb-1">Prompt</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary">
+                  Summarize all survival clauses that remain active after expiration or termination of the MSA.
+                </p>
+              </div>
+              <div class="p-gutter-md rounded-sm bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase">Citation-Backed Summary</span>
+                <ul class="flex flex-col gap-2">
+                  <li data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">
+                    • Confidentiality obligations survive for five (5) years post-termination <span class="font-mono text-mono-sm text-light-secondary">[§7.4, p. 9]</span>.
+                  </li>
+                  <li data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">
+                    • Accrued payment obligations and indemnification duties survive indefinitely <span class="font-mono text-mono-sm text-light-secondary">[§15.6, p. 20]</span>.
+                  </li>
+                  <li data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">
+                    • Limitation of liability and governing law provisions survive without expiration <span class="font-mono text-mono-sm text-light-secondary">[§15.6, p. 20]</span>.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Professional Audience Section -->
+      <section id="about" class="border-b border-light-outline-variant bg-light-surface-container-lowest">
+        <div class="max-w-[1280px] mx-auto px-gutter-xl py-section-lg">
+          <div class="max-w-2xl mb-section flex flex-col gap-gutter-sm">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary uppercase">Who It Serves</span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-primary">
+              Built for teams who stand behind every clause.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+            <!-- Audience 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs border-b border-light-outline-variant pb-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Law Firms</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">M&amp;A &amp; Commercial Practice</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Accelerate due diligence across large contract binders while preserving partner-grade citation trails for every issue memo.
+              </p>
+            </article>
+
+            <!-- Audience 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs border-b border-light-outline-variant pb-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">In-House Legal Teams</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">General Counsel &amp; Ops</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Review incoming vendor and customer paper against internal playbooks so counsel focuses on genuine negotiation points.
+              </p>
+            </article>
+
+            <!-- Audience 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs border-b border-light-outline-variant pb-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Business Owners</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">Executive Leadership</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Understand renewal commitments, liability exposure, and termination rights in plain terms before signing commercial agreements.
+              </p>
+            </article>
+
+            <!-- Audience 4 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs border-b border-light-outline-variant pb-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Contract Management</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">Procurement &amp; CLM</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Standardize post-signature obligation tracking, notice deadlines, and version comparisons across active supplier portfolios.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Responsible AI and Security Section -->
+      <section id="security" class="bg-light-inverse-surface text-light-inverse-on-surface">
+        <div class="max-w-[1280px] mx-auto px-gutter-xl py-section-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-brand-brass-soft uppercase">Responsible AI &amp; Security</span>
+              <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-inverse-on-surface text-balance">
+                Engineered for confidentiality and verifiable judgment.
+              </h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty">
+                Legal work demands strict data boundaries and zero unverified claims. Jurivex AI is architected by Velnix Solutions to support legal professionals—never to replace their authority.
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+              <div class="p-gutter-lg border border-dark-outline-variant rounded-md bg-dark-surface-container-low flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-brand-brass-soft" aria-hidden="true">verified_user</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-inverse-on-surface">Zero Data Training</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+                  Uploaded contracts and matter prompts remain strictly isolated to your workspace and are never used to train external or shared models.
+                </p>
+              </div>
+
+              <div class="p-gutter-lg border border-dark-outline-variant rounded-md bg-dark-surface-container-low flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-brand-brass-soft" aria-hidden="true">menu_book</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-inverse-on-surface">Evidence-Grounded Outputs</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+                  Every risk flag, clause extraction, and assistant response links directly to the exact section and page in your source document.
+                </p>
+              </div>
+
+              <div class="p-gutter-lg border border-dark-outline-variant rounded-md bg-dark-surface-container-low flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-brand-brass-soft" aria-hidden="true">gavel</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-inverse-on-surface">Human-in-the-Loop Control</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+                  Built as an analytical aid for counsel—final interpretation, redline approval, and legal sign-off remain with your team.
+                </p>
+              </div>
+
+              <div class="p-gutter-lg border border-dark-outline-variant rounded-md bg-dark-surface-container-low flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-brand-brass-soft" aria-hidden="true">lock</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-inverse-on-surface">Scoped Access &amp; Audits</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+                  Role-based matter permissions and complete review logs ensure clear governance across internal and outside counsel.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final Request a Demo Section -->
+      <section id="demo" class="border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-[1280px] mx-auto px-gutter-xl py-section-lg">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl lg:p-section flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-xl">
+            <div class="max-w-2xl flex flex-col gap-gutter-md">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary uppercase">Schedule a Walkthrough</span>
+              <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-primary text-balance">
+                See Jurivex AI on your own contract workflows.
+              </h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                Meet with the Velnix Solutions team for a tailored walkthrough of document analysis, playbook risk review, and version comparison.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-md shrink-0">
+              <!-- COMPONENT: button-primary -->
+              <a href="#top" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-lg py-3 rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Request a Demo</span>
+              </a>
+              <!-- COMPONENT: button-secondary -->
+              <a href="#platform" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-lg py-3 rounded-sm bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Review Capabilities</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Polished Footer with Actual Logo & Velnix Solutions Attribution -->
+    <footer class="bg-light-surface-container-low">
+      <div class="max-w-[1280px] mx-auto px-gutter-xl py-section">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-light-outline-variant">
+          <div class="md:col-span-5 flex flex-col gap-gutter-md">
+            <!-- Exact Jurivex AI Logo -->
+            <a href="#top" class="flex items-center gap-gutter-sm w-fit">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="28" height="28" rx="4" fill="#132238"></rect>
+                <path d="M8.5 7.5H19.5V9.5H15.2V17.2C15.2 19.3 13.8 20.8 11.6 20.8C10.3 20.8 9.2 20.3 8.5 19.6L9.8 18.0C10.3 18.5 10.9 18.8 11.5 18.8C12.5 18.8 13.1 18.1 13.1 17.0V9.5H8.5V7.5Z" fill="#FFFFFF"></path>
+                <rect x="17" y="16.5" width="3.5" height="3.5" rx="0.5" fill="#9E7438"></rect>
+              </svg>
+              <span class="flex items-baseline gap-1.5">
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary tracking-tight">Jurivex</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">AI</span>
+              </span>
+            </a>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant max-w-sm">
+              AI-powered legal document analysis and contract intelligence platform by Velnix Solutions.
+            </p>
+          </div>
+
+          <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Platform</span>
+            <a href="#platform" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-sm">Overview</span></a>
+            <a href="#capabilities" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-sm">Capabilities</span></a>
+            <a href="#showcase" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-sm">Product Showcase</span></a>
+          </div>
+
+          <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Governance</span>
+            <a href="#how-it-works" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-sm">How It Works</span></a>
+            <a href="#security" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-sm">Responsible AI</span></a>
+            <a href="#security" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-sm">Security</span></a>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Velnix Solutions</span>
+            <a href="#about" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-sm">About</span></a>
+            <a href="#demo" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-sm">Request a Demo</span></a>
+            <a href="#demo" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-sm">Client Sign In</span></a>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            © 2026 Jurivex AI. Built and operated by Velnix Solutions.
+          </span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">
+            Enterprise LegalTech · Contract Intelligence
+          </span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function switchShowcaseTab(target) {
+      var tabs = ['workspace', 'analysis', 'assistant'];
+      tabs.forEach(function (name) {
+        var btn = document.getElementById('showcase-tab-' + name);
+        var panel = document.getElementById('showcase-panel-' + name);
+        if (!btn || !panel) return;
+        var isActive = name === target;
+        btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        btn.setAttribute('tabindex', isActive ? '0' : '-1');
+        if (isActive) {
+          btn.classList.remove('border-transparent', 'text-light-on-surface-variant');
+          btn.classList.add('border-light-primary', 'text-light-primary');
+          panel.removeAttribute('hidden');
+        } else {
+          btn.classList.remove('border-light-primary', 'text-light-primary');
+          btn.classList.add('border-transparent', 'text-light-on-surface-variant');
+          panel.setAttribute('hidden', '');
+        }
+      });
+    }
+  </script>
+
+
+</body></html>
