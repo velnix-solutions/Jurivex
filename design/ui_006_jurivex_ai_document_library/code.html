@@ -1,0 +1,1289 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document Library — Jurivex AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#132238',
+        'brand-brass': '#9E7438',
+        'brand-brass-soft': '#B5894A',
+        'success': '#1B5E42',
+        'success-container': '#E2F2EB',
+        'on-success-container': '#0F3D29',
+        'warning': '#7D571E',
+        'warning-container': '#FFEEDD',
+        'on-warning-container': '#452B00',
+        'light-primary': '#000B1F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#132238',
+        'light-on-primary-container': '#D5E3FF',
+        'light-secondary': '#7D571E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDD',
+        'light-on-secondary-container': '#452B00',
+        'light-tertiary': '#130900',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#301E01',
+        'light-on-tertiary-container': '#FFEEDB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9FB',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FBF9FB',
+        'light-surface-dim': '#DBD9DB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F5',
+        'light-surface-container': '#EFEDEF',
+        'light-surface-container-high': '#EAE7EA',
+        'light-surface-container-highest': '#E4E2E4',
+        'light-on-surface': '#1B1B1D',
+        'light-surface-variant': '#E1E2EA',
+        'light-on-surface-variant': '#44474D',
+        'light-outline': '#75777E',
+        'light-outline-variant': '#C5C6CD',
+        'light-inverse-surface': '#132238',
+        'light-inverse-on-surface': '#F2F0F2',
+        'light-inverse-primary': '#B8C7E4',
+        'dark-primary': '#B8C7E4',
+        'dark-on-primary': '#0C1C32',
+        'dark-primary-container': '#132238',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#F0BE7A',
+        'dark-on-secondary': '#452B00',
+        'dark-secondary-container': '#644208',
+        'dark-on-secondary-container': '#FFEEDD',
+        'dark-tertiary': '#E3C194',
+        'dark-on-tertiary': '#412D0B',
+        'dark-tertiary-container': '#301E01',
+        'dark-on-tertiary-container': '#FFEEDB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0C1421',
+        'dark-on-background': '#E4E2E4',
+        'dark-surface': '#0C1421',
+        'dark-surface-dim': '#090F1A',
+        'dark-surface-bright': '#1D293B',
+        'dark-surface-container-lowest': '#080E17',
+        'dark-surface-container-low': '#132238',
+        'dark-surface-container': '#182840',
+        'dark-surface-container-high': '#223148',
+        'dark-surface-container-highest': '#2C3D57',
+        'dark-on-surface': '#E4E2E4',
+        'dark-surface-variant': '#44474D',
+        'dark-on-surface-variant': '#C5C6CD',
+        'dark-outline': '#8F9097',
+        'dark-outline-variant': '#39475F',
+        'dark-inverse-surface': '#FBF9FB',
+        'dark-inverse-on-surface': '#1B1B1D',
+        'dark-inverse-primary': '#000B1F',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Recursive"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Recursive"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.8px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&amp;family=Recursive:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .panel-shadow {
+      box-shadow: 0 10px 28px -14px rgba(19, 34, 56, 0.08), 0 1px 4px -1px rgba(19, 34, 56, 0.04);
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-[1024px] flex bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Left Sidebar (Fixed/Sticky on Desktop, Collapsible, Drawer on Mobile) -->
+    <aside id="app-sidebar" aria-label="Workspace navigation" class="hidden lg:flex lg:w-64 shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant flex-col justify-between transition-all duration-surface-enter">
+      <div class="flex flex-col">
+        <!-- Sidebar Top: Exact Jurivex AI Logo + Collapse Toggle -->
+        <div class="h-16 px-gutter-md border-b border-light-outline-variant flex items-center justify-between gap-2">
+          <a href="../landing/JurivexAILanding.html" class="inline-flex items-center gap-gutter-sm min-w-0 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
+              <rect width="28" height="28" rx="4" fill="#132238"></rect>
+              <path d="M8.5 7.5H19.5V9.5H15.2V17.2C15.2 19.3 13.8 20.8 11.6 20.8C10.3 20.8 9.2 20.3 8.5 19.6L9.8 18.0C10.3 18.5 10.9 18.8 11.5 18.8C12.5 18.8 13.1 18.1 13.1 17.0V9.5H8.5V7.5Z" fill="#FFFFFF"></path>
+              <rect x="17" y="16.5" width="3.5" height="3.5" rx="0.5" fill="#9E7438"></rect>
+            </svg>
+            <span data-sidebar-label class="flex items-baseline gap-1.5">
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary tracking-tight">Jurivex</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">AI</span>
+            </span>
+          </a>
+          <button type="button" onclick="toggleSidebarCollapse()" aria-label="Collapse sidebar" class="w-8 h-8 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dock_to_right</span>
+          </button>
+        </div>
+
+        <!-- Sidebar Navigation Groups -->
+        <nav class="p-gutter-sm flex flex-col gap-gutter-md">
+          <!-- Group: Workspace -->
+          <div class="flex flex-col gap-0.5">
+            <span data-sidebar-label data-design-text-token="label-sm" class="px-2.5 py-1 font-label text-label-sm text-light-on-surface-variant uppercase">Workspace</span>
+            <a href="../dashboard/JurivexAIDashboard.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">dashboard</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Dashboard</span>
+            </a>
+            <a href="#document-library" aria-current="page" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm bg-light-surface-container text-light-primary border border-light-outline-variant">
+              <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0" aria-hidden="true">folder_open</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Document Library</span>
+            </a>
+            <a href="#upload" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">upload_file</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Upload Document</span>
+            </a>
+          </div>
+
+          <!-- Group: AI Intelligence -->
+          <div class="flex flex-col gap-0.5">
+            <span data-sidebar-label data-design-text-token="label-sm" class="px-2.5 py-1 font-label text-label-sm text-light-on-surface-variant uppercase">AI Intelligence</span>
+            <a href="#analysis" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">analytics</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">AI Analysis</span>
+            </a>
+            <a href="#assistant" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">forum</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Ask Jurivex</span>
+            </a>
+            <a href="#compare" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">compare_arrows</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Document Comparison</span>
+            </a>
+          </div>
+
+          <!-- Group: Management -->
+          <div class="flex flex-col gap-0.5">
+            <span data-sidebar-label data-design-text-token="label-sm" class="px-2.5 py-1 font-label text-label-sm text-light-on-surface-variant uppercase">Management</span>
+            <a href="#history" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">history</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Version History</span>
+            </a>
+            <a href="#team" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">group</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Team Members</span>
+            </a>
+            <a href="#reports" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">summarize</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Reports</span>
+            </a>
+          </div>
+
+          <!-- Group: Settings -->
+          <div class="flex flex-col gap-0.5">
+            <span data-sidebar-label data-design-text-token="label-sm" class="px-2.5 py-1 font-label text-label-sm text-light-on-surface-variant uppercase">Settings</span>
+            <a href="#workspace-settings" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">tune</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Workspace Settings</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <!-- Sidebar Bottom: User Profile -->
+      <div class="p-gutter-md border-t border-light-outline-variant flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded-sm bg-light-primary text-light-on-primary inline-flex items-center justify-center shrink-0">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">AR</span>
+        </span>
+        <div data-sidebar-label class="min-w-0">
+          <span data-design-text-token="label-md" class="block font-label text-label-md text-light-primary truncate">Alex Rivera</span>
+          <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant truncate">Corporate Legal</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Column (Topbar + Scrollable Main Content) -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Top Navigation Bar -->
+      <header class="sticky top-0 z-30 h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md md:px-gutter-xl flex items-center justify-between gap-gutter-md">
+        <!-- Left: Mobile Menu + Workspace Selector + Breadcrumb -->
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <button type="button" onclick="toggleMobileDrawer()" aria-label="Open navigation menu" class="lg:hidden w-9 h-9 rounded-sm border border-light-outline-variant text-light-primary inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+
+          <!-- Workspace Selector Dropdown -->
+          <div class="relative">
+            <button id="workspace-selector-btn" type="button" onclick="toggleDropdown(&#39;workspace-dropdown&#39;)" aria-haspopup="true" aria-expanded="false" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-sm bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">corporate_fare</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary whitespace-nowrap">Corporate Legal</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="workspace-dropdown" class="hidden absolute left-0 mt-2 w-60 bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow py-1.5 z-50">
+              <div class="px-3 py-1.5 border-b border-light-outline-variant">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Switch Workspace</span>
+              </div>
+              <button type="button" class="w-full text-left px-3 py-2 bg-light-surface-container-low flex items-center justify-between">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">Corporate Legal</span>
+                <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">check</span>
+              </button>
+              <button type="button" class="w-full text-left px-3 py-2 hover:bg-light-surface-container-low">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Contract Review</span>
+              </button>
+              <button type="button" class="w-full text-left px-3 py-2 hover:bg-light-surface-container-low">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Personal Workspace</span>
+              </button>
+              <div class="mt-1 pt-1 border-t border-light-outline-variant">
+                <a href="../workspace-selection/JurivexAIWorkspaceSelection.html" class="block px-3 py-2 font-label text-label-md text-light-secondary hover:bg-light-surface-container-low">
+                  <span data-design-text-token="label-md">All Workspaces</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <span class="hidden md:inline-block w-px h-4 bg-light-outline-variant" aria-hidden="true"></span>
+          <span data-design-text-token="mono-sm" class="hidden md:inline font-mono text-mono-sm text-light-on-surface-variant whitespace-nowrap">Workspace / Document Library</span>
+        </div>
+
+        <!-- Right: Global Search + Notifications + Help + Profile -->
+        <div class="flex items-center gap-gutter-sm">
+          <div class="relative hidden sm:block w-56 md:w-72">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" placeholder="Search documents, contracts..." aria-label="Global workspace search" class="w-full pl-9 pr-3 py-1.5 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-brand-brass transition-colors duration-state-change">
+          </div>
+
+          <!-- Notifications -->
+          <div class="relative">
+            <button type="button" onclick="toggleDropdown(&#39;notification-panel&#39;)" aria-label="Notifications" class="relative w-9 h-9 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+              <span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+            </button>
+            <div id="notification-panel" class="hidden absolute right-0 mt-2 w-72 bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-3 z-50 flex flex-col gap-2">
+              <div class="flex items-center justify-between pb-2 border-b border-light-outline-variant">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Notifications</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">2 unread</span>
+              </div>
+              <div class="p-2 rounded-sm bg-light-surface flex flex-col gap-0.5">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">High-risk clause flagged in Vendor Agreement.pdf</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">3 hours ago</span>
+              </div>
+              <div class="p-2 rounded-sm bg-light-surface flex flex-col gap-0.5">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">Master Service Agreement.pdf analysis ready</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">1 hour ago</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Help -->
+          <button type="button" aria-label="Help and documentation" class="hidden sm:inline-flex w-9 h-9 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">help_outline</span>
+          </button>
+
+          <!-- User Profile Dropdown -->
+          <div class="relative">
+            <button type="button" onclick="toggleDropdown(&#39;profile-dropdown&#39;)" aria-label="User profile menu" aria-haspopup="true" class="inline-flex items-center gap-1.5 h-9 px-2 rounded-sm bg-light-primary text-light-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">AR</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="profile-dropdown" class="hidden absolute right-0 mt-2 w-48 bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow py-1.5 z-50">
+              <div class="px-3 py-1.5 border-b border-light-outline-variant">
+                <span data-design-text-token="label-md" class="block font-label text-label-md text-light-primary">Alex Rivera</span>
+                <span data-design-text-token="mono-sm" class="block font-mono text-mono-sm text-light-on-surface-variant">alex@velnix.demo</span>
+              </div>
+              <a href="#account-settings" class="block px-3 py-2 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low">
+                <span data-design-text-token="body-sm">Account Settings</span>
+              </a>
+              <a href="../workspace-selection/JurivexAIWorkspaceSelection.html" class="block px-3 py-2 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low">
+                <span data-design-text-token="body-sm">Switch Workspace</span>
+              </a>
+              <div class="mt-1 pt-1 border-t border-light-outline-variant">
+                <a href="../sign-in/JurivexAISignIn.html" class="block px-3 py-2 font-label text-label-md text-light-error hover:bg-light-error-container">
+                  <span data-design-text-token="label-md">Sign Out</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Scrollable Main Content -->
+      <main id="document-library" class="flex-1 p-gutter-lg md:p-gutter-xl max-w-[1280px] w-full mx-auto flex flex-col gap-gutter-lg">
+
+        <!-- Page Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex flex-wrap items-baseline gap-gutter-sm">
+              <h1 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-primary">
+                Document Library
+              </h1>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">248 Documents</span>
+              </span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Manage, organize, and access your legal documents from one centralized workspace.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+            <!-- COMPONENT: button-secondary -->
+            <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">create_new_folder</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">Create Folder</span>
+            </button>
+            <!-- COMPONENT: button-primary -->
+            <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-gutter-lg py-2.5 rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">upload_file</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">Upload Document</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Document Overview Cards (4 compact summary cards) -->
+        <section aria-label="Document library summary" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+          <div class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Total Documents</span>
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">description</span>
+            </div>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">248</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">All workspace documents.</span>
+          </div>
+
+          <div class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Analyzed</span>
+              <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">task_alt</span>
+            </div>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">186</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Analysis completed.</span>
+          </div>
+
+          <div class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Pending Analysis</span>
+              <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">schedule</span>
+            </div>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">24</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Awaiting AI processing.</span>
+          </div>
+
+          <div class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Needs Review</span>
+              <span class="material-symbols-outlined text-title-md text-light-error" aria-hidden="true">warning</span>
+            </div>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">38</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Documents with findings requiring attention.</span>
+          </div>
+        </section>
+
+        <!-- Main Workspace Layout: Folder Navigation + Library Table Area -->
+        <div class="flex flex-col lg:flex-row gap-gutter-md items-start">
+
+          <!-- Folder Navigation Panel -->
+          <aside aria-label="Document folders" class="w-full lg:w-52 shrink-0 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between pb-2 border-b border-light-outline-variant">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Folders</h2>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">6 folders</span>
+            </div>
+            <nav id="folder-nav" class="flex flex-row lg:flex-col gap-1 overflow-x-auto pb-1 lg:pb-0">
+              <button type="button" data-folder="All" onclick="selectFolder(&#39;All&#39;)" class="folder-btn flex items-center justify-between gap-2 px-2 py-2 rounded-sm bg-light-surface-container text-light-primary border border-light-outline-variant shrink-0">
+                <span class="inline-flex items-center gap-1.5 min-w-0">
+                  <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0" aria-hidden="true">folder_open</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md truncate">All Documents</span>
+                </span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums shrink-0">248</span>
+              </button>
+
+              <button type="button" data-folder="Contracts" onclick="selectFolder(&#39;Contracts&#39;)" class="folder-btn flex items-center justify-between gap-2 px-2 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low border border-transparent shrink-0 transition-colors duration-state-change">
+                <span class="inline-flex items-center gap-1.5 min-w-0">
+                  <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">folder</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md truncate">Contracts</span>
+                </span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums shrink-0">94</span>
+              </button>
+
+              <button type="button" data-folder="Vendor Contracts" onclick="selectFolder(&#39;Vendor Contracts&#39;)" class="folder-btn flex items-center justify-between gap-2 px-2 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low border border-transparent shrink-0 transition-colors duration-state-change">
+                <span class="inline-flex items-center gap-1.5 min-w-0">
+                  <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">folder</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md truncate">Vendor Contracts</span>
+                </span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums shrink-0">42</span>
+              </button>
+
+              <button type="button" data-folder="HR Documents" onclick="selectFolder(&#39;HR Documents&#39;)" class="folder-btn flex items-center justify-between gap-2 px-2 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low border border-transparent shrink-0 transition-colors duration-state-change">
+                <span class="inline-flex items-center gap-1.5 min-w-0">
+                  <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">folder</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md truncate">HR Documents</span>
+                </span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums shrink-0">38</span>
+              </button>
+
+              <button type="button" data-folder="Confidential" onclick="selectFolder(&#39;Confidential&#39;)" class="folder-btn flex items-center justify-between gap-2 px-2 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low border border-transparent shrink-0 transition-colors duration-state-change">
+                <span class="inline-flex items-center gap-1.5 min-w-0">
+                  <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">lock</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md truncate">Confidential</span>
+                </span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums shrink-0">26</span>
+              </button>
+
+              <button type="button" data-folder="Archived" onclick="selectFolder(&#39;Archived&#39;)" class="folder-btn flex items-center justify-between gap-2 px-2 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low border border-transparent shrink-0 transition-colors duration-state-change">
+                <span class="inline-flex items-center gap-1.5 min-w-0">
+                  <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">inventory_2</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md truncate">Archived</span>
+                </span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums shrink-0">48</span>
+              </button>
+            </nav>
+          </aside>
+
+          <!-- Document Search, Filters, Bulk Toolbar, Table & Pagination -->
+          <div class="flex-1 w-full flex flex-col gap-gutter-md min-w-0">
+
+            <!-- Search & Filtering Toolbar -->
+            <section aria-label="Search and filters" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md">
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-end justify-between gap-gutter-sm">
+                <div class="flex-1 flex flex-col gap-1">
+                  <label for="library-search" class="font-label text-label-sm text-light-on-surface-variant uppercase">
+                    <span data-design-text-token="label-sm">Search Documents</span>
+                  </label>
+                  <div class="relative">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+                    <input id="library-search" type="search" oninput="applyFilters()" placeholder="Search by document name, keyword, or content..." class="w-full pl-9 pr-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-brand-brass transition-colors duration-state-change">
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <button type="button" onclick="toggleMobileFilters()" class="md:hidden inline-flex items-center gap-1.5 px-3 py-2 rounded-sm border border-light-outline-variant bg-light-surface text-light-primary font-label text-label-md">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">filter_list</span>
+                    <span data-design-text-token="label-md">Filters</span>
+                  </button>
+                  <button id="clear-filters-btn" type="button" onclick="clearAllFilters()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md whitespace-nowrap">Clear Filters</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Filter Controls Grid -->
+              <div id="filter-controls" class="hidden md:grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-sm pt-2 border-t border-light-outline-variant">
+                <div class="flex flex-col gap-1">
+                  <label for="filter-type" class="font-label text-label-sm text-light-on-surface-variant uppercase">
+                    <span data-design-text-token="label-sm">Document Type</span>
+                  </label>
+                  <select id="filter-type" onchange="applyFilters()" class="w-full px-2.5 py-1.5 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-brand-brass">
+                    <option value="All">All Types</option>
+                    <option value="Contract">Contract</option>
+                    <option value="Agreement">Agreement</option>
+                    <option value="NDA">NDA</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-col gap-1">
+                  <label for="filter-status" class="font-label text-label-sm text-light-on-surface-variant uppercase">
+                    <span data-design-text-token="label-sm">Analysis Status</span>
+                  </label>
+                  <select id="filter-status" onchange="applyFilters()" class="w-full px-2.5 py-1.5 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-brand-brass">
+                    <option value="All">All Statuses</option>
+                    <option value="Analyzed">Analyzed</option>
+                    <option value="Processing">Processing</option>
+                    <option value="Failed">Failed</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-col gap-1">
+                  <label for="filter-risk" class="font-label text-label-sm text-light-on-surface-variant uppercase">
+                    <span data-design-text-token="label-sm">Risk Level</span>
+                  </label>
+                  <select id="filter-risk" onchange="applyFilters()" class="w-full px-2.5 py-1.5 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-brand-brass">
+                    <option value="All">All Risks</option>
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Low">Low</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Not Available">Not Available</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-col gap-1">
+                  <label for="filter-date" class="font-label text-label-sm text-light-on-surface-variant uppercase">
+                    <span data-design-text-token="label-sm">Date Modified</span>
+                  </label>
+                  <select id="filter-date" onchange="applyFilters()" class="w-full px-2.5 py-1.5 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-brand-brass">
+                    <option value="All">Any Time</option>
+                    <option value="7d">Last 7 Days</option>
+                    <option value="30d">Last 30 Days</option>
+                    <option value="90d">Last 90 Days</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-col gap-1">
+                  <label for="filter-folder" class="font-label text-label-sm text-light-on-surface-variant uppercase">
+                    <span data-design-text-token="label-sm">Folder</span>
+                  </label>
+                  <select id="filter-folder" onchange="syncFolderSelect(this.value)" class="w-full px-2.5 py-1.5 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-brand-brass">
+                    <option value="All">All Folders</option>
+                    <option value="Contracts">Contracts</option>
+                    <option value="Vendor Contracts">Vendor Contracts</option>
+                    <option value="HR Documents">HR Documents</option>
+                    <option value="Confidential">Confidential</option>
+                    <option value="Archived">Archived</option>
+                  </select>
+                </div>
+              </div>
+            </section>
+
+            <!-- Contextual Bulk-Action Toolbar (Hidden unless >= 1 document selected) -->
+            <div id="bulk-action-bar" role="region" aria-label="Bulk document actions" class="hidden bg-light-primary-container text-light-on-primary-container border border-light-primary rounded-md px-gutter-md py-2.5 flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-brass-soft" aria-hidden="true">check_box</span>
+                <span id="bulk-count-label" data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary tabular-nums">0 documents selected</span>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-xs">
+                <button type="button" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-sm bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low font-label text-label-md">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">drive_file_move</span>
+                  <span data-design-text-token="label-md">Move to Folder</span>
+                </button>
+                <button type="button" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-sm bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low font-label text-label-md">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">download</span>
+                  <span data-design-text-token="label-md">Download</span>
+                </button>
+                <button type="button" onclick="openDeleteModal(&#39;selected documents&#39;)" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-sm bg-light-error text-light-on-error hover:opacity-90 font-label text-label-md">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">delete</span>
+                  <span data-design-text-token="label-md">Delete</span>
+                </button>
+                <button type="button" onclick="clearSelection()" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-sm text-light-on-primary-container hover:text-light-on-primary font-label text-label-md">
+                  <span data-design-text-token="label-md">Clear Selection</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Document Table Container -->
+            <section aria-label="Document list" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow overflow-visible">
+
+              <!-- Desktop/Tablet Document Table -->
+              <div id="table-view" class="hidden md:block overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                      <th class="w-10 px-3 py-2.5">
+                        <input id="select-all-checkbox" type="checkbox" onchange="toggleSelectAll(this.checked)" aria-label="Select all documents" class="rounded-sm border-light-outline text-light-primary focus:ring-brand-brass">
+                      </th>
+                      <th class="px-2.5 py-2.5 font-label text-label-sm text-light-on-surface-variant uppercase whitespace-nowrap"><span data-design-text-token="label-sm">Document Name</span></th>
+                      <th class="px-2.5 py-2.5 font-label text-label-sm text-light-on-surface-variant uppercase whitespace-nowrap"><span data-design-text-token="label-sm">Document Type</span></th>
+                      <th class="px-2.5 py-2.5 font-label text-label-sm text-light-on-surface-variant uppercase whitespace-nowrap"><span data-design-text-token="label-sm">Folder</span></th>
+                      <th class="px-2.5 py-2.5 font-label text-label-sm text-light-on-surface-variant uppercase whitespace-nowrap"><span data-design-text-token="label-sm">Last Modified</span></th>
+                      <th class="px-2.5 py-2.5 font-label text-label-sm text-light-on-surface-variant uppercase whitespace-nowrap"><span data-design-text-token="label-sm">Uploaded By</span></th>
+                      <th class="px-2.5 py-2.5 font-label text-label-sm text-light-on-surface-variant uppercase whitespace-nowrap"><span data-design-text-token="label-sm">Analysis Status</span></th>
+                      <th class="px-2.5 py-2.5 font-label text-label-sm text-light-on-surface-variant uppercase whitespace-nowrap"><span data-design-text-token="label-sm">Risk Level</span></th>
+                      <th class="px-2.5 py-2.5 font-label text-label-sm text-light-on-surface-variant uppercase text-right whitespace-nowrap"><span data-design-text-token="label-sm">Actions</span></th>
+                    </tr>
+                  </thead>
+                  <tbody id="doc-table-body" class="divide-y divide-light-outline-variant">
+                    <!-- Row 01 -->
+                    <tr class="doc-row hover:bg-light-surface transition-colors duration-state-change" data-name="Master Service Agreement.pdf" data-type="Contract" data-folder="Contracts" data-status="Analyzed" data-risk="Medium">
+                      <td class="px-3 py-3">
+                        <input type="checkbox" onchange="updateSelection()" aria-label="Select Master Service Agreement.pdf" class="doc-checkbox rounded-sm border-light-outline text-light-primary focus:ring-brand-brass">
+                      </td>
+                      <td class="px-2 py-3">
+                        <div class="flex items-center gap-2 min-w-0">
+                          <span class="material-symbols-outlined text-title-md text-light-error shrink-0" aria-hidden="true">picture_as_pdf</span>
+                          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">Master Service Agreement.pdf</span>
+                        </div>
+                      </td>
+                      <td class="px-2 py-3 font-body text-body-sm text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="body-sm">Contract</span></td>
+                      <td class="px-2 py-3 font-body text-body-sm text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="body-sm">Contracts</span></td>
+                      <td class="px-2 py-3 font-mono text-mono-sm text-light-on-surface-variant tabular-nums whitespace-nowrap"><span data-design-text-token="mono-sm">Dec 08, 2026</span></td>
+                      <td class="px-2 py-3 font-body text-body-sm text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="body-sm">Alex Morgan</span></td>
+                      <td class="px-2 py-3 whitespace-nowrap">
+                        <span class="inline-flex items-center gap-1 text-success">
+                          <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+                          <span data-design-text-token="label-md" class="font-label text-label-md">Analyzed</span>
+                        </span>
+                      </td>
+                      <td class="px-2 py-3 whitespace-nowrap">
+                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-warning-container text-on-warning-container">
+                          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">warning</span>
+                          <span data-design-text-token="label-sm" class="font-label text-label-sm">Medium</span>
+                        </span>
+                      </td>
+                      <td class="px-2 py-3 text-right relative">
+                        <button type="button" onclick="toggleRowMenu(&#39;menu-1&#39;, this)" aria-label="Actions for Master Service Agreement.pdf" aria-haspopup="true" class="w-8 h-8 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass">
+                          <span class="material-symbols-outlined text-title-md" aria-hidden="true">more_vert</span>
+                        </button>
+                        <div id="menu-1" class="row-action-menu hidden absolute right-3 top-11 w-48 bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow py-1 z-40 text-left">
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span><span>Open Document</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">analytics</span><span>View Analysis</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">edit</span><span>Rename</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">drive_file_move</span><span>Move to Folder</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">download</span><span>Download</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">history</span><span>View Version History</span></button>
+                          <div class="my-1 border-t border-light-outline-variant"></div>
+                          <button type="button" onclick="openDeleteModal(&#39;Master Service Agreement.pdf&#39;)" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-error hover:bg-light-error-container flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">delete</span><span>Delete</span></button>
+                        </div>
+                      </td>
+                    </tr>
+
+                    <!-- Row 02 -->
+                    <tr class="doc-row hover:bg-light-surface transition-colors duration-state-change" data-name="Employment Agreement.docx" data-type="Agreement" data-folder="HR Documents" data-status="Processing" data-risk="Pending">
+                      <td class="px-3 py-3">
+                        <input type="checkbox" onchange="updateSelection()" aria-label="Select Employment Agreement.docx" class="doc-checkbox rounded-sm border-light-outline text-light-primary focus:ring-brand-brass">
+                      </td>
+                      <td class="px-2 py-3">
+                        <div class="flex items-center gap-2 min-w-0">
+                          <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">article</span>
+                          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">Employment Agreement.docx</span>
+                        </div>
+                      </td>
+                      <td class="px-2 py-3 font-body text-body-sm text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="body-sm">Agreement</span></td>
+                      <td class="px-2 py-3 font-body text-body-sm text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="body-sm">HR Documents</span></td>
+                      <td class="px-2 py-3 font-mono text-mono-sm text-light-on-surface-variant tabular-nums whitespace-nowrap"><span data-design-text-token="mono-sm">Dec 07, 2026</span></td>
+                      <td class="px-2 py-3 font-body text-body-sm text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="body-sm">Sarah Wilson</span></td>
+                      <td class="px-2 py-3 whitespace-nowrap">
+                        <span class="inline-flex items-center gap-1 text-light-secondary">
+                          <span class="material-symbols-outlined text-body-md" aria-hidden="true">hourglass_top</span>
+                          <span data-design-text-token="label-md" class="font-label text-label-md">Processing</span>
+                        </span>
+                      </td>
+                      <td class="px-2 py-3 whitespace-nowrap">
+                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant">
+                          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">schedule</span>
+                          <span data-design-text-token="label-sm" class="font-label text-label-sm">Pending</span>
+                        </span>
+                      </td>
+                      <td class="px-2 py-3 text-right relative">
+                        <button type="button" onclick="toggleRowMenu(&#39;menu-2&#39;, this)" aria-label="Actions for Employment Agreement.docx" aria-haspopup="true" class="w-8 h-8 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass">
+                          <span class="material-symbols-outlined text-title-md" aria-hidden="true">more_vert</span>
+                        </button>
+                        <div id="menu-2" class="row-action-menu hidden absolute right-3 top-11 w-48 bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow py-1 z-40 text-left">
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span><span>Open Document</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">analytics</span><span>View Analysis</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">edit</span><span>Rename</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">drive_file_move</span><span>Move to Folder</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">download</span><span>Download</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">history</span><span>View Version History</span></button>
+                          <div class="my-1 border-t border-light-outline-variant"></div>
+                          <button type="button" onclick="openDeleteModal(&#39;Employment Agreement.docx&#39;)" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-error hover:bg-light-error-container flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">delete</span><span>Delete</span></button>
+                        </div>
+                      </td>
+                    </tr>
+
+                    <!-- Row 03 -->
+                    <tr class="doc-row hover:bg-light-surface transition-colors duration-state-change" data-name="Vendor Agreement.pdf" data-type="Contract" data-folder="Vendor Contracts" data-status="Analyzed" data-risk="High">
+                      <td class="px-3 py-3">
+                        <input type="checkbox" onchange="updateSelection()" aria-label="Select Vendor Agreement.pdf" class="doc-checkbox rounded-sm border-light-outline text-light-primary focus:ring-brand-brass">
+                      </td>
+                      <td class="px-2 py-3">
+                        <div class="flex items-center gap-2 min-w-0">
+                          <span class="material-symbols-outlined text-title-md text-light-error shrink-0" aria-hidden="true">picture_as_pdf</span>
+                          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">Vendor Agreement.pdf</span>
+                        </div>
+                      </td>
+                      <td class="px-2 py-3 font-body text-body-sm text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="body-sm">Contract</span></td>
+                      <td class="px-2 py-3 font-body text-body-sm text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="body-sm">Vendor Contracts</span></td>
+                      <td class="px-2 py-3 font-mono text-mono-sm text-light-on-surface-variant tabular-nums whitespace-nowrap"><span data-design-text-token="mono-sm">Dec 06, 2026</span></td>
+                      <td class="px-2 py-3 font-body text-body-sm text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="body-sm">Alex Morgan</span></td>
+                      <td class="px-2 py-3 whitespace-nowrap">
+                        <span class="inline-flex items-center gap-1 text-success">
+                          <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+                          <span data-design-text-token="label-md" class="font-label text-label-md">Analyzed</span>
+                        </span>
+                      </td>
+                      <td class="px-2 py-3 whitespace-nowrap">
+                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-light-error-container text-light-on-error-container">
+                          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">error</span>
+                          <span data-design-text-token="label-sm" class="font-label text-label-sm">High</span>
+                        </span>
+                      </td>
+                      <td class="px-2 py-3 text-right relative">
+                        <button type="button" onclick="toggleRowMenu(&#39;menu-3&#39;, this)" aria-label="Actions for Vendor Agreement.pdf" aria-haspopup="true" class="w-8 h-8 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass">
+                          <span class="material-symbols-outlined text-title-md" aria-hidden="true">more_vert</span>
+                        </button>
+                        <div id="menu-3" class="row-action-menu hidden absolute right-3 top-11 w-48 bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow py-1 z-40 text-left">
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span><span>Open Document</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">analytics</span><span>View Analysis</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">edit</span><span>Rename</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">drive_file_move</span><span>Move to Folder</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">download</span><span>Download</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">history</span><span>View Version History</span></button>
+                          <div class="my-1 border-t border-light-outline-variant"></div>
+                          <button type="button" onclick="openDeleteModal(&#39;Vendor Agreement.pdf&#39;)" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-error hover:bg-light-error-container flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">delete</span><span>Delete</span></button>
+                        </div>
+                      </td>
+                    </tr>
+
+                    <!-- Row 04 -->
+                    <tr class="doc-row hover:bg-light-surface transition-colors duration-state-change" data-name="Non-Disclosure Agreement.pdf" data-type="NDA" data-folder="Confidential" data-status="Analyzed" data-risk="Low">
+                      <td class="px-3 py-3">
+                        <input type="checkbox" onchange="updateSelection()" aria-label="Select Non-Disclosure Agreement.pdf" class="doc-checkbox rounded-sm border-light-outline text-light-primary focus:ring-brand-brass">
+                      </td>
+                      <td class="px-2 py-3">
+                        <div class="flex items-center gap-2 min-w-0">
+                          <span class="material-symbols-outlined text-title-md text-light-error shrink-0" aria-hidden="true">picture_as_pdf</span>
+                          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">Non-Disclosure Agreement.pdf</span>
+                        </div>
+                      </td>
+                      <td class="px-2.5 py-3 font-body text-body-sm text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="body-sm">NDA</span></td>
+                      <td class="px-2.5 py-3 font-body text-body-sm text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="body-sm">Confidential</span></td>
+                      <td class="px-2.5 py-3 font-mono text-mono-sm text-light-on-surface-variant tabular-nums whitespace-nowrap"><span data-design-text-token="mono-sm">Dec 05, 2026</span></td>
+                      <td class="px-2.5 py-3 font-body text-body-sm text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="body-sm">James Carter</span></td>
+                      <td class="px-2.5 py-3 whitespace-nowrap">
+                        <span class="inline-flex items-center gap-1 text-success">
+                          <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+                          <span data-design-text-token="label-md" class="font-label text-label-md">Analyzed</span>
+                        </span>
+                      </td>
+                      <td class="px-2.5 py-3 whitespace-nowrap">
+                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-success-container text-on-success-container">
+                          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check_circle</span>
+                          <span data-design-text-token="label-sm" class="font-label text-label-sm">Low</span>
+                        </span>
+                      </td>
+                      <td class="px-2.5 py-3 text-right relative">
+                        <button type="button" onclick="toggleRowMenu(&#39;menu-4&#39;, this)" aria-label="Actions for Non-Disclosure Agreement.pdf" aria-haspopup="true" class="w-8 h-8 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass">
+                          <span class="material-symbols-outlined text-title-md" aria-hidden="true">more_vert</span>
+                        </button>
+                        <div id="menu-4" class="row-action-menu hidden absolute right-3 top-11 w-48 bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow py-1 z-40 text-left">
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span><span>Open Document</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">analytics</span><span>View Analysis</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">edit</span><span>Rename</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">drive_file_move</span><span>Move to Folder</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">download</span><span>Download</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">history</span><span>View Version History</span></button>
+                          <div class="my-1 border-t border-light-outline-variant"></div>
+                          <button type="button" onclick="openDeleteModal(&#39;Non-Disclosure Agreement.pdf&#39;)" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-error hover:bg-light-error-container flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">delete</span><span>Delete</span></button>
+                        </div>
+                      </td>
+                    </tr>
+
+                    <!-- Row 05 -->
+                    <tr class="doc-row hover:bg-light-surface transition-colors duration-state-change" data-name="Partnership Agreement.pdf" data-type="Agreement" data-folder="Contracts" data-status="Failed" data-risk="Not Available">
+                      <td class="px-3 py-3">
+                        <input type="checkbox" onchange="updateSelection()" aria-label="Select Partnership Agreement.pdf" class="doc-checkbox rounded-sm border-light-outline text-light-primary focus:ring-brand-brass">
+                      </td>
+                      <td class="px-2.5 py-3">
+                        <div class="flex items-center gap-2 min-w-0">
+                          <span class="material-symbols-outlined text-title-md text-light-error shrink-0" aria-hidden="true">picture_as_pdf</span>
+                          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary font-medium">Partnership Agreement.pdf</span>
+                        </div>
+                      </td>
+                      <td class="px-2.5 py-3 font-body text-body-sm text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="body-sm">Agreement</span></td>
+                      <td class="px-2.5 py-3 font-body text-body-sm text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="body-sm">Contracts</span></td>
+                      <td class="px-2.5 py-3 font-mono text-mono-sm text-light-on-surface-variant tabular-nums whitespace-nowrap"><span data-design-text-token="mono-sm">Dec 04, 2026</span></td>
+                      <td class="px-2.5 py-3 font-body text-body-sm text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="body-sm">Sarah Wilson</span></td>
+                      <td class="px-2.5 py-3 whitespace-nowrap">
+                        <span class="inline-flex items-center gap-1 text-light-error">
+                          <span class="material-symbols-outlined text-body-md" aria-hidden="true">cancel</span>
+                          <span data-design-text-token="label-md" class="font-label text-label-md">Failed</span>
+                        </span>
+                      </td>
+                      <td class="px-2.5 py-3 whitespace-nowrap">
+                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant">
+                          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">remove</span>
+                          <span data-design-text-token="label-sm" class="font-label text-label-sm">Not Available</span>
+                        </span>
+                      </td>
+                      <td class="px-2.5 py-3 text-right relative">
+                        <button type="button" onclick="toggleRowMenu(&#39;menu-5&#39;, this)" aria-label="Actions for Partnership Agreement.pdf" aria-haspopup="true" class="w-8 h-8 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass">
+                          <span class="material-symbols-outlined text-title-md" aria-hidden="true">more_vert</span>
+                        </button>
+                        <div id="menu-5" class="row-action-menu hidden absolute right-3 bottom-11 w-48 bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow py-1 z-40 text-left">
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span><span>Open Document</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">refresh</span><span>Retry Analysis</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">edit</span><span>Rename</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">drive_file_move</span><span>Move to Folder</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">download</span><span>Download</span></button>
+                          <button type="button" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">history</span><span>View Version History</span></button>
+                          <div class="my-1 border-t border-light-outline-variant"></div>
+                          <button type="button" onclick="openDeleteModal(&#39;Partnership Agreement.pdf&#39;)" class="w-full text-left px-3 py-1.5 font-body text-body-sm text-light-error hover:bg-light-error-container flex items-center gap-2"><span class="material-symbols-outlined text-body-md" aria-hidden="true">delete</span><span>Delete</span></button>
+                        </div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Mobile Stacked Document Cards -->
+              <div id="mobile-cards-view" class="md:hidden divide-y divide-light-outline-variant">
+                <div class="doc-card p-gutter-md flex flex-col gap-2" data-name="Master Service Agreement.pdf" data-type="Contract" data-folder="Contracts" data-status="Analyzed" data-risk="Medium">
+                  <div class="flex items-start justify-between gap-2">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="material-symbols-outlined text-title-md text-light-error shrink-0" aria-hidden="true">picture_as_pdf</span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary truncate">Master Service Agreement.pdf</span>
+                    </div>
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-warning-container text-on-warning-container shrink-0">
+                      <span class="material-symbols-outlined text-body-sm" aria-hidden="true">warning</span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">Medium</span>
+                    </span>
+                  </div>
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Contract · Contracts · Dec 08, 2026</span>
+                    <button type="button" onclick="openDeleteModal(&#39;Master Service Agreement.pdf&#39;)" class="font-label text-label-md text-light-primary underline underline-offset-4">Actions</button>
+                  </div>
+                </div>
+
+                <div class="doc-card p-gutter-md flex flex-col gap-2" data-name="Employment Agreement.docx" data-type="Agreement" data-folder="HR Documents" data-status="Processing" data-risk="Pending">
+                  <div class="flex items-start justify-between gap-2">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">article</span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary truncate">Employment Agreement.docx</span>
+                    </div>
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant shrink-0">
+                      <span class="material-symbols-outlined text-body-sm" aria-hidden="true">schedule</span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">Pending</span>
+                    </span>
+                  </div>
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Agreement · HR Documents · Dec 07, 2026</span>
+                    <button type="button" onclick="openDeleteModal(&#39;Employment Agreement.docx&#39;)" class="font-label text-label-md text-light-primary underline underline-offset-4">Actions</button>
+                  </div>
+                </div>
+
+                <div class="doc-card p-gutter-md flex flex-col gap-2" data-name="Vendor Agreement.pdf" data-type="Contract" data-folder="Vendor Contracts" data-status="Analyzed" data-risk="High">
+                  <div class="flex items-start justify-between gap-2">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="material-symbols-outlined text-title-md text-light-error shrink-0" aria-hidden="true">picture_as_pdf</span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary truncate">Vendor Agreement.pdf</span>
+                    </div>
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-light-error-container text-light-on-error-container shrink-0">
+                      <span class="material-symbols-outlined text-body-sm" aria-hidden="true">error</span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">High</span>
+                    </span>
+                  </div>
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Contract · Vendor Contracts · Dec 06, 2026</span>
+                    <button type="button" onclick="openDeleteModal(&#39;Vendor Agreement.pdf&#39;)" class="font-label text-label-md text-light-primary underline underline-offset-4">Actions</button>
+                  </div>
+                </div>
+
+                <div class="doc-card p-gutter-md flex flex-col gap-2" data-name="Non-Disclosure Agreement.pdf" data-type="NDA" data-folder="Confidential" data-status="Analyzed" data-risk="Low">
+                  <div class="flex items-start justify-between gap-2">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="material-symbols-outlined text-title-md text-light-error shrink-0" aria-hidden="true">picture_as_pdf</span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary truncate">Non-Disclosure Agreement.pdf</span>
+                    </div>
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-success-container text-on-success-container shrink-0">
+                      <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">Low</span>
+                    </span>
+                  </div>
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">NDA · Confidential · Dec 05, 2026</span>
+                    <button type="button" onclick="openDeleteModal(&#39;Non-Disclosure Agreement.pdf&#39;)" class="font-label text-label-md text-light-primary underline underline-offset-4">Actions</button>
+                  </div>
+                </div>
+
+                <div class="doc-card p-gutter-md flex flex-col gap-2" data-name="Partnership Agreement.pdf" data-type="Agreement" data-folder="Contracts" data-status="Failed" data-risk="Not Available">
+                  <div class="flex items-start justify-between gap-2">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="material-symbols-outlined text-title-md text-light-error shrink-0" aria-hidden="true">picture_as_pdf</span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary truncate">Partnership Agreement.pdf</span>
+                    </div>
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant shrink-0">
+                      <span class="material-symbols-outlined text-body-sm" aria-hidden="true">remove</span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">Not Available</span>
+                    </span>
+                  </div>
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Agreement · Contracts · Failed · Dec 04, 2026</span>
+                    <button type="button" onclick="openDeleteModal(&#39;Partnership Agreement.pdf&#39;)" class="font-label text-label-md text-light-primary underline underline-offset-4">Actions</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Loading Skeleton State (Hidden by default) -->
+              <div id="loading-skeleton-state" class="hidden p-gutter-lg flex flex-col gap-3">
+                <div class="h-9 bg-light-surface-container rounded-sm animate-pulse"></div>
+                <div class="h-12 bg-light-surface-container-low rounded-sm animate-pulse"></div>
+                <div class="h-12 bg-light-surface-container-low rounded-sm animate-pulse"></div>
+                <div class="h-12 bg-light-surface-container-low rounded-sm animate-pulse"></div>
+              </div>
+
+              <!-- No Search Results State (Hidden by default) -->
+              <div id="no-results-state" class="hidden p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-lg text-light-on-surface-variant" aria-hidden="true">search_off</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">No Matching Documents</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant max-w-md">No documents match your active search query or filter criteria.</p>
+                <button type="button" onclick="clearAllFilters()" class="mt-2 px-gutter-md py-2 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-md hover:bg-light-surface-container-low">
+                  <span data-design-text-token="label-md">Clear Filters</span>
+                </button>
+              </div>
+
+              <!-- Empty Document Library State (Hidden by default) -->
+              <div id="empty-library-state" class="hidden p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-lg text-light-on-surface-variant" aria-hidden="true">folder_open</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">No Documents Yet</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant max-w-md">Upload your first legal document to begin organizing and analyzing your files.</p>
+                <button type="button" class="mt-2 inline-flex items-center gap-2 px-gutter-lg py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">upload_file</span>
+                  <span data-design-text-token="label-lg">Upload Document</span>
+                </button>
+              </div>
+
+              <!-- Pagination Bar -->
+              <div id="pagination-bar" class="px-gutter-md py-3 border-t border-light-outline-variant bg-light-surface-container-low flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-md">
+                  <span id="results-summary" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Showing 1–10 of 248 documents</span>
+                  <div class="flex items-center gap-1.5">
+                    <label for="rows-per-page" class="font-label text-label-sm text-light-on-surface-variant">Rows:</label>
+                    <select id="rows-per-page" class="px-2 py-1 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-sm text-light-on-surface">
+                      <option value="10" selected>10</option>
+                      <option value="25">25</option>
+                      <option value="50">50</option>
+                    </select>
+                  </div>
+                </div>
+
+                <nav aria-label="Pagination" class="flex items-center gap-1">
+                  <button type="button" class="px-2.5 py-1 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md text-light-on-surface-variant hover:text-light-primary">Previous</button>
+                  <button type="button" aria-current="page" class="w-8 h-8 rounded-sm bg-light-primary text-light-on-primary font-mono text-mono-sm">1</button>
+                  <button type="button" class="w-8 h-8 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface font-mono text-mono-sm">2</button>
+                  <button type="button" class="w-8 h-8 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface font-mono text-mono-sm">3</button>
+                  <span class="px-1 font-mono text-mono-sm text-light-on-surface-variant">…</span>
+                  <button type="button" class="w-8 h-8 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface font-mono text-mono-sm">25</button>
+                  <button type="button" class="px-2.5 py-1 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md text-light-primary hover:bg-light-surface">Next</button>
+                </nav>
+              </div>
+            </section>
+
+            <!-- Footer Accuracy Note & View-State Preview Controls -->
+            <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 pt-1">
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                Demonstration workspace — sample records are fictional, and AI findings remain subject to qualified legal review.
+              </p>
+              <div class="flex items-center gap-2 shrink-0">
+                <label for="preview-state-select" class="font-mono text-mono-sm text-light-on-surface-variant">State:</label>
+                <select id="preview-state-select" onchange="setLibraryState(this.value)" class="px-2 py-1 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-sm text-light-on-surface">
+                  <option value="default" selected>Default Library</option>
+                  <option value="loading">Loading Skeleton</option>
+                  <option value="no-results">No Search Results</option>
+                  <option value="empty">Empty Library</option>
+                </select>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="hidden fixed inset-0 z-50 lg:hidden">
+    <div class="fixed inset-0 bg-light-primary/40" onclick="toggleMobileDrawer()"></div>
+    <aside class="relative w-72 max-w-[85vw] min-h-[1024px] bg-light-surface-container-lowest border-r border-light-outline-variant flex flex-col justify-between z-10" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div>
+        <div class="h-16 px-gutter-md border-b border-light-outline-variant flex items-center justify-between">
+          <span class="flex items-baseline gap-1.5">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Jurivex</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">AI</span>
+          </span>
+          <button type="button" onclick="toggleMobileDrawer()" aria-label="Close navigation menu" class="w-8 h-8 rounded-sm text-light-on-surface-variant hover:text-light-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <nav class="p-gutter-sm flex flex-col gap-1">
+          <a href="../dashboard/JurivexAIDashboard.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant font-label text-label-md">Dashboard</a>
+          <a href="#document-library" aria-current="page" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm bg-light-surface-container text-light-primary border border-light-outline-variant font-label text-label-md">Document Library</a>
+          <a href="#upload" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant font-label text-label-md">Upload Document</a>
+          <a href="#analysis" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant font-label text-label-md">AI Analysis</a>
+          <a href="#assistant" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant font-label text-label-md">Ask Jurivex</a>
+          <a href="#compare" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant font-label text-label-md">Document Comparison</a>
+        </nav>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Delete Confirmation Dialog -->
+  <div id="delete-modal" role="dialog" aria-modal="true" aria-labelledby="delete-modal-title" class="hidden fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-light-primary/40">
+    <div class="w-full max-w-md bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-start gap-3">
+        <span class="w-9 h-9 rounded-sm bg-light-error-container text-light-error inline-flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete_forever</span>
+        </span>
+        <div class="flex flex-col gap-1">
+          <h3 id="delete-modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Delete Document</h3>
+          <p id="delete-modal-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            Are you sure you want to remove this document from the Corporate Legal workspace? This action cannot be undone.
+          </p>
+        </div>
+      </div>
+      <div class="flex items-center justify-end gap-gutter-sm pt-2 border-t border-light-outline-variant">
+        <button type="button" onclick="closeDeleteModal()" class="px-gutter-md py-2 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-md hover:bg-light-surface-container-low">
+          Cancel
+        </button>
+        <button type="button" onclick="closeDeleteModal()" class="px-gutter-md py-2 rounded-sm bg-light-error text-light-on-error font-label text-label-md hover:opacity-90">
+          Delete Document
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleSidebarCollapse() {
+      const sidebar = document.getElementById('app-sidebar');
+      const labels = sidebar.querySelectorAll('[data-sidebar-label]');
+      const isCollapsed = sidebar.classList.contains('lg:w-16');
+      if (isCollapsed) {
+        sidebar.classList.remove('lg:w-16');
+        sidebar.classList.add('lg:w-64');
+        labels.forEach(el => el.classList.remove('hidden'));
+      } else {
+        sidebar.classList.remove('lg:w-64');
+        sidebar.classList.add('lg:w-16');
+        labels.forEach(el => el.classList.add('hidden'));
+      }
+    }
+
+    function toggleMobileDrawer() {
+      document.getElementById('mobile-drawer').classList.toggle('hidden');
+    }
+
+    function toggleMobileFilters() {
+      const controls = document.getElementById('filter-controls');
+      controls.classList.toggle('hidden');
+      controls.classList.add('grid');
+    }
+
+    function toggleDropdown(id) {
+      const target = document.getElementById(id);
+      const isHidden = target.classList.contains('hidden');
+      ['workspace-dropdown', 'notification-panel', 'profile-dropdown'].forEach(panelId => {
+        const el = document.getElementById(panelId);
+        if (el) el.classList.add('hidden');
+      });
+      if (isHidden) target.classList.remove('hidden');
+    }
+
+    function toggleRowMenu(menuId, btn) {
+      const menu = document.getElementById(menuId);
+      const isHidden = menu.classList.contains('hidden');
+      document.querySelectorAll('.row-action-menu').forEach(m => m.classList.add('hidden'));
+      if (isHidden) menu.classList.remove('hidden');
+    }
+
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('td.relative')) {
+        document.querySelectorAll('.row-action-menu').forEach(m => m.classList.add('hidden'));
+      }
+    });
+
+    let activeFolder = 'All';
+
+    function selectFolder(folder) {
+      activeFolder = folder;
+      document.getElementById('filter-folder').value = folder;
+      document.querySelectorAll('.folder-btn').forEach(btn => {
+        const isMatch = btn.dataset.folder === folder;
+        btn.classList.toggle('bg-light-surface-container', isMatch);
+        btn.classList.toggle('text-light-primary', isMatch);
+        btn.classList.toggle('border-light-outline-variant', isMatch);
+        btn.classList.toggle('text-light-on-surface-variant', !isMatch);
+        btn.classList.toggle('border-transparent', !isMatch);
+      });
+      applyFilters();
+    }
+
+    function syncFolderSelect(folder) {
+      selectFolder(folder);
+    }
+
+    function applyFilters() {
+      const query = (document.getElementById('library-search').value || '').toLowerCase().trim();
+      const type = document.getElementById('filter-type').value;
+      const status = document.getElementById('filter-status').value;
+      const risk = document.getElementById('filter-risk').value;
+      const folder = activeFolder;
+
+      let visibleCount = 0;
+      const rows = document.querySelectorAll('.doc-row');
+      rows.forEach(row => {
+        const matchesQuery = !query || row.dataset.name.toLowerCase().includes(query);
+        const matchesType = type === 'All' || row.dataset.type === type;
+        const matchesStatus = status === 'All' || row.dataset.status === status;
+        const matchesRisk = risk === 'All' || row.dataset.risk === risk;
+        const matchesFolder = folder === 'All' || row.dataset.folder === folder;
+        const show = matchesQuery && matchesType && matchesStatus && matchesRisk && matchesFolder;
+        row.classList.toggle('hidden', !show);
+        if (show) visibleCount++;
+      });
+
+      document.querySelectorAll('.doc-card').forEach(card => {
+        const matchesQuery = !query || card.dataset.name.toLowerCase().includes(query);
+        const matchesType = type === 'All' || card.dataset.type === type;
+        const matchesStatus = status === 'All' || card.dataset.status === status;
+        const matchesRisk = risk === 'All' || card.dataset.risk === risk;
+        const matchesFolder = folder === 'All' || card.dataset.folder === folder;
+        card.classList.toggle('hidden', !(matchesQuery && matchesType && matchesStatus && matchesRisk && matchesFolder));
+      });
+
+      const noResults = document.getElementById('no-results-state');
+      const tableView = document.getElementById('table-view');
+      const mobileCards = document.getElementById('mobile-cards-view');
+      const pagination = document.getElementById('pagination-bar');
+      document.getElementById('loading-skeleton-state').classList.add('hidden');
+      document.getElementById('empty-library-state').classList.add('hidden');
+
+      if (visibleCount === 0) {
+        noResults.classList.remove('hidden');
+        tableView.classList.add('md:hidden');
+        mobileCards.classList.add('hidden');
+        pagination.classList.add('hidden');
+      } else {
+        noResults.classList.add('hidden');
+        tableView.classList.remove('md:hidden');
+        mobileCards.classList.remove('hidden');
+        pagination.classList.remove('hidden');
+      }
+    }
+
+    function clearAllFilters() {
+      document.getElementById('library-search').value = '';
+      document.getElementById('filter-type').value = 'All';
+      document.getElementById('filter-status').value = 'All';
+      document.getElementById('filter-risk').value = 'All';
+      document.getElementById('filter-date').value = 'All';
+      document.getElementById('preview-state-select').value = 'default';
+      selectFolder('All');
+    }
+
+    function toggleSelectAll(checked) {
+      document.querySelectorAll('.doc-checkbox').forEach(cb => {
+        cb.checked = checked;
+      });
+      updateSelection();
+    }
+
+    function updateSelection() {
+      const checkboxes = Array.from(document.querySelectorAll('.doc-checkbox'));
+      const selected = checkboxes.filter(cb => cb.checked);
+      const bar = document.getElementById('bulk-action-bar');
+      const label = document.getElementById('bulk-count-label');
+
+      checkboxes.forEach(cb => {
+        const row = cb.closest('tr');
+        if (row) row.classList.toggle('bg-light-surface-container-low', cb.checked);
+      });
+
+      if (selected.length > 0) {
+        bar.classList.remove('hidden');
+        label.textContent = selected.length === 1 ? '1 document selected' : `${selected.length} documents selected`;
+      } else {
+        bar.classList.add('hidden');
+        document.getElementById('select-all-checkbox').checked = false;
+      }
+    }
+
+    function clearSelection() {
+      toggleSelectAll(false);
+    }
+
+    function openDeleteModal(docName) {
+      document.querySelectorAll('.row-action-menu').forEach(m => m.classList.add('hidden'));
+      document.getElementById('delete-modal-desc').textContent =
+        `Are you sure you want to remove "${docName}" from the Corporate Legal workspace? This action cannot be undone.`;
+      document.getElementById('delete-modal').classList.remove('hidden');
+    }
+
+    function closeDeleteModal() {
+      document.getElementById('delete-modal').classList.add('hidden');
+    }
+
+    function setLibraryState(state) {
+      const tableView = document.getElementById('table-view');
+      const mobileCards = document.getElementById('mobile-cards-view');
+      const loading = document.getElementById('loading-skeleton-state');
+      const noResults = document.getElementById('no-results-state');
+      const empty = document.getElementById('empty-library-state');
+      const pagination = document.getElementById('pagination-bar');
+
+      [loading, noResults, empty].forEach(el => el.classList.add('hidden'));
+
+      if (state === 'default') {
+        tableView.classList.remove('md:hidden');
+        mobileCards.classList.remove('hidden');
+        pagination.classList.remove('hidden');
+      } else {
+        tableView.classList.add('md:hidden');
+        mobileCards.classList.add('hidden');
+        pagination.classList.add('hidden');
+        if (state === 'loading') loading.classList.remove('hidden');
+        if (state === 'no-results') noResults.classList.remove('hidden');
+        if (state === 'empty') empty.classList.remove('hidden');
+      }
+    }
+  </script>
+
+
+</body></html>
