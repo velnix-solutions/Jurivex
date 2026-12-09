@@ -1,0 +1,462 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — Jurivex AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#132238',
+        'brand-brass': '#9E7438',
+        'brand-brass-soft': '#B5894A',
+        'success': '#1B5E42',
+        'success-container': '#E2F2EB',
+        'on-success-container': '#0F3D29',
+        'warning': '#7D571E',
+        'warning-container': '#FFEEDD',
+        'on-warning-container': '#452B00',
+        'light-primary': '#000B1F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#132238',
+        'light-on-primary-container': '#D5E3FF',
+        'light-secondary': '#7D571E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDD',
+        'light-on-secondary-container': '#452B00',
+        'light-tertiary': '#130900',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#301E01',
+        'light-on-tertiary-container': '#FFEEDB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9FB',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FBF9FB',
+        'light-surface-dim': '#DBD9DB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F5',
+        'light-surface-container': '#EFEDEF',
+        'light-surface-container-high': '#EAE7EA',
+        'light-surface-container-highest': '#E4E2E4',
+        'light-on-surface': '#1B1B1D',
+        'light-surface-variant': '#E1E2EA',
+        'light-on-surface-variant': '#44474D',
+        'light-outline': '#75777E',
+        'light-outline-variant': '#C5C6CD',
+        'light-inverse-surface': '#132238',
+        'light-inverse-on-surface': '#F2F0F2',
+        'light-inverse-primary': '#B8C7E4',
+        'dark-primary': '#B8C7E4',
+        'dark-on-primary': '#0C1C32',
+        'dark-primary-container': '#132238',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#F0BE7A',
+        'dark-on-secondary': '#452B00',
+        'dark-secondary-container': '#644208',
+        'dark-on-secondary-container': '#FFEEDD',
+        'dark-tertiary': '#E3C194',
+        'dark-on-tertiary': '#412D0B',
+        'dark-tertiary-container': '#301E01',
+        'dark-on-tertiary-container': '#FFEEDB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0C1421',
+        'dark-on-background': '#E4E2E4',
+        'dark-surface': '#0C1421',
+        'dark-surface-dim': '#090F1A',
+        'dark-surface-bright': '#1D293B',
+        'dark-surface-container-lowest': '#080E17',
+        'dark-surface-container-low': '#132238',
+        'dark-surface-container': '#182840',
+        'dark-surface-container-high': '#223148',
+        'dark-surface-container-highest': '#2C3D57',
+        'dark-on-surface': '#E4E2E4',
+        'dark-surface-variant': '#44474D',
+        'dark-on-surface-variant': '#C5C6CD',
+        'dark-outline': '#8F9097',
+        'dark-outline-variant': '#39475F',
+        'dark-inverse-surface': '#FBF9FB',
+        'dark-inverse-on-surface': '#1B1B1D',
+        'dark-inverse-primary': '#000B1F',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Recursive"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Recursive"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.8px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&amp;family=Recursive:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .auth-card-shadow {
+      box-shadow: 0 18px 42px -16px rgba(19, 34, 56, 0.08), 0 2px 6px -1px rgba(19, 34, 56, 0.04);
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-[1024px] grid grid-cols-1 lg:grid-cols-12" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Left Panel: Brand & Product Introduction (Order 2 on Mobile, Order 1 on Desktop) -->
+    <aside aria-label="Jurivex AI Platform Overview" class="order-2 lg:order-1 lg:col-span-5 bg-light-inverse-surface text-light-inverse-on-surface border-t lg:border-t-0 lg:border-r border-dark-outline-variant p-gutter-lg md:p-gutter-xl lg:p-section flex flex-col justify-between gap-gutter-xl">
+
+      <!-- Top: Exact Jurivex AI Logo (Desktop/Tablet) -->
+      <div class="flex flex-col gap-gutter-xl">
+        <a href="../landing/JurivexAILanding.html" class="hidden lg:inline-flex items-center gap-gutter-sm w-fit rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass-soft">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="border border-dark-outline-variant rounded-sm">
+            <rect width="28" height="28" rx="4" fill="#132238"></rect>
+            <path d="M8.5 7.5H19.5V9.5H15.2V17.2C15.2 19.3 13.8 20.8 11.6 20.8C10.3 20.8 9.2 20.3 8.5 19.6L9.8 18.0C10.3 18.5 10.9 18.8 11.5 18.8C12.5 18.8 13.1 18.1 13.1 17.0V9.5H8.5V7.5Z" fill="#FFFFFF"></path>
+            <rect x="17" y="16.5" width="3.5" height="3.5" rx="0.5" fill="#9E7438"></rect>
+          </svg>
+          <span class="flex items-baseline gap-1.5">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-inverse-on-surface tracking-tight">Jurivex</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-brand-brass-soft">AI</span>
+          </span>
+        </a>
+
+        <!-- Headline & Supporting Copy -->
+        <div class="flex flex-col gap-gutter-md max-w-md">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-brand-brass-soft uppercase">Enterprise Contract Intelligence</span>
+          <h1 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-inverse-on-surface text-balance">
+            Smarter Legal Intelligence. Confident Decisions.
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+            Analyze legal documents, understand contract risks, and find critical information with AI-powered legal intelligence.
+          </p>
+        </div>
+
+        <!-- Subtle Architectural Document & AI Analysis Visual -->
+        <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md overflow-hidden">
+          <div class="px-gutter-md py-2.5 border-b border-dark-outline-variant bg-dark-surface-container flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="material-symbols-outlined text-title-md text-brand-brass-soft" aria-hidden="true">description</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-inverse-on-surface truncate">Vendor_MSA_2026_v3.pdf</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant shrink-0">38 pages</span>
+          </div>
+
+          <div class="p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="p-3 rounded-sm bg-dark-surface-container border border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-inverse-on-surface">IP Indemnification</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">§11.2 · Page 14, ¶2</span>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm px-2 py-0.5 rounded-sm bg-dark-error-container text-dark-on-error-container shrink-0">Uncapped</span>
+            </div>
+
+            <div class="p-3 rounded-sm bg-dark-surface-container border border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-inverse-on-surface">Renewal Notice Window</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">§4.3 · Page 6, ¶1</span>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm px-2 py-0.5 rounded-sm bg-dark-secondary-container text-dark-on-secondary-container shrink-0">90 Days</span>
+            </div>
+
+            <div class="p-3 rounded-sm bg-dark-surface-container border border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-inverse-on-surface">Data Processing Addendum</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">Exhibit B · Page 29</span>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm px-2 py-0.5 rounded-sm bg-success-container text-on-success-container shrink-0">Aligned</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Attribution -->
+      <div class="pt-gutter-md border-t border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">
+          Powered by Velnix Solutions
+        </span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-brand-brass-soft">
+          Jurivex Workspace
+        </span>
+      </div>
+    </aside>
+
+    <!-- Right Panel: Focused Sign In Form (Order 1 on Mobile, Order 2 on Desktop) -->
+    <main class="order-1 lg:order-2 lg:col-span-7 bg-light-surface p-gutter-lg md:p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+
+      <!-- Mobile/Tablet Top Bar with Exact Logo -->
+      <div class="lg:hidden flex items-center justify-between">
+        <a href="../landing/JurivexAILanding.html" class="inline-flex items-center gap-gutter-sm rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="28" height="28" rx="4" fill="#132238"></rect>
+            <path d="M8.5 7.5H19.5V9.5H15.2V17.2C15.2 19.3 13.8 20.8 11.6 20.8C10.3 20.8 9.2 20.3 8.5 19.6L9.8 18.0C10.3 18.5 10.9 18.8 11.5 18.8C12.5 18.8 13.1 18.1 13.1 17.0V9.5H8.5V7.5Z" fill="#FFFFFF"></path>
+            <rect x="17" y="16.5" width="3.5" height="3.5" rx="0.5" fill="#9E7438"></rect>
+          </svg>
+          <span class="flex items-baseline gap-1.5">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary tracking-tight">Jurivex</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">AI</span>
+          </span>
+        </a>
+      </div>
+
+      <!-- Centered Authentication Card -->
+      <div class="flex-1 flex items-center justify-center py-gutter-md">
+        <section aria-labelledby="signin-heading" class="w-full max-w-[440px] bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg md:p-gutter-xl auth-card-shadow flex flex-col gap-gutter-lg">
+
+          <header class="flex flex-col gap-gutter-xs">
+            <h2 id="signin-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">
+              Welcome Back
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Sign in to continue to your Jurivex workspace.
+            </p>
+          </header>
+
+          <!-- Form-level Status / Validation Banner (Hidden by default) -->
+          <div id="form-error-banner" role="alert" class="hidden p-3 rounded-sm bg-light-error-container border border-light-error flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-light-on-error-container shrink-0" aria-hidden="true">error</span>
+            <span id="form-error-text" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-error-container">
+              Please correct the highlighted fields to continue.
+            </span>
+          </div>
+
+          <form id="signin-form" novalidate onsubmit="handleSignIn(event)" class="flex flex-col gap-gutter-md">
+
+            <!-- Email Field -->
+            <div class="flex flex-col gap-1.5">
+              <label for="email-input" data-design-text-token="label-md" class="font-label text-label-md text-light-primary">
+                Email address
+              </label>
+              <input id="email-input" name="email" type="email" autocomplete="email" placeholder="counsel@organization.com" oninput="clearFieldError(&#39;email&#39;)" class="w-full px-3.5 py-2.5 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-brand-brass transition-colors duration-state-change">
+              <p id="email-error" class="hidden font-body text-body-sm text-light-error flex items-center gap-1">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">info</span>
+                <span data-design-text-token="body-sm">Enter a valid work email address.</span>
+              </p>
+            </div>
+
+            <!-- Password Field with Visibility Toggle -->
+            <div class="flex flex-col gap-1.5">
+              <label for="password-input" data-design-text-token="label-md" class="font-label text-label-md text-light-primary">
+                Password
+              </label>
+              <div class="relative">
+                <input id="password-input" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" oninput="clearFieldError(&#39;password&#39;)" class="w-full pl-3.5 pr-11 py-2.5 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-brand-brass transition-colors duration-state-change">
+                <button id="toggle-password-btn" type="button" onclick="togglePasswordVisibility()" aria-label="Show password" aria-pressed="false" class="absolute inset-y-0 right-0 px-3 flex items-center justify-center text-light-on-surface-variant hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass rounded-sm transition-colors duration-state-change">
+                  <span id="toggle-password-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                </button>
+              </div>
+              <p id="password-error" class="hidden font-body text-body-sm text-light-error flex items-center gap-1">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">info</span>
+                <span data-design-text-token="body-sm">Password must be at least 8 characters.</span>
+              </p>
+            </div>
+
+            <!-- Remember Me & Forgot Password -->
+            <div class="flex items-center justify-between gap-gutter-sm pt-1">
+              <label for="remember-me" class="inline-flex items-center gap-2 cursor-pointer select-none">
+                <input id="remember-me" name="remember" type="checkbox" class="w-4 h-4 rounded-sm border-light-outline-variant text-light-primary focus:ring-2 focus:ring-brand-brass">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Remember me</span>
+              </label>
+              <a href="#forgot-password" class="font-label text-label-md text-light-secondary hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass rounded-sm transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Forgot password?</span>
+              </a>
+            </div>
+
+            <!-- Primary CTA Button: Sign In (supports Default, Disabled & Loading States) -->
+            <div class="pt-gutter-xs">
+              <!-- COMPONENT: button-primary -->
+              <button id="signin-submit-btn" type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 px-gutter-lg py-3 rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass disabled:opacity-60 disabled:cursor-not-allowed transition-colors duration-state-change ease-state-change">
+                <span id="signin-spinner" class="hidden material-symbols-outlined text-title-md animate-spin" aria-hidden="true">progress_activity</span>
+                <span id="signin-btn-label" data-design-text-token="label-lg" class="font-label text-label-lg">Sign In</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- Divider: OR -->
+          <div class="flex items-center gap-gutter-md" role="separator">
+            <span class="flex-1 h-px bg-light-outline-variant"></span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant uppercase">OR</span>
+            <span class="flex-1 h-px bg-light-outline-variant"></span>
+          </div>
+
+          <!-- Secondary Option: Continue with Google -->
+          <!-- COMPONENT: button-secondary -->
+          <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-sm bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass transition-colors duration-state-change ease-state-change">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M17.64 9.20455C17.64 8.56636 17.5827 7.95273 17.4764 7.36364H9V10.845H13.8436C13.635 11.97 13.0009 12.9232 12.0477 13.5614V15.8195H14.9564C16.6582 14.2527 17.64 11.9455 17.64 9.20455Z" fill="#4285F4"></path>
+              <path d="M9 18C11.43 18 13.4673 17.1941 14.9564 15.8195L12.0477 13.5614C11.2418 14.1014 10.2109 14.4205 9 14.4205C6.65591 14.4205 4.67182 12.8373 3.96409 10.71H0.957275V13.0418C2.43818 15.9832 5.48182 18 9 18Z" fill="#34A853"></path>
+              <path d="M3.96409 10.71C3.78409 10.17 3.68182 9.59318 3.68182 9C3.68182 8.40682 3.78409 7.83 3.96409 7.29V4.95818H0.957275C0.347727 6.17318 0 7.54773 0 9C0 10.4523 0.347727 11.8268 0.957275 13.0418L3.96409 10.71Z" fill="#FBBC05"></path>
+              <path d="M9 3.57955C10.3214 3.57955 11.5077 4.03364 12.4405 4.92545L15.0218 2.34409C13.4632 0.891818 11.4259 0 9 0C5.48182 0 2.43818 2.01682 0.957275 4.95818L3.96409 7.29C4.67182 5.16273 6.65591 3.57955 9 3.57955Z" fill="#EA4335"></path>
+            </svg>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Continue with Google</span>
+          </button>
+
+          <!-- Card Footer: Create Account -->
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-center">
+            Don&#39;t have an account?
+            <a href="#create-account" class="font-label text-label-md text-light-primary hover:text-light-secondary underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass rounded-sm transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Create an account</span>
+            </a>
+          </p>
+
+        </section>
+      </div>
+
+      <!-- Page Footer -->
+      <footer class="max-w-[520px] mx-auto w-full pt-gutter-md border-t border-light-outline-variant flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant shrink-0">
+          © 2026 Jurivex AI. All rights reserved.
+        </span>
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <a href="#privacy" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass rounded-sm transition-colors duration-state-change">
+            <span data-design-text-token="body-sm">Privacy Policy</span>
+          </a>
+          <a href="#terms" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass rounded-sm transition-colors duration-state-change">
+            <span data-design-text-token="body-sm">Terms of Service</span>
+          </a>
+        </div>
+      </footer>
+
+    </main>
+
+  </div>
+
+  <script>
+    function togglePasswordVisibility() {
+      var input = document.getElementById('password-input');
+      var icon = document.getElementById('toggle-password-icon');
+      var btn = document.getElementById('toggle-password-btn');
+      if (!input || !icon || !btn) return;
+      var isHidden = input.type === 'password';
+      input.type = isHidden ? 'text' : 'password';
+      icon.textContent = isHidden ? 'visibility_off' : 'visibility';
+      btn.setAttribute('aria-label', isHidden ? 'Hide password' : 'Show password');
+      btn.setAttribute('aria-pressed', isHidden ? 'true' : 'false');
+    }
+
+    function setFieldError(field, hasError) {
+      var input = document.getElementById(field + '-input');
+      var err = document.getElementById(field + '-error');
+      if (!input || !err) return;
+      if (hasError) {
+        input.classList.remove('border-light-outline-variant');
+        input.classList.add('border-light-error');
+        input.setAttribute('aria-invalid', 'true');
+        err.classList.remove('hidden');
+      } else {
+        input.classList.remove('border-light-error');
+        input.classList.add('border-light-outline-variant');
+        input.removeAttribute('aria-invalid');
+        err.classList.add('hidden');
+      }
+    }
+
+    function clearFieldError(field) {
+      setFieldError(field, false);
+      var banner = document.getElementById('form-error-banner');
+      if (banner) banner.classList.add('hidden');
+    }
+
+    function handleSignIn(e) {
+      e.preventDefault();
+      var email = document.getElementById('email-input');
+      var password = document.getElementById('password-input');
+      var banner = document.getElementById('form-error-banner');
+      var submitBtn = document.getElementById('signin-submit-btn');
+      var spinner = document.getElementById('signin-spinner');
+      var label = document.getElementById('signin-btn-label');
+
+      var emailValid = email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim());
+      var passValid = password && password.value.length >= 8;
+
+      setFieldError('email', !emailValid);
+      setFieldError('password', !passValid);
+
+      if (!emailValid || !passValid) {
+        if (banner) banner.classList.remove('hidden');
+        return;
+      }
+
+      if (banner) banner.classList.add('hidden');
+      if (submitBtn && spinner && label) {
+        submitBtn.disabled = true;
+        spinner.classList.remove('hidden');
+        label.textContent = 'Signing In...';
+      }
+    }
+  </script>
+
+
+</body></html>
