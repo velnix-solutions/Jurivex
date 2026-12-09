@@ -1,0 +1,1180 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workspace Members — Corporate Legal — Jurivex AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#132238',
+        'brand-brass': '#9E7438',
+        'brand-brass-soft': '#B5894A',
+        'success': '#1B5E42',
+        'success-container': '#E2F2EB',
+        'on-success-container': '#0F3D29',
+        'warning': '#7D571E',
+        'warning-container': '#FFEEDD',
+        'on-warning-container': '#452B00',
+        'light-primary': '#000B1F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#132238',
+        'light-on-primary-container': '#D5E3FF',
+        'light-secondary': '#7D571E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDD',
+        'light-on-secondary-container': '#452B00',
+        'light-tertiary': '#130900',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#301E01',
+        'light-on-tertiary-container': '#FFEEDB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9FB',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FBF9FB',
+        'light-surface-dim': '#DBD9DB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F5',
+        'light-surface-container': '#EFEDEF',
+        'light-surface-container-high': '#EAE7EA',
+        'light-surface-container-highest': '#E4E2E4',
+        'light-on-surface': '#1B1B1D',
+        'light-surface-variant': '#E1E2EA',
+        'light-on-surface-variant': '#44474D',
+        'light-outline': '#75777E',
+        'light-outline-variant': '#C5C6CD',
+        'light-inverse-surface': '#132238',
+        'light-inverse-on-surface': '#F2F0F2',
+        'light-inverse-primary': '#B8C7E4',
+        'dark-primary': '#B8C7E4',
+        'dark-on-primary': '#0C1C32',
+        'dark-primary-container': '#132238',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#F0BE7A',
+        'dark-on-secondary': '#452B00',
+        'dark-secondary-container': '#644208',
+        'dark-on-secondary-container': '#FFEEDD',
+        'dark-tertiary': '#E3C194',
+        'dark-on-tertiary': '#412D0B',
+        'dark-tertiary-container': '#301E01',
+        'dark-on-tertiary-container': '#FFEEDB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0C1421',
+        'dark-on-background': '#E4E2E4',
+        'dark-surface': '#0C1421',
+        'dark-surface-dim': '#090F1A',
+        'dark-surface-bright': '#1D293B',
+        'dark-surface-container-lowest': '#080E17',
+        'dark-surface-container-low': '#132238',
+        'dark-surface-container': '#182840',
+        'dark-surface-container-high': '#223148',
+        'dark-surface-container-highest': '#2C3D57',
+        'dark-on-surface': '#E4E2E4',
+        'dark-surface-variant': '#44474D',
+        'dark-on-surface-variant': '#C5C6CD',
+        'dark-outline': '#8F9097',
+        'dark-outline-variant': '#39475F',
+        'dark-inverse-surface': '#FBF9FB',
+        'dark-inverse-on-surface': '#1B1B1D',
+        'dark-inverse-primary': '#000B1F',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Recursive"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Recursive"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.8px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&amp;family=Recursive:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .panel-shadow {
+      box-shadow: 0 10px 28px -14px rgba(19, 34, 56, 0.08), 0 1px 4px -1px rgba(19, 34, 56, 0.04);
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-[1024px] flex bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Left Sidebar -->
+    <aside id="app-sidebar" aria-label="Workspace navigation" class="hidden lg:flex lg:w-64 shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant flex-col justify-between transition-all duration-surface-enter">
+      <div class="flex flex-col">
+        <div class="h-16 px-gutter-md border-b border-light-outline-variant flex items-center justify-between gap-2">
+          <a href="../landing/JurivexAILanding.html" class="inline-flex items-center gap-gutter-sm min-w-0 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brass">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
+              <rect width="28" height="28" rx="4" fill="#132238"></rect>
+              <path d="M8.5 7.5H19.5V9.5H15.2V17.2C15.2 19.3 13.8 20.8 11.6 20.8C10.3 20.8 9.2 20.3 8.5 19.6L9.8 18.0C10.3 18.5 10.9 18.8 11.5 18.8C12.5 18.8 13.1 18.1 13.1 17.0V9.5H8.5V7.5Z" fill="#FFFFFF"></path>
+              <rect x="17" y="16.5" width="3.5" height="3.5" rx="0.5" fill="#9E7438"></rect>
+            </svg>
+            <span data-sidebar-label class="flex items-baseline gap-1.5">
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary tracking-tight">Jurivex</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">AI</span>
+            </span>
+          </a>
+          <button type="button" onclick="toggleSidebarCollapse()" aria-label="Collapse sidebar" class="w-8 h-8 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dock_to_right</span>
+          </button>
+        </div>
+
+        <nav class="p-gutter-sm flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-0.5">
+            <span data-sidebar-label data-design-text-token="label-sm" class="px-2.5 py-1 font-label text-label-sm text-light-on-surface-variant uppercase">Workspace</span>
+            <a href="../dashboard/JurivexAIDashboard.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">dashboard</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Dashboard</span>
+            </a>
+            <a href="../document-library/JurivexAIDocumentLibrary.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">folder_open</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Document Library</span>
+            </a>
+            <a href="../upload-document/JurivexAIUploadDocument.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">upload_file</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Upload Document</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-0.5">
+            <span data-sidebar-label data-design-text-token="label-sm" class="px-2.5 py-1 font-label text-label-sm text-light-on-surface-variant uppercase">AI Intelligence</span>
+            <a href="../ai-analysis/JurivexAIAnalysisResults.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">analytics</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">AI Analysis</span>
+            </a>
+            <a href="../ask-jurivex/JurivexAIAssistant.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">forum</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Ask Jurivex</span>
+            </a>
+            <a href="../document-comparison/JurivexAIComparisonResults.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">compare_arrows</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Document Comparison</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-0.5">
+            <span data-sidebar-label data-design-text-token="label-sm" class="px-2.5 py-1 font-label text-label-sm text-light-on-surface-variant uppercase">Management</span>
+            <a href="../version-history/JurivexAIVersionHistory.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">history</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Version History</span>
+            </a>
+            <a href="#workspace-members" aria-current="page" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm bg-light-surface-container text-light-primary border border-light-outline-variant">
+              <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0" aria-hidden="true">group</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Team Members</span>
+            </a>
+            <a href="#reports" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">summarize</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Reports</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-0.5">
+            <span data-sidebar-label data-design-text-token="label-sm" class="px-2.5 py-1 font-label text-label-sm text-light-on-surface-variant uppercase">Settings</span>
+            <a href="#workspace-settings" class="flex items-center gap-2.5 px-2.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">tune</span>
+              <span data-sidebar-label data-design-text-token="label-md" class="font-label text-label-md">Workspace Settings</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md border-t border-light-outline-variant flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded-sm bg-light-primary text-light-on-primary inline-flex items-center justify-center shrink-0">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">AR</span>
+        </span>
+        <div data-sidebar-label class="min-w-0">
+          <span data-design-text-token="label-md" class="block font-label text-label-md text-light-primary truncate">Alex Rivera</span>
+          <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant truncate">Corporate Legal</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Top Navigation Bar -->
+      <header class="sticky top-0 z-30 h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md md:px-gutter-xl flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <button type="button" onclick="toggleMobileDrawer()" aria-label="Open navigation menu" class="lg:hidden w-9 h-9 rounded-sm border border-light-outline-variant text-light-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+
+          <button type="button" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">corporate_fare</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary whitespace-nowrap">Corporate Legal</span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+          </button>
+
+          <span class="hidden md:inline-block w-px h-4 bg-light-outline-variant" aria-hidden="true"></span>
+          <span data-design-text-token="mono-sm" class="hidden md:inline font-mono text-mono-sm text-light-on-surface-variant truncate">Workspace / Settings / Members</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <div class="relative hidden sm:block w-48 md:w-56">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" placeholder="Search documents, contracts..." aria-label="Global workspace search" class="w-full pl-9 pr-3 py-1.5 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface">
+          </div>
+          <button type="button" aria-label="Notifications" class="relative w-9 h-9 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+            <span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+          </button>
+          <button type="button" aria-label="Help and documentation" class="hidden sm:inline-flex w-9 h-9 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">help_outline</span>
+          </button>
+          <a href="../workspace-selection/JurivexAIWorkspaceSelection.html" aria-label="User profile" class="w-9 h-9 rounded-sm bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">AR</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Scrollable Main Content -->
+      <main id="workspace-members" class="flex-1 p-gutter-lg md:p-gutter-xl max-w-[1280px] w-full mx-auto flex flex-col gap-gutter-lg">
+
+        <!-- Status Banner -->
+        <div id="members-banner" role="status" class="hidden rounded-md border border-success bg-success-container text-on-success-container px-gutter-md py-2.5 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+            <span id="members-banner-text" data-design-text-token="body-sm" class="font-body text-body-sm"></span>
+          </div>
+          <button type="button" onclick="this.parentElement.classList.add(&#39;hidden&#39;)" aria-label="Dismiss" class="hover:opacity-75">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- 1. Page Header -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <h1 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-primary">Workspace Members</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Manage workspace users, roles, permissions, and access to legal documents.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+            <button type="button" onclick="openInviteModal()" class="inline-flex items-center gap-2 px-gutter-lg py-2.5 rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg whitespace-nowrap">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">person_add</span>
+              <span>Invite Member</span>
+            </button>
+            <div class="relative">
+              <button type="button" onclick="toggleMoreMenu()" class="inline-flex items-center gap-1.5 px-3 py-2.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low font-label text-label-md whitespace-nowrap">
+                <span>More Actions</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+              </button>
+              <div id="more-actions-menu" class="hidden absolute right-0 mt-1.5 w-52 rounded-md border border-light-outline-variant bg-light-surface-container-lowest panel-shadow py-1 z-20">
+                <a href="#pending-invitations" onclick="toggleMoreMenu()" class="block px-3 py-2 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low">View Pending Invitations</a>
+                <a href="#role-permissions" onclick="toggleMoreMenu()" class="block px-3 py-2 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low">View Role Reference</a>
+                <button type="button" onclick="resetFilters(); toggleMoreMenu();" class="w-full text-left px-3 py-2 font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low border-t border-light-outline-variant">Reset Filters</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Workspace Overview -->
+        <section aria-label="Workspace Overview" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-md flex flex-col gap-3">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-light-outline-variant">
+            <div class="flex items-center gap-2">
+              <span class="font-title text-title-md text-light-primary">Corporate Legal</span>
+              <span class="px-2 py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Owner: Sarah Mitchell</span>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant">Illustrative sample workspace data</span>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm">
+            <div class="p-3 rounded-sm bg-light-surface-container-low border border-light-outline-variant flex flex-col">
+              <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Total Members</span>
+              <span class="font-headline text-headline-md text-light-primary tabular-nums">12</span>
+            </div>
+            <div class="p-3 rounded-sm bg-success-container border border-success flex flex-col">
+              <span class="font-label text-label-sm text-on-success-container uppercase">Active Members</span>
+              <span class="font-headline text-headline-md text-on-success-container tabular-nums">10</span>
+            </div>
+            <div class="p-3 rounded-sm bg-warning-container border border-warning flex flex-col">
+              <span class="font-label text-label-sm text-on-warning-container uppercase">Pending Invitations</span>
+              <span class="font-headline text-headline-md text-on-warning-container tabular-nums">2</span>
+            </div>
+            <div class="p-3 rounded-sm bg-light-surface-container border border-light-outline-variant flex flex-col">
+              <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Available Seats</span>
+              <span class="font-headline text-headline-md text-light-primary tabular-nums">8</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Loading State -->
+        <section id="state-loading" class="hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-md" aria-busy="true">
+          <div class="flex items-center gap-2 text-light-primary">
+            <span class="material-symbols-outlined text-title-lg animate-spin" aria-hidden="true">progress_activity</span>
+            <span class="font-title text-title-md">Loading workspace members...</span>
+          </div>
+          <div class="h-12 rounded-sm bg-light-surface-container animate-pulse"></div>
+          <div class="h-12 rounded-sm bg-light-surface-container animate-pulse"></div>
+          <div class="h-12 rounded-sm bg-light-surface-container animate-pulse"></div>
+        </section>
+
+        <!-- Error State -->
+        <section id="state-error" class="hidden bg-light-surface-container-lowest border border-light-error rounded-md p-gutter-xl text-center flex flex-col items-center gap-3">
+          <span class="material-symbols-outlined text-headline-lg text-light-error" aria-hidden="true">error_outline</span>
+          <h2 class="font-headline text-headline-md text-light-primary">Unable to Load Members</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+            We could not retrieve the member directory for Corporate Legal. Please try again.
+          </p>
+          <button type="button" onclick="setPreviewState(&#39;default&#39;)" class="inline-flex items-center gap-2 px-gutter-md py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">refresh</span>
+            <span>Retry</span>
+          </button>
+        </section>
+
+        <!-- Empty Workspace State -->
+        <section id="state-empty-workspace" class="hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl text-center flex flex-col items-center gap-3">
+          <span class="material-symbols-outlined text-headline-lg text-light-on-surface-variant" aria-hidden="true">group_add</span>
+          <h2 class="font-headline text-headline-md text-light-primary">No Workspace Members Yet</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+            Invite legal reviewers, operations leads, or team members to collaborate on contracts in this workspace.
+          </p>
+          <button type="button" onclick="openInviteModal()" class="inline-flex items-center gap-2 px-gutter-md py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person_add</span>
+            <span>Invite Member</span>
+          </button>
+        </section>
+
+        <!-- Main Workspace Content (Search/Filters + Table + Drawer + Pending + Roles) -->
+        <div id="members-workspace" class="flex flex-col gap-gutter-lg">
+
+          <!-- 4. Search and Filters -->
+          <section aria-label="Search and Filter Members" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-3">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-sm items-center">
+              <div class="md:col-span-3 relative">
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+                <input id="search-members" type="search" oninput="applyFilters()" placeholder="Search by name or email..." aria-label="Search members by name or email" class="w-full pl-9 pr-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface focus:border-light-primary focus:ring-0">
+              </div>
+
+              <div class="md:col-span-2">
+                <label for="filter-role" class="sr-only">Filter by role</label>
+                <select id="filter-role" onchange="applyFilters()" class="w-full px-2.5 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface">
+                  <option value="all">All Roles</option>
+                  <option value="Owner">Owner</option>
+                  <option value="Admin">Admin</option>
+                  <option value="Legal Reviewer">Legal Reviewer</option>
+                  <option value="Member">Member</option>
+                  <option value="Viewer">Viewer</option>
+                </select>
+              </div>
+
+              <div class="md:col-span-2">
+                <label for="filter-status" class="sr-only">Filter by status</label>
+                <select id="filter-status" onchange="applyFilters()" class="w-full px-2.5 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface">
+                  <option value="all">All Statuses</option>
+                  <option value="Active">Active</option>
+                  <option value="Pending">Pending</option>
+                  <option value="Suspended">Suspended</option>
+                </select>
+              </div>
+
+              <div class="md:col-span-3">
+                <label for="sort-members" class="sr-only">Sort members</label>
+                <select id="sort-members" onchange="applyFilters()" class="w-full px-2.5 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface">
+                  <option value="name">Sort: Name</option>
+                  <option value="active">Sort: Last Active</option>
+                  <option value="joined">Sort: Date Joined</option>
+                </select>
+              </div>
+
+              <div class="md:col-span-2 flex justify-end">
+                <button type="button" onclick="resetFilters()" class="w-full px-2.5 py-2 rounded-sm border border-light-outline-variant text-light-on-surface-variant hover:text-light-primary font-label text-label-sm whitespace-nowrap">Clear Filters</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- Members Table + Optional Right-Side Details Drawer -->
+          <div class="grid grid-cols-1 xl:grid-cols-12 gap-gutter-lg items-start">
+
+            <!-- 3. Members Table -->
+            <section id="table-container" aria-label="Workspace Members Table" class="xl:col-span-8 bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow overflow-hidden flex flex-col">
+              <div class="px-gutter-md py-3 border-b border-light-outline-variant flex items-center justify-between gap-2">
+                <span class="font-title text-title-md text-light-primary">Directory</span>
+                <span id="results-count" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Showing 1–6 of 8 sample members</span>
+              </div>
+
+              <!-- No Matching Members State -->
+              <div id="state-no-match" class="hidden p-gutter-xl text-center flex flex-col items-center gap-3">
+                <span class="material-symbols-outlined text-headline-lg text-light-on-surface-variant" aria-hidden="true">person_search</span>
+                <h2 class="font-headline text-headline-md text-light-primary">No Matching Members</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+                  No workspace members match your current search or filter settings.
+                </p>
+                <button type="button" onclick="resetFilters()" class="px-gutter-md py-2 rounded-sm border border-light-outline-variant font-label text-label-md text-light-primary">Clear Filters</button>
+              </div>
+
+              <div class="overflow-x-auto" id="members-table-scroll">
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                      <th class="px-gutter-md py-2.5 font-label text-label-sm text-light-on-surface-variant uppercase">Member</th>
+                      <th class="px-3 py-2.5 font-label text-label-sm text-light-on-surface-variant uppercase">Role</th>
+                      <th class="px-3 py-2.5 font-label text-label-sm text-light-on-surface-variant uppercase hidden sm:table-cell">Department</th>
+                      <th class="px-3 py-2.5 font-label text-label-sm text-light-on-surface-variant uppercase">Status</th>
+                      <th class="px-3 py-2.5 font-label text-label-sm text-light-on-surface-variant uppercase hidden md:table-cell">Last Active</th>
+                      <th class="px-3 py-2.5 font-label text-label-sm text-light-on-surface-variant uppercase hidden lg:table-cell">Joined</th>
+                      <th class="px-3 py-2.5 font-label text-label-sm text-light-on-surface-variant uppercase text-right">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="members-tbody" class="divide-y divide-light-outline-variant">
+                    <!-- Populated via script -->
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Pagination -->
+              <div id="pagination-bar" class="px-gutter-md py-3 border-t border-light-outline-variant bg-light-surface-container-low flex items-center justify-between gap-2">
+                <span id="page-indicator" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Page 1 of 2</span>
+                <div class="flex items-center gap-2">
+                  <button type="button" id="prev-page-btn" onclick="changePage(-1)" class="px-2.5 py-1 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-sm text-light-primary">Previous</button>
+                  <button type="button" id="next-page-btn" onclick="changePage(1)" class="px-2.5 py-1 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-sm text-light-primary">Next</button>
+                </div>
+              </div>
+            </section>
+
+            <!-- 7. Member Details Drawer -->
+            <aside aria-label="Member Details" class="xl:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-md flex flex-col gap-gutter-md xl:sticky xl:top-24">
+              <div class="flex items-start justify-between gap-2 pb-3 border-b border-light-outline-variant">
+                <div class="flex items-center gap-3 min-w-0">
+                  <span id="drawer-avatar" class="w-10 h-10 rounded-sm bg-light-primary text-light-on-primary inline-flex items-center justify-center shrink-0 font-label text-label-md">SM</span>
+                  <div class="min-w-0">
+                    <h2 id="drawer-name" class="font-title text-title-lg text-light-primary truncate">Sarah Mitchell</h2>
+                    <span id="drawer-email" class="block font-mono text-mono-sm text-light-on-surface-variant truncate">sarah@example.com</span>
+                  </div>
+                </div>
+                <span id="drawer-status-badge" class="px-2 py-0.5 rounded-sm bg-success-container text-on-success-container font-label text-label-sm shrink-0">Active</span>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3 text-left">
+                <div class="flex flex-col gap-0.5">
+                  <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Workspace Role</span>
+                  <span id="drawer-role" class="font-body text-body-sm text-light-primary font-medium">Owner</span>
+                </div>
+                <div class="flex flex-col gap-0.5">
+                  <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Department</span>
+                  <span id="drawer-dept" class="font-body text-body-sm text-light-primary">Executive Legal</span>
+                </div>
+                <div class="flex flex-col gap-0.5">
+                  <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Date Joined</span>
+                  <span id="drawer-joined" class="font-body text-body-sm text-light-primary tabular-nums">Jan 14, 2026</span>
+                </div>
+                <div class="flex flex-col gap-0.5">
+                  <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Last Active</span>
+                  <span id="drawer-active" class="font-body text-body-sm text-light-primary tabular-nums">Dec 09, 2026</span>
+                </div>
+              </div>
+
+              <div class="p-3 rounded-sm bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Document Access Summary</span>
+                <p id="drawer-access-summary" class="font-body text-body-sm text-light-on-surface">Full workspace document access across all folders and shared collections.</p>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Recent Activity (Illustrative)</span>
+                <p id="drawer-recent-activity" class="font-body text-body-sm text-light-on-surface-variant">Reviewed Master Services Agreement v3.0 comparison on Dec 09, 2026.</p>
+              </div>
+
+              <!-- Sensitive Membership Actions -->
+              <div class="flex flex-col gap-2 pt-2 border-t border-light-outline-variant">
+                <button type="button" id="drawer-change-role-btn" onclick="openRoleModal()" class="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">manage_accounts</span>
+                  <span>Change Role</span>
+                </button>
+                <button type="button" id="drawer-resend-btn" onclick="resendInviteFromDrawer()" class="hidden w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low font-label text-label-md">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">send</span>
+                  <span>Resend Invitation</span>
+                </button>
+                <div class="grid grid-cols-2 gap-2">
+                  <button type="button" id="drawer-suspend-btn" onclick="openConfirmAction(&#39;suspend&#39;)" class="inline-flex items-center justify-center gap-1 px-2.5 py-2 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-sm whitespace-nowrap">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">block</span>
+                    <span id="drawer-suspend-label">Suspend Access</span>
+                  </button>
+                  <button type="button" id="drawer-remove-btn" onclick="openConfirmAction(&#39;remove&#39;)" class="inline-flex items-center justify-center gap-1 px-2.5 py-2 rounded-sm border border-light-error bg-light-error-container text-light-on-error-container font-label text-label-sm whitespace-nowrap">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">person_remove</span>
+                    <span>Remove</span>
+                  </button>
+                </div>
+                <p id="owner-protection-note" class="font-body text-body-sm text-light-on-surface-variant italic">
+                  The Owner role is protected from accidental removal or suspension.
+                </p>
+              </div>
+            </aside>
+          </div>
+
+          <!-- 9. Pending Invitations -->
+          <section id="pending-invitations" aria-label="Pending Invitations" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow overflow-hidden flex flex-col">
+            <div class="px-gutter-md py-3 border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <h2 class="font-title text-title-md text-light-primary">Pending Invitations</h2>
+                <span id="pending-count-badge" class="px-2 py-0.5 rounded-sm bg-warning-container text-on-warning-container font-mono text-mono-sm tabular-nums">2 Pending</span>
+              </div>
+              <span class="font-body text-body-sm text-light-on-surface-variant">Invitations expire after 7 days (illustrative sample records)</span>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                    <th class="px-gutter-md py-2 font-label text-label-sm text-light-on-surface-variant uppercase">Invitee Email</th>
+                    <th class="px-3 py-2 font-label text-label-sm text-light-on-surface-variant uppercase">Assigned Role</th>
+                    <th class="px-3 py-2 font-label text-label-sm text-light-on-surface-variant uppercase hidden sm:table-cell">Sent Date</th>
+                    <th class="px-3 py-2 font-label text-label-sm text-light-on-surface-variant uppercase hidden md:table-cell">Expires</th>
+                    <th class="px-3 py-2 font-label text-label-sm text-light-on-surface-variant uppercase">Status</th>
+                    <th class="px-gutter-md py-2 font-label text-label-sm text-light-on-surface-variant uppercase text-right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="pending-tbody" class="divide-y divide-light-outline-variant">
+                  <!-- Populated via script -->
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- 5. Role and Permission System -->
+          <section id="role-permissions" aria-label="Role and Permission Reference" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-light-outline-variant">
+              <div>
+                <h2 class="font-title text-title-lg text-light-primary">Workspace Roles &amp; Permissions</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Workspace roles govern administrative and workspace-wide capabilities. They do not automatically override document-level access restrictions.</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-sm">
+              <div class="p-3 rounded-sm bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-1.5">
+                <span class="font-title text-title-md text-light-primary">Owner</span>
+                <ul class="font-body text-body-sm text-light-on-surface-variant space-y-1">
+                  <li>• Full workspace control</li>
+                  <li>• Manage members &amp; roles</li>
+                  <li>• Manage settings &amp; transfer ownership</li>
+                </ul>
+              </div>
+              <div class="p-3 rounded-sm bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-1.5">
+                <span class="font-title text-title-md text-light-primary">Admin</span>
+                <ul class="font-body text-body-sm text-light-on-surface-variant space-y-1">
+                  <li>• Manage members &amp; invitations</li>
+                  <li>• Manage workspace configuration</li>
+                  <li>• Access workspace documents</li>
+                </ul>
+              </div>
+              <div class="p-3 rounded-sm bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-1.5">
+                <span class="font-title text-title-md text-light-primary">Legal Reviewer</span>
+                <ul class="font-body text-body-sm text-light-on-surface-variant space-y-1">
+                  <li>• Review documents &amp; AI findings</li>
+                  <li>• Add comments &amp; review notes</li>
+                  <li>• Flag clauses for further review</li>
+                </ul>
+              </div>
+              <div class="p-3 rounded-sm bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-1.5">
+                <span class="font-title text-title-md text-light-primary">Member</span>
+                <ul class="font-body text-body-sm text-light-on-surface-variant space-y-1">
+                  <li>• Upload &amp; manage permitted files</li>
+                  <li>• View assigned documents</li>
+                  <li>• Use available AI analysis</li>
+                </ul>
+              </div>
+              <div class="p-3 rounded-sm bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-1.5">
+                <span class="font-title text-title-md text-light-primary">Viewer</span>
+                <ul class="font-body text-body-sm text-light-on-surface-variant space-y-1">
+                  <li>• Read-only access to permitted documents and reports</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Footer Disclaimer & Preview State Switcher -->
+        <footer class="pt-gutter-md border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm text-light-on-surface-variant">
+          <span class="font-body text-body-sm">
+            Demonstration workspace — member names, emails, and permission records are fictional sample data.
+          </span>
+          <div class="flex items-center gap-2">
+            <label for="preview-state-select" class="font-label text-label-sm">Preview state:</label>
+            <select id="preview-state-select" onchange="setPreviewState(this.value)" class="px-2.5 py-1 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm text-light-on-surface">
+              <option value="default">Default Member List</option>
+              <option value="empty-workspace">Empty Workspace</option>
+              <option value="loading">Loading State</option>
+              <option value="error">Error State</option>
+            </select>
+          </div>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <!-- 6. Invite Member Modal -->
+  <div id="invite-modal" role="dialog" aria-modal="true" aria-labelledby="invite-modal-title" class="hidden fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-light-primary/40">
+    <div class="w-full max-w-lg bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-start justify-between gap-2 pb-3 border-b border-light-outline-variant">
+        <div>
+          <h2 id="invite-modal-title" class="font-headline text-headline-md text-light-primary">Invite Member</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Send a workspace invitation to join Corporate Legal.</p>
+        </div>
+        <button type="button" onclick="closeInviteModal()" aria-label="Close modal" class="w-8 h-8 rounded-sm border border-light-outline-variant inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div id="invite-error" class="hidden p-2.5 rounded-sm bg-light-error-container text-light-on-error-container font-body text-body-sm"></div>
+      <div id="invite-success" class="hidden p-3 rounded-sm bg-success-container text-on-success-container border border-success font-body text-body-sm">
+        Invitation sent successfully. The invited member will receive an email with instructions to join the workspace.
+      </div>
+
+      <div class="flex flex-col gap-3">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="invite-name" class="block font-label text-label-md text-light-primary mb-1">Full Name (optional)</label>
+            <input id="invite-name" type="text" oninput="updateInviteSummary()" placeholder="e.g., Jordan Lee" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+          </div>
+          <div>
+            <label for="invite-email" class="block font-label text-label-md text-light-primary mb-1">Work Email Address *</label>
+            <input id="invite-email" type="email" oninput="updateInviteSummary()" placeholder="name@company.com" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="invite-role" class="block font-label text-label-md text-light-primary mb-1">Workspace Role</label>
+            <select id="invite-role" onchange="updateInviteSummary()" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+              <option value="Legal Reviewer">Legal Reviewer</option>
+              <option value="Admin">Admin</option>
+              <option value="Member">Member</option>
+              <option value="Viewer">Viewer</option>
+            </select>
+          </div>
+          <div>
+            <label for="invite-dept" class="block font-label text-label-md text-light-primary mb-1">Department (optional)</label>
+            <input id="invite-dept" type="text" oninput="updateInviteSummary()" placeholder="e.g., Commercial Legal" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+          </div>
+        </div>
+        <div>
+          <label for="invite-msg" class="block font-label text-label-md text-light-primary mb-1">Personal Invitation Message (optional)</label>
+          <textarea id="invite-msg" rows="2" placeholder="Optional context for the invitee..." class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm"></textarea>
+        </div>
+
+        <div class="p-3 rounded-sm bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-1">
+          <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Invitation Summary</span>
+          <p id="invite-summary-text" class="font-body text-body-sm text-light-primary">Enter a work email address to preview the invitation summary.</p>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-end gap-2 pt-2 border-t border-light-outline-variant">
+        <button type="button" onclick="closeInviteModal()" class="px-4 py-2 rounded-sm border border-light-outline-variant font-label text-label-md text-light-primary">Cancel</button>
+        <button type="button" id="send-invite-btn" onclick="submitInvite()" class="px-4 py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md">Send Invitation</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 8. Change Role Confirmation Modal -->
+  <div id="role-modal" role="dialog" aria-modal="true" aria-labelledby="role-modal-title" class="hidden fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-light-primary/40">
+    <div class="w-full max-w-md bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-start justify-between gap-2 pb-2 border-b border-light-outline-variant">
+        <h2 id="role-modal-title" class="font-headline text-headline-md text-light-primary">Change Workspace Role</h2>
+        <button type="button" onclick="closeRoleModal()" aria-label="Close modal" class="w-8 h-8 rounded-sm border border-light-outline-variant inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-3">
+        <div class="flex items-center justify-between text-sm">
+          <span class="font-label text-label-md text-light-on-surface-variant">Member</span>
+          <span id="role-modal-member" class="font-title text-title-md text-light-primary"></span>
+        </div>
+        <div class="flex items-center justify-between text-sm">
+          <span class="font-label text-label-md text-light-on-surface-variant">Current Role</span>
+          <span id="role-modal-current" class="font-mono text-mono-sm text-light-primary"></span>
+        </div>
+        <div>
+          <label for="role-modal-select" class="block font-label text-label-md text-light-primary mb-1">New Role</label>
+          <select id="role-modal-select" class="w-full px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm">
+            <option value="Admin">Admin</option>
+            <option value="Legal Reviewer">Legal Reviewer</option>
+            <option value="Member">Member</option>
+            <option value="Viewer">Viewer</option>
+          </select>
+        </div>
+        <p class="p-2.5 rounded-sm bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-on-surface-variant">
+          Role changes update workspace-level permissions and do not automatically override document-level access restrictions.
+        </p>
+      </div>
+      <div class="flex items-center justify-end gap-2 pt-2 border-t border-light-outline-variant">
+        <button type="button" onclick="closeRoleModal()" class="px-4 py-2 rounded-sm border border-light-outline-variant font-label text-label-md text-light-primary">Cancel</button>
+        <button type="button" onclick="confirmRoleChange()" class="px-4 py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md">Confirm Role Change</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sensitive Action Confirmation Modal (Suspend / Remove) -->
+  <div id="confirm-modal" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title" class="hidden fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-light-primary/40">
+    <div class="w-full max-w-md bg-light-surface-container-lowest border border-light-outline-variant rounded-md panel-shadow p-gutter-lg flex flex-col gap-gutter-md">
+      <h2 id="confirm-modal-title" class="font-headline text-headline-md text-light-primary">Confirm Action</h2>
+      <p id="confirm-modal-desc" class="font-body text-body-md text-light-on-surface-variant"></p>
+      <div class="flex items-center justify-end gap-2 pt-2 border-t border-light-outline-variant">
+        <button type="button" onclick="closeConfirmModal()" class="px-4 py-2 rounded-sm border border-light-outline-variant font-label text-label-md text-light-primary">Cancel</button>
+        <button type="button" id="confirm-modal-submit" onclick="executeConfirmAction()" class="px-4 py-2 rounded-sm bg-light-error text-light-on-error font-label text-label-md">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="hidden fixed inset-0 z-50 lg:hidden">
+    <div class="fixed inset-0 bg-light-primary/40" onclick="toggleMobileDrawer()"></div>
+    <aside class="relative w-64 max-w-[80vw] min-h-[1024px] bg-light-surface-container-lowest border-r border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex items-center justify-between pb-3 border-b border-light-outline-variant">
+        <span class="font-title text-title-lg text-light-primary">Jurivex <span class="font-mono text-mono-sm text-light-secondary">AI</span></span>
+        <button type="button" onclick="toggleMobileDrawer()" aria-label="Close navigation menu" class="w-8 h-8 rounded-sm border border-light-outline-variant inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <nav class="flex flex-col gap-1">
+        <a href="../dashboard/JurivexAIDashboard.html" class="px-3 py-2 rounded-sm font-label text-label-md text-light-on-surface-variant">Dashboard</a>
+        <a href="../document-library/JurivexAIDocumentLibrary.html" class="px-3 py-2 rounded-sm font-label text-label-md text-light-on-surface-variant">Document Library</a>
+        <a href="../version-history/JurivexAIVersionHistory.html" class="px-3 py-2 rounded-sm font-label text-label-md text-light-on-surface-variant">Version History</a>
+        <a href="#workspace-members" class="px-3 py-2 rounded-sm bg-light-surface-container font-label text-label-md text-light-primary">Team Members</a>
+      </nav>
+    </aside>
+  </div>
+
+  <script>
+    const MEMBERS = [
+      { id: 'm1', initials: 'SM', name: 'Sarah Mitchell', email: 'sarah@example.com', role: 'Owner', dept: 'Executive Legal', status: 'Active', lastActive: 'Dec 09, 2026', activeSort: 9, joined: 'Jan 14, 2026', joinedSort: 1, access: 'Full workspace document access across all folders and shared collections.', activity: 'Reviewed Master Services Agreement v3.0 comparison on Dec 09, 2026.' },
+      { id: 'm2', initials: 'DC', name: 'Daniel Carter', email: 'daniel@example.com', role: 'Admin', dept: 'Legal Operations', status: 'Active', lastActive: 'Dec 08, 2026', activeSort: 8, joined: 'Feb 03, 2026', joinedSort: 2, access: 'Administrative workspace access and document library configuration.', activity: 'Updated workspace retention settings on Dec 08, 2026.' },
+      { id: 'm3', initials: 'ER', name: 'Emily Roberts', email: 'emily@example.com', role: 'Legal Reviewer', dept: 'Commercial Contracts', status: 'Active', lastActive: 'Dec 09, 2026', activeSort: 9, joined: 'Mar 19, 2026', joinedSort: 3, access: 'Assigned to Commercial Contracts and Vendor Agreements.', activity: 'Flagged Clause 4.2 in Master Services Agreement on Dec 09, 2026.' },
+      { id: 'm4', initials: 'JW', name: 'James Wilson', email: 'james@example.com', role: 'Member', dept: 'Procurement', status: 'Active', lastActive: 'Dec 06, 2026', activeSort: 6, joined: 'Apr 22, 2026', joinedSort: 4, access: 'Permitted to upload and view Procurement vendor agreements.', activity: 'Uploaded Vendor NDA v2.1 on Dec 06, 2026.' },
+      { id: 'm5', initials: 'OB', name: 'Olivia Brown', email: 'olivia@example.com', role: 'Viewer', dept: 'Finance & Audit', status: 'Active', lastActive: 'Dec 04, 2026', activeSort: 4, joined: 'May 11, 2026', joinedSort: 5, access: 'Read-only access to approved summary reports and permitted contracts.', activity: 'Viewed Q4 Contract Summary Report on Dec 04, 2026.' },
+      { id: 'm6', initials: 'MV', name: 'Marcus Vance', email: 'marcus@example.com', role: 'Legal Reviewer', dept: 'Compliance', status: 'Active', lastActive: 'Dec 07, 2026', activeSort: 7, joined: 'Jun 08, 2026', joinedSort: 6, access: 'Assigned to Regulatory & Data Processing Addenda.', activity: 'Added reviewer notes to DPA Standard Clauses on Dec 07, 2026.' },
+      { id: 'm7', initials: 'HP', name: 'Hannah Patel', email: 'hannah@example.com', role: 'Member', dept: 'Vendor Management', status: 'Pending', lastActive: '—', activeSort: 0, joined: 'Dec 05, 2026', joinedSort: 7, access: 'Pending workspace acceptance.', activity: 'Invitation sent on Dec 05, 2026.' },
+      { id: 'm8', initials: 'LB', name: 'Lucas Bennett', email: 'lucas@example.com', role: 'Viewer', dept: 'External Advisory', status: 'Suspended', lastActive: 'Nov 12, 2026', activeSort: 1, joined: 'Jul 15, 2026', joinedSort: 8, access: 'Workspace access currently suspended.', activity: 'Access suspended by Daniel Carter on Nov 18, 2026.' }
+    ];
+
+    const PENDING_INVITES = [
+      { id: 'inv1', email: 'hannah@example.com', role: 'Member', sent: 'Dec 05, 2026', expires: 'Dec 12, 2026', status: 'Pending' },
+      { id: 'inv2', email: 'claire@example.com', role: 'Legal Reviewer', sent: 'Dec 07, 2026', expires: 'Dec 14, 2026', status: 'Pending' }
+    ];
+
+    let selectedMemberId = 'm1';
+    let currentPage = 1;
+    const PAGE_SIZE = 6;
+    let pendingConfirmType = null;
+
+    function statusBadgeClass(status) {
+      if (status === 'Active') return 'bg-success-container text-on-success-container';
+      if (status === 'Pending') return 'bg-warning-container text-on-warning-container';
+      return 'bg-light-error-container text-light-on-error-container';
+    }
+
+    function getFilteredMembers() {
+      const q = document.getElementById('search-members').value.trim().toLowerCase();
+      const role = document.getElementById('filter-role').value;
+      const status = document.getElementById('filter-status').value;
+      const sort = document.getElementById('sort-members').value;
+
+      let list = MEMBERS.filter((m) => {
+        if (role !== 'all' && m.role !== role) return false;
+        if (status !== 'all' && m.status !== status) return false;
+        if (q && !`${m.name} ${m.email}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      if (sort === 'name') list.sort((a, b) => a.name.localeCompare(b.name));
+      else if (sort === 'active') list.sort((a, b) => b.activeSort - a.activeSort);
+      else list.sort((a, b) => a.joinedSort - b.joinedSort);
+
+      return list;
+    }
+
+    function renderMembers() {
+      const list = getFilteredMembers();
+      const totalPages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+      if (currentPage > totalPages) currentPage = totalPages;
+
+      const tbody = document.getElementById('members-tbody');
+      const noMatch = document.getElementById('state-no-match');
+      const tableScroll = document.getElementById('members-table-scroll');
+      const paginationBar = document.getElementById('pagination-bar');
+
+      if (list.length === 0) {
+        tbody.innerHTML = '';
+        noMatch.classList.remove('hidden');
+        tableScroll.classList.add('hidden');
+        paginationBar.classList.add('hidden');
+        document.getElementById('results-count').textContent = '0 matching members';
+        return;
+      }
+
+      noMatch.classList.add('hidden');
+      tableScroll.classList.remove('hidden');
+      paginationBar.classList.remove('hidden');
+
+      const start = (currentPage - 1) * PAGE_SIZE;
+      const pageItems = list.slice(start, start + PAGE_SIZE);
+
+      document.getElementById('results-count').textContent = `Showing ${start + 1}–${start + pageItems.length} of ${list.length} sample members`;
+      document.getElementById('page-indicator').textContent = `Page ${currentPage} of ${totalPages}`;
+      document.getElementById('prev-page-btn').disabled = currentPage === 1;
+      document.getElementById('next-page-btn').disabled = currentPage === totalPages;
+
+      tbody.innerHTML = pageItems.map((m) => {
+        const isSelected = m.id === selectedMemberId;
+        const rowBg = isSelected ? 'bg-light-surface-container-low' : 'hover:bg-light-surface-container-low/60';
+        return `<tr onclick="selectMember('${m.id}')" class="cursor-pointer ${rowBg}">
+          <td class="px-gutter-md py-3">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <span class="w-8 h-8 rounded-sm bg-light-primary text-light-on-primary inline-flex items-center justify-center shrink-0 font-label text-label-sm">${m.initials}</span>
+              <div class="min-w-0">
+                <span class="block font-title text-title-md text-light-primary truncate">${m.name}</span>
+                <span class="block font-mono text-mono-sm text-light-on-surface-variant truncate">${m.email}</span>
+              </div>
+            </div>
+          </td>
+          <td class="px-3 py-3 font-body text-body-sm text-light-primary whitespace-nowrap">${m.role}</td>
+          <td class="px-3 py-3 font-body text-body-sm text-light-on-surface-variant hidden sm:table-cell">${m.dept}</td>
+          <td class="px-3 py-3">
+            <span class="inline-block px-2 py-0.5 rounded-sm ${statusBadgeClass(m.status)} font-label text-label-sm whitespace-nowrap">${m.status}</span>
+          </td>
+          <td class="px-3 py-3 font-body text-body-sm text-light-on-surface-variant tabular-nums hidden md:table-cell whitespace-nowrap">${m.lastActive}</td>
+          <td class="px-3 py-3 font-body text-body-sm text-light-on-surface-variant tabular-nums hidden lg:table-cell whitespace-nowrap">${m.joined}</td>
+          <td class="px-3 py-3 text-right">
+            <button type="button" onclick="event.stopPropagation(); selectMember('${m.id}')" aria-label="Inspect ${m.name}" class="w-8 h-8 rounded-sm border border-light-outline-variant text-light-on-surface-variant hover:text-light-primary inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">more_horiz</span>
+            </button>
+          </td>
+        </tr>`;
+      }).join('');
+
+      renderDrawer();
+    }
+
+    function renderDrawer() {
+      const m = MEMBERS.find((x) => x.id === selectedMemberId) || MEMBERS[0];
+      document.getElementById('drawer-avatar').textContent = m.initials;
+      document.getElementById('drawer-name').textContent = m.name;
+      document.getElementById('drawer-email').textContent = m.email;
+      document.getElementById('drawer-role').textContent = m.role;
+      document.getElementById('drawer-dept').textContent = m.dept;
+      document.getElementById('drawer-joined').textContent = m.joined;
+      document.getElementById('drawer-active').textContent = m.lastActive;
+      document.getElementById('drawer-access-summary').textContent = m.access;
+      document.getElementById('drawer-recent-activity').textContent = m.activity;
+
+      const badge = document.getElementById('drawer-status-badge');
+      badge.className = `px-2 py-0.5 rounded-sm ${statusBadgeClass(m.status)} font-label text-label-sm shrink-0`;
+      badge.textContent = m.status;
+
+      const resendBtn = document.getElementById('drawer-resend-btn');
+      if (m.status === 'Pending') resendBtn.classList.remove('hidden');
+      else resendBtn.classList.add('hidden');
+
+      const isOwner = m.role === 'Owner';
+      const changeBtn = document.getElementById('drawer-change-role-btn');
+      const suspendBtn = document.getElementById('drawer-suspend-btn');
+      const removeBtn = document.getElementById('drawer-remove-btn');
+      const note = document.getElementById('owner-protection-note');
+
+      changeBtn.disabled = isOwner;
+      suspendBtn.disabled = isOwner;
+      removeBtn.disabled = isOwner;
+
+      if (isOwner) {
+        changeBtn.className = 'w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-sm bg-light-surface-container-high text-light-on-surface-variant border border-light-outline-variant font-label text-label-md cursor-not-allowed';
+        suspendBtn.className = 'inline-flex items-center justify-center gap-1 px-2.5 py-2 rounded-sm bg-light-surface-container-high text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm whitespace-nowrap cursor-not-allowed';
+        removeBtn.className = 'inline-flex items-center justify-center gap-1 px-2.5 py-2 rounded-sm bg-light-surface-container-high text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm whitespace-nowrap cursor-not-allowed';
+        note.classList.remove('hidden');
+      } else {
+        changeBtn.className = 'w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md';
+        suspendBtn.className = 'inline-flex items-center justify-center gap-1 px-2.5 py-2 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-sm whitespace-nowrap';
+        removeBtn.className = 'inline-flex items-center justify-center gap-1 px-2.5 py-2 rounded-sm border border-light-error bg-light-error-container text-light-on-error-container font-label text-label-sm whitespace-nowrap';
+        note.classList.add('hidden');
+      }
+
+      document.getElementById('drawer-suspend-label').textContent = m.status === 'Suspended' ? 'Restore Access' : 'Suspend Access';
+    }
+
+    function renderPendingInvites() {
+      const tbody = document.getElementById('pending-tbody');
+      document.getElementById('pending-count-badge').textContent = `${PENDING_INVITES.length} Pending`;
+
+      if (PENDING_INVITES.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="6" class="px-gutter-md py-4 text-center font-body text-body-sm text-light-on-surface-variant">No pending invitations.</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = PENDING_INVITES.map((inv) => `<tr>
+        <td class="px-gutter-md py-2.5 font-mono text-mono-sm text-light-primary">${inv.email}</td>
+        <td class="px-3 py-2.5 font-body text-body-sm text-light-on-surface">${inv.role}</td>
+        <td class="px-3 py-2.5 font-body text-body-sm text-light-on-surface-variant tabular-nums hidden sm:table-cell">${inv.sent}</td>
+        <td class="px-3 py-2.5 font-body text-body-sm text-light-on-surface-variant tabular-nums hidden md:table-cell">${inv.expires}</td>
+        <td class="px-3 py-2.5"><span class="px-2 py-0.5 rounded-sm bg-warning-container text-on-warning-container font-label text-label-sm">${inv.status}</span></td>
+        <td class="px-gutter-md py-2.5 text-right whitespace-nowrap">
+          <button type="button" onclick="showBanner('Invitation resent to ${inv.email}.')" class="px-2 py-1 rounded-sm border border-light-outline-variant text-light-primary font-label text-label-sm mr-1">Resend</button>
+          <button type="button" onclick="cancelInvite('${inv.id}')" class="px-2 py-1 rounded-sm border border-light-error bg-light-error-container text-light-on-error-container font-label text-label-sm">Cancel</button>
+        </td>
+      </tr>`).join('');
+    }
+
+    function selectMember(id) {
+      selectedMemberId = id;
+      renderMembers();
+    }
+
+    function applyFilters() {
+      currentPage = 1;
+      renderMembers();
+    }
+
+    function resetFilters() {
+      document.getElementById('search-members').value = '';
+      document.getElementById('filter-role').value = 'all';
+      document.getElementById('filter-status').value = 'all';
+      document.getElementById('sort-members').value = 'name';
+      currentPage = 1;
+      renderMembers();
+    }
+
+    function changePage(delta) {
+      currentPage += delta;
+      renderMembers();
+    }
+
+    function cancelInvite(id) {
+      const idx = PENDING_INVITES.findIndex((i) => i.id === id);
+      if (idx !== -1) {
+        const email = PENDING_INVITES[idx].email;
+        PENDING_INVITES.splice(idx, 1);
+        renderPendingInvites();
+        showBanner(`Invitation for ${email} canceled.`);
+      }
+    }
+
+    function resendInviteFromDrawer() {
+      const m = MEMBERS.find((x) => x.id === selectedMemberId);
+      if (m) showBanner(`Invitation resent to ${m.email}.`);
+    }
+
+    function openInviteModal() {
+      document.getElementById('invite-error').classList.add('hidden');
+      document.getElementById('invite-success').classList.add('hidden');
+      document.getElementById('invite-modal').classList.remove('hidden');
+    }
+
+    function closeInviteModal() {
+      document.getElementById('invite-modal').classList.add('hidden');
+    }
+
+    function updateInviteSummary() {
+      const email = document.getElementById('invite-email').value.trim();
+      const role = document.getElementById('invite-role').value;
+      const dept = document.getElementById('invite-dept').value.trim();
+      const summary = document.getElementById('invite-summary-text');
+      if (!email) {
+        summary.textContent = 'Enter a work email address to preview the invitation summary.';
+        return;
+      }
+      summary.textContent = `Invite ${email} as ${role}${dept ? ` (${dept})` : ''} to Corporate Legal.`;
+    }
+
+    function submitInvite() {
+      const email = document.getElementById('invite-email').value.trim();
+      const errEl = document.getElementById('invite-error');
+      const okEl = document.getElementById('invite-success');
+      errEl.classList.add('hidden');
+      okEl.classList.add('hidden');
+
+      if (!email || !email.includes('@')) {
+        errEl.textContent = 'Please enter a valid work email address.';
+        errEl.classList.remove('hidden');
+        return;
+      }
+
+      const role = document.getElementById('invite-role').value;
+      PENDING_INVITES.unshift({ id: `inv-${Date.now()}`, email, role, sent: 'Dec 09, 2026', expires: 'Dec 16, 2026', status: 'Pending' });
+      renderPendingInvites();
+      okEl.classList.remove('hidden');
+      document.getElementById('invite-email').value = '';
+      document.getElementById('invite-name').value = '';
+      updateInviteSummary();
+    }
+
+    function openRoleModal() {
+      const m = MEMBERS.find((x) => x.id === selectedMemberId);
+      if (!m || m.role === 'Owner') return;
+      document.getElementById('role-modal-member').textContent = m.name;
+      document.getElementById('role-modal-current').textContent = m.role;
+      document.getElementById('role-modal-select').value = m.role;
+      document.getElementById('role-modal').classList.remove('hidden');
+    }
+
+    function closeRoleModal() {
+      document.getElementById('role-modal').classList.add('hidden');
+    }
+
+    function confirmRoleChange() {
+      const m = MEMBERS.find((x) => x.id === selectedMemberId);
+      if (!m) return;
+      const newRole = document.getElementById('role-modal-select').value;
+      m.role = newRole;
+      closeRoleModal();
+      renderMembers();
+      showBanner(`Updated ${m.name}'s workspace role to ${newRole}.`);
+    }
+
+    function openConfirmAction(type) {
+      const m = MEMBERS.find((x) => x.id === selectedMemberId);
+      if (!m || m.role === 'Owner') return;
+      pendingConfirmType = type;
+      const title = document.getElementById('confirm-modal-title');
+      const desc = document.getElementById('confirm-modal-desc');
+      if (type === 'suspend') {
+        const isSusp = m.status === 'Suspended';
+        title.textContent = isSusp ? 'Restore Workspace Access' : 'Suspend Workspace Access';
+        desc.textContent = isSusp
+          ? `Restore workspace access for ${m.name} (${m.email})?`
+          : `Suspend workspace access for ${m.name} (${m.email})? They will no longer be able to open Corporate Legal documents.`;
+      } else {
+        title.textContent = 'Remove Workspace Member';
+        desc.textContent = `Remove ${m.name} (${m.email}) from Corporate Legal? This action revokes workspace membership.`;
+      }
+      document.getElementById('confirm-modal').classList.remove('hidden');
+    }
+
+    function closeConfirmModal() {
+      document.getElementById('confirm-modal').classList.add('hidden');
+    }
+
+    function executeConfirmAction() {
+      const idx = MEMBERS.findIndex((x) => x.id === selectedMemberId);
+      if (idx === -1) return;
+      const m = MEMBERS[idx];
+      if (pendingConfirmType === 'suspend') {
+        m.status = m.status === 'Suspended' ? 'Active' : 'Suspended';
+        showBanner(`${m.name} is now ${m.status}.`);
+      } else {
+        MEMBERS.splice(idx, 1);
+        selectedMemberId = MEMBERS[0]?.id || '';
+        showBanner(`${m.name} removed from workspace.`);
+      }
+      closeConfirmModal();
+      renderMembers();
+    }
+
+    function showBanner(msg) {
+      const b = document.getElementById('members-banner');
+      document.getElementById('members-banner-text').textContent = msg;
+      b.classList.remove('hidden');
+    }
+
+    function toggleMoreMenu() {
+      document.getElementById('more-actions-menu').classList.toggle('hidden');
+    }
+
+    function setPreviewState(state) {
+      const ws = document.getElementById('members-workspace');
+      const loading = document.getElementById('state-loading');
+      const err = document.getElementById('state-error');
+      const empty = document.getElementById('state-empty-workspace');
+
+      ws.classList.add('hidden');
+      loading.classList.add('hidden');
+      err.classList.add('hidden');
+      empty.classList.add('hidden');
+
+      if (state === 'loading') loading.classList.remove('hidden');
+      else if (state === 'error') err.classList.remove('hidden');
+      else if (state === 'empty-workspace') empty.classList.remove('hidden');
+      else {
+        ws.classList.remove('hidden');
+        renderMembers();
+      }
+    }
+
+    function toggleSidebarCollapse() {
+      const sidebar = document.getElementById('app-sidebar');
+      sidebar.classList.toggle('lg:w-64');
+      sidebar.classList.toggle('lg:w-20');
+      sidebar.querySelectorAll('[data-sidebar-label]').forEach((el) => el.classList.toggle('hidden'));
+    }
+
+    function toggleMobileDrawer() {
+      document.getElementById('mobile-drawer').classList.toggle('hidden');
+    }
+
+    renderMembers();
+    renderPendingInvites();
+  </script>
+
+
+</body></html>
